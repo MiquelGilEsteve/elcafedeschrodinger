@@ -1,0 +1,131 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Anton';src:url(__ANTON__) format('woff2')}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#02040B}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse 90% 60% at 50% 45%,#1B3270 0%,#0A1534 55%,#02040B 100%)}
+.capa{position:absolute;inset:0;opacity:0;will-change:transform,opacity}
+.capa.foto{background-size:cover;background-position:center}
+.capa.svgc{display:flex;align-items:center;justify-content:center}
+.capa.svgc svg{width:1080px;height:900px}
+#sombra{position:absolute;inset:0;background:linear-gradient(#02040Bf2 0%,#02040B99 22%,#02040B00 38%,#02040B00 62%,#02040Bcc 82%,#02040B 100%);opacity:0}
+#esc{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#sub{position:absolute;left:60px;right:60px;top:250px;text-align:center;font-family:Inter;font-size:62px;line-height:1.25;color:#7d869c;font-weight:500;text-shadow:0 2px 12px #000}
+#sub b{color:#fff;font-weight:800}
+#sub .k{outline:4px solid #FFD84D;outline-offset:6px;border-radius:6px;color:#fff;font-weight:800}
+#marca{position:absolute;bottom:70px;width:100%;text-align:center;font-family:Inter;font-size:30px;color:#ffffff66;letter-spacing:.04em}
+</style></head><body>
+<div id="bg"></div><div id="capas"></div><div id="sombra"></div><svg id="esc" viewBox="0 0 1080 1920"></svg><div id="sub"></div><div id="marca">@elcafedeschrodinger</div>
+<script>
+/* Motor genérico de Reels con voz de El Café de Schrödinger.
+   D = {palabras:[{w,t,d,k}], visuales:[{tipo,..., t0, t1, idx}], dur, pregunta, handle} */
+let D=null;
+const Y='#FFD84D', W='#fff', R='#FF5C8A', G='#5BE39A';
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=clamp(x);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
+const ap=(t,t0,d=.45)=>ease((t-t0)/d);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const T=(x,y,s,txt,o={})=>`<text x="${x}" y="${y}" font-family="${o.f||'Inter'}" font-weight="${o.w||800}" font-size="${s}" fill="${o.c||W}" text-anchor="${o.a||'middle'}" opacity="${o.op??1}" ${o.extra||''}>${esc(txt)}</text>`;
+const anton=(x,y,s,txt,c,op=1)=>T(x,y,s,txt,{f:'Anton',w:400,c,op});
+// texto que se parte en líneas de como mucho n caracteres
+function lineas(txt,n){const ws=String(txt).split(/\s+/);const out=[];let l='';for(const w of ws){if((l+' '+w).trim().length>n&&l){out.push(l);l=w;}else l=(l+' '+w).trim();}if(l)out.push(l);return out;}
+function bloqueTexto(x,y,s,txt,o={}){const n=o.n||Math.floor(1700/s);return lineas(txt,n).map((l,i)=>T(x,y+i*s*1.18,s,l,o)).join('');}
+function titulo(v,t){return v.titulo?bloqueTexto(540,v.tipo==='svg'?1540:560,v.tam_titulo||84,String(v.titulo).toUpperCase(),{f:'Anton',w:400,c:Y,op:ap(t,v.t0+.1),n:20}):'';}
+function fuente(v,t){return v.fuente?bloqueTexto(540,1690,28,'Fuente: '+v.fuente,{w:500,c:'#ffffffaa',op:ap(t,v.t0+.4),n:62}):'';}
+// instante en que empieza cada elemento: su palabra "al" o reparto uniforme
+function tItem(v,i,n){const it=v.items?v.items[i]:null; if(it&&it.t!=null) return it.t; return v.t0+.3+(v.t1-v.t0-.8)*i/Math.max(n,1);}
+
+const VIS={
+ cifra(v,t){ // número grande (cuenta hacia arriba si es numérico)
+   const p=ap(t,v.t0,.4); let s='';
+   const m=String(v.valor).match(/^([^\d]*)([\d.,]+)(.*)$/);
+   let txt=v.valor;
+   if(m && v.contar!==false){ const num=parseFloat(m[2].replace(/\./g,'').replace(',','.')); const k=ease((t-v.t0)/1.6);
+     const val=num*k; const dec=(m[2].split(',')[1]||'').length;
+     txt=m[1]+val.toLocaleString('es-ES',{minimumFractionDigits:dec,maximumFractionDigits:dec})+m[3]; }
+   const tam=v.tam||(String(v.valor).length>8?150:(String(v.valor).length>5?210:300));
+   s+=`<g opacity="${p}" transform="translate(540 1000) scale(${.9+.1*p})">`+anton(0,tam*.35,tam,txt,v.color==='rojo'?R:(v.color==='verde'?G:Y))+
+      (v.texto?bloqueTexto(0,tam*.35+110,64,String(v.texto).toUpperCase(),{f:'Anton',w:400,n:22}):'')+
+      (v.sub?bloqueTexto(0,tam*.35+(v.texto?210:110),40,v.sub,{w:600,c:'#ffffffcc',n:38}):'')+`</g>`;
+   return s+titulo(v,t)+fuente(v,t); },
+ barras(v,t){ // comparación de 2-4 valores
+   const its=v.items||[]; const mx=Math.max(...its.map(i=>+i.valor||0),1); const n=its.length; const bw=Math.min(240,700/n); let s='';
+   its.forEach((it,i)=>{ const x=540-(n*bw+(n-1)*60)/2+i*(bw+60); const ti=tItem(v,i,n); const p=ap(t,ti,.9);
+     const h=Math.max(8,900*(+it.valor||0)/mx*p); const c=i===n-1?Y:'#8fa3d6';
+     s+=`<g opacity="${ap(t,ti,.3)}"><rect x="${x}" y="${1500-h}" width="${bw}" height="${h}" rx="10" fill="${c}"/>`+
+        bloqueTexto(x+bw/2,1560,40,it.etiqueta||'',{w:700,c:i===n-1?Y:W,n:14})+`</g>`; });
+   return s+titulo(v,t)+fuente(v,t); },
+ lista(v,t){ // elementos que aparecen uno a uno
+   const its=v.items||[]; const n=its.length; const h=Math.min(190,900/n); let s='';
+   its.forEach((it,i)=>{ const ti=tItem(v,i,n); const p=ap(t,ti,.35); const y=780+i*h;
+     s+=`<g opacity="${p}" transform="translate(${60*(1-p)} 0)"><circle cx="150" cy="${y-18}" r="34" fill="none" stroke="${Y}" stroke-width="6"/>`+
+        anton(150,y+2,46,String(i+1),Y)+bloqueTexto(220,y,52,(it.texto??it),{a:'start',w:700,n:28})+`</g>`; });
+   return s+titulo(v,t)+fuente(v,t); },
+ sellos(v,t){ // sellos de verificado / falso
+   const its=v.items||[]; const n=its.length; const c=v.estilo==='no'?R:G; const m=v.estilo==='no'?'✗ ':'✓ '; let s='';
+   its.forEach((it,i)=>{ const ti=tItem(v,i,n); const p=ap(t,ti,.3); const y=900+i*230; const rot=i%2?5:-5;
+     s+=`<g opacity="${p}" transform="translate(540 ${y}) rotate(${rot}) scale(${1.4-.4*p})"><rect x="-380" y="-85" width="760" height="150" rx="18" fill="#02040Bcc" stroke="${c}" stroke-width="7"/>`+
+        T(0,22,64,m+(it.texto??it),{c})+`</g>`; });
+   return s+titulo(v,t)+fuente(v,t); },
+ contraste(v,t){ // dos ideas enfrentadas (p. ej. ¿RESUELTO? ✓ / ¿ENTENDIDO? …)
+   const t2=(v.items&&v.items[1]&&v.items[1].t!=null)?v.items[1].t:(v.t0+v.t1)/2;
+   const a=v.items?v.items[0]:{texto:v.si}, b=v.items?v.items[1]:{texto:v.no};
+   return `<g opacity="${ap(t,v.t0)}" transform="translate(540 820) rotate(-5)"><rect x="-430" y="-95" width="860" height="170" rx="18" fill="#02040Bcc" stroke="${G}" stroke-width="7"/>`+anton(0,35,100,String(a.texto??a).toUpperCase(),G)+`</g>`+
+          `<g opacity="${ap(t,t2)}" transform="translate(540 1260) rotate(4)"><rect x="-430" y="-95" width="860" height="170" rx="18" fill="#02040Bcc" stroke="${R}" stroke-width="7"/>`+anton(0,35,100,String(b.texto??b).toUpperCase(),R)+`</g>`+titulo(v,t)+fuente(v,t); },
+ imagen(v,t){ return (v.titulo?`<g>${bloqueTexto(540,1450,v.tam_titulo||84,String(v.titulo).toUpperCase(),{f:'Anton',w:400,c:Y,op:ap(t,v.t0+.1),n:20})}</g>`:'')+fuente(v,t)+
+   (v.credito?T(1040,1820,22,v.credito,{a:'end',w:500,c:'#ffffff99'}):''); },
+ svg(v,t){ return titulo(v,t)+fuente(v,t); },
+ llamada(v,t){
+   const p=ap(t,v.t0,.6), sc=.9+.1*p; const ts=v.t_seguir??(v.t0+3.5);
+   let s=`<g opacity="${p}" transform="translate(540 1020) scale(${sc})"><rect x="-300" y="-560" width="600" height="1120" rx="60" fill="#0A1534" stroke="#ffffff88" stroke-width="6"/>`;
+   s+=`<circle cx="0" cy="-250" r="120" fill="none" stroke="${Y}" stroke-width="8"/>`+anton(0,-215,110,'?',Y);
+   s+=T(-200,420,30,D.handle,{a:'start',w:700});
+   const seg=ap(t,ts+.3,.2);
+   s+=`<rect x="-200" y="445" width="${seg>.5?210:150}" height="54" rx="12" fill="${seg>.5?'#ffffff22':'none'}" stroke="#fff" stroke-width="3"/>`+T(seg>.5?-95:-125,482,28,seg>.5?'Siguiendo':'Seguir',{w:700});
+   const pl=ap(t,v.t0+1,.3);
+   s+=`<path transform="translate(230 160) scale(${1+0.3*Math.sin(Math.PI*clamp((t-v.t0-1)/.5))})" d="M0 30 C-60 -20 -30 -60 0 -30 C30 -60 60 -20 0 30Z" fill="${pl>.5?R:'none'}" stroke="#fff" stroke-width="5"/>`;
+   s+=`<path d="M200 260 h60 v40 h-40 l-20 15z" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></g>`;
+   const pb=ap(t,v.t0+.8);
+   const ls=lineas(D.pregunta||'¿Qué opinas?',26); const bh=70+ls.length*58;
+   s+=`<g opacity="${pb}" transform="translate(540 ${1180+40*(1-pb)})"><rect x="-420" y="-60" width="840" height="${bh}" rx="40" fill="#fff"/><path d="M290 ${bh-62} L340 ${bh-10} L330 ${bh-62}Z" fill="#fff"/>`+
+      ls.map((l,i)=>T(0,i*58+8,46,l,{c:'#0A1534'})).join('')+`</g>`;
+   const pf=ap(t,ts-.4,.5);
+   if(pf>0&&t<ts+1.6) s+=`<g opacity="${pf}" transform="translate(${400-60*pf} ${1600-90*pf})"><circle r="44" fill="#E8B48F"/><rect x="-22" y="0" width="44" height="120" rx="20" fill="#E8B48F"/></g>`;
+   return s; }
+};
+
+let starts=[];
+function subtitulos(t){
+  const ps=D.palabras; let i=-1;
+  for(let j=0;j<ps.length;j++){ if(ps[j].t<=t) i=j; else break; }
+  if(i<0) return '';
+  if(i===ps.length-1 && t>ps[i].t+ps[i].d+0.5) return '';
+  let s0=0; for(const st of starts){ if(st<=i) s0=st; else break; }
+  let h=''; for(let j=s0;j<=i;j++){ const w=esc(ps[j].w); h+=(j===i?(ps[j].k?`<span class="k">${w}</span>`:`<b>${w}</b>`):w)+' '; }
+  return h;
+}
+window.render=function(t){
+  let svg='', sombra=0;
+  D.visuales.forEach((v,k)=>{
+    const fin=(k+1<D.visuales.length)?D.visuales[k+1].t0:D.dur+1;
+    const op=ap(t,v.t0-.2,.35)*(1-ap(t,fin-.2,.35));
+    const capa=document.getElementById('capa'+k);
+    if(capa){ const z=1+(v.zoom??0.08)*clamp((t-v.t0)/Math.max(fin-v.t0,1)); capa.style.opacity=op; capa.style.transform=`scale(${z})`; }
+    if(op<=0) return;
+    if(v.tipo==='imagen') sombra=Math.max(sombra,op);
+    svg+=`<g opacity="${op}">${(VIS[v.tipo]||VIS.svg)(v,t)}</g>`;
+  });
+  document.getElementById('sombra').style.opacity=sombra;
+  document.getElementById('esc').innerHTML=svg;
+  document.getElementById('sub').innerHTML=subtitulos(t);
+};
+window.init=function(d){
+  D=d; const ps=D.palabras; starts=[0];
+  for(let j=1;j<ps.length;j++){ const prev=ps[j-1]; if(j-starts[starts.length-1]>=4||/[.,:;?!…]$/.test(prev.w)||ps[j].b!==prev.b||ps[j].t-prev.t-prev.d>0.6) starts.push(j); }
+  const cont=document.getElementById('capas'); cont.innerHTML='';
+  D.visuales.forEach((v,k)=>{
+    if(v.tipo==='imagen'&&v.src){ const e=document.createElement('div'); e.className='capa foto'; e.id='capa'+k; e.style.backgroundImage=`url(${v.src})`; if(v.foto_pos) e.style.backgroundPosition=v.foto_pos; cont.appendChild(e); }
+    else if(v.svg){ const e=document.createElement('div'); e.className='capa svgc'; e.id='capa'+k; e.innerHTML=v.svg; cont.appendChild(e); }
+  });
+  return document.fonts.ready.then(()=>true);
+};
+</script></body></html>
