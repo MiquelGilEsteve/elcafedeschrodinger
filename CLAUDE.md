@@ -12,11 +12,32 @@ Las reglas de contenido (estilo IMPACTO, rigor, titulares, horarios, registro) e
 - **Portada SIEMPRE con foto real** si existe alguna con licencia libre que muestre el tema o algo directamente relacionado (lugar, objeto, nave, animal, máquina). Para temas abstractos (IA, matemáticas…), una foto real relacionada (p. ej. un superordenador de la NASA). Nunca fotos de personas famosas, de películas o de medios.
 - Truco Wikimedia: `https://commons.wikimedia.org/wiki/Special:FilePath/<Nombre_del_archivo.jpg>` redirige al archivo original (GitHub sigue la redirección). Comprobar antes la licencia en la página del archivo.
 
-## Reels (activados el 2026-11-16)
-- Cada post genera también un Reel (`img/reel.mp4`, 1080×1920, ~20 s: una frase cada 4,5 s con fundidos, sin música y con pista de audio en silencio) y su portada `img/reel_portada.jpg`. Lo hace `scripts/preparar.py` (necesita ffmpeg) y lo publica `scripts/publicar.py` justo después del carrusel, como **Reel de prueba** (`trial_params` con `SS_PERFORMANCE`: primero a no seguidores).
-- Campos opcionales en post.json: `"reel": false` (sin Reel), `"reel_prueba": false` (Reel normal, también en el feed), `tam_reel`/`max_reel` (tamaño del texto).
-- El resultado queda en `publicado.json` (`reel_id` o `reel_error`). Si falla, el carrusel sigue publicado. Revisar `reel_error` si los Reels no aparecen.
-- Para comprobar un Reel: `ffmpeg -ss 1 -i posts/<id>/img/reel.mp4 -frames:v 1 f.png`. Al probar en local, borrar después `img/reel.mp4` y `img/reel_portada.jpg` junto con `img/`.
+## Reels con voz (desde el 2026-11-29; formato pedido por Miquel)
+- Cada post genera un Reel con **voz en off** (`img/reel.mp4`, 1080×1920, 50-85 s) y su portada `img/reel_portada.jpg`. Lo hace `scripts/preparar.py` con `render/reel_voz.py` + `render/reel_voz.html`; lo publica `scripts/publicar.py` justo después del carrusel como Reel normal (también en el feed).
+- Voz: **Brian** (`en-US-BrianMultilingualNeural`, velocidad `+8%`), elegida por Miquel. Es la voz gratuita de Microsoft (paquete `edge-tts`). Subtítulos palabra a palabra arriba, escenas animadas sincronizadas con la voz y, al final, la llamada (móvil dibujado con la pregunta como comentario y «Seguir»).
+- Si la voz falla, se hace el Reel antiguo sin voz (frases fijas) y se avisa en el log. `"reel_voz": false` fuerza el Reel antiguo; `"reel": false`, sin Reel.
+- **Escribe siempre un guion `reel_voz` en post.json** (si falta, la voz lee las 5 diapositivas tal cual, que queda peor). Estructura (estudiada de un Reel viral, ver la guía del proyecto `claude/formato_reels_explicativo.md`):
+  1. **Gancho (0-6 s)**: comparación o cifra sorprendente + algo que no se resuelve hasta el final («Pero hay un detalle…»).
+  2. **Contexto**: qué es y dónde, con UN dato grande.
+  3. **Mecanismo**: problema → solución → matiz honesto («Ojo: …»).
+  4. **Historia / giro** y **presente** (si algo es un proyecto o no está confirmado, decirlo).
+  5. **Cierre circular**: vuelve al gancho y lo resuelve.
+  6. La llamada se añade sola con `pregunta` (o la última pregunta del pie): «<pregunta> Te leo en los comentarios.»
+  Unas 150-190 palabras (60-80 s). Frases cortas, para ser dichas en voz alta: números como se dicen, sin siglas raras, sin paréntesis. Mismas reglas de rigor que los carruseles.
+- Formato:
+  ```json
+  "reel_voz": {"pregunta": "¿…?", "bloques": [
+    {"texto": "Este problema lleva *167* años sin resolverse…",
+     "visuales": [{"tipo": "cifra", "valor": "167", "texto": "años sin resolver"},
+                  {"tipo": "cifra", "al": "millón", "valor": "1.000.000 $", "contar": false, "texto": "premio"}]},
+    {"texto": "…", "visual": {"tipo": "imagen", "diapositiva": 1, "titulo": "Riemann, 1859"}}]}
+  ```
+  - `*palabra*` en `texto` = palabra clave en recuadro amarillo en los subtítulos (1-2 por frase).
+  - Un bloque lleva `visual` o varios `visuales`; cada uno empieza cuando se dice su palabra `al` (si no, se reparten). Los `items` también aceptan `al`.
+  - Tipos: `imagen` (`diapositiva`: N usa su foto descargada o su dibujo; o `foto` local), `svg` (dibujo propio 1080×900, mismo estilo que las diapositivas), `cifra` (`valor` cuenta hacia arriba si es número; `texto`, `sub`, `color` verde/rojo), `barras` (`items` con `etiqueta` y `valor`), `lista` (`items`), `sellos` (`items`, `estilo` "ok"/"no"), `contraste` (2 `items`, verde y rojo). Comunes: `titulo`, `fuente` (sale en pequeño), `zoom`.
+  - Cambia de escena cada 3-6 s: algo tiene que moverse en pantalla casi cada segundo.
+- Probar en local: `python scripts/preparar.py` (necesita ffmpeg, Playwright y `pip install edge-tts`; la sesión necesita acceso al dominio `speech.platform.bing.com`). Revisar fotogramas con `ffmpeg -ss 5 -i posts/<id>/img/reel.mp4 -frames:v 1 f.png`. Después **borrar** `img/` y `pie.txt` antes de subir.
+- El resultado de la publicación queda en `publicado.json` (`reel_id` o `reel_error`).
 
 ## Añadir una publicación
 **Antes de buscar temas, mira la sección «Temas pedidos por Miquel» de `docs/guia.md`: si hay un tema asignado a hoy, ese tiene prioridad.**
