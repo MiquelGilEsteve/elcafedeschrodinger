@@ -15,6 +15,7 @@ from PIL import Image
 RAIZ = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ / "render"))
 import render_impacto as R  # noqa: E402
+import reel_voz  # noqa: E402  Reel con voz en off (29-nov-2026)
 
 SEG_REEL, FUNDIDO = 4.5, 0.5  # segundos por frase y duración del fundido (5 frases ≈ 20 s)
 
@@ -104,9 +105,17 @@ def preparar(carpeta, solo_story=False, solo_reel=False):
         img = carpeta / "img"; img.mkdir(exist_ok=True)
         reel_pngs = sorted((tmp / "png").glob("*_reel[0-9][0-9].png"))
         if reel_pngs and not solo_story:
-            montar_reel(reel_pngs, img / "reel.mp4")
+            hecho = False
+            if post.get("reel_voz") is not False:  # Reel con voz (por defecto); "reel_voz": false = Reel antiguo sin voz
+                try:
+                    dur = reel_voz.crear(post, carpeta, tmp, img / "reel.mp4", R.fuente_anton())
+                    print(f"[{carpeta.name}] reel con voz listo ({dur:.0f} s)"); hecho = True
+                except Exception as e:
+                    print(f"[{carpeta.name}] AVISO: reel con voz fallido ({e}); se hace el reel sin voz.")
+            if not hecho:
+                montar_reel(reel_pngs, img / "reel.mp4")
+                print(f"[{carpeta.name}] reel listo ({len(reel_pngs)} frases)")
             Image.open(reel_pngs[0]).convert("RGB").save(img / "reel_portada.jpg", "JPEG", quality=90)
-            print(f"[{carpeta.name}] reel listo ({len(reel_pngs)} frases)")
         for png in sorted((tmp / "png").glob("*.png")):
             if png in reel_pngs or solo_reel:
                 continue
