@@ -123,3 +123,7 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - **cbsnews.com** da transcripciones completas de Face the Nation (`/news/transcript-…`) que se leen con Firecrawl: fuente primaria de citas. **reuters.com** se lee entero con Firecrawl (markdown).
 - **leanprover-community.github.io/blog** (declaraciones oficiales del Lean FRO/Mathlib), **alpo.ge/remark.pdf** (`parsers: ["pdf"]`) y **heise.de/en** se leen con Firecrawl. claymath.org da solo el aviso de cookies.
 - Commons: los escaneos de las obras de Riemann están como PNG por página (`De_Bernhard_Riemann_Mathematische_Werke_NNN.png`, p. 136 = artículo de 1859 sobre los primos); las miniaturas de páginas de PDF (`page1-…pdf.jpg`) dieron error 400.
+
+## 7. Notas 2026-11-29
+- **repository.cam.ac.uk** (repositorio de la Univ. de Cambridge) se lee con Firecrawl (`parsers: ["pdf"]`): versiones en acceso abierto de capítulos de libros (p. ej. la balsa muisca, Dumbarton Oaks 2021). Útil para historia y arqueología de Latinoamérica.
+- La Enciclopedia del Banco de la República (enciclopedia.banrepcultural.org) se lee con Firecrawl, pero algunas páginas (p. ej. «Laguna_de_Guatavita») dan 404.
