@@ -1,0 +1,19 @@
+¿Qué hay dentro de un agujero negro? Grandes misterios de la ciencia 1/4 🕳️
+
+El agujero negro del centro de la galaxia M87 está a 55 millones de años luz y tiene unos 6.500 millones de veces la masa del Sol (ESO). En 2019, el Event Horizon Telescope (EHT) publicó la primera imagen de su sombra. Esa red de radiotelescopios incluía antenas en el desierto de Atacama, en Chile (ALMA y APEX), y en un volcán de México.
+
+🔭 Lo nuevo: el 11 de noviembre de 2026, un equipo de cuatro investigadores del CSIRO (Australia) publicó en Nature un análisis independiente de esos datos, con un método que no depende de la calibración y con aprendizaje automático. Su algoritmo «no sabía» cómo es un agujero negro y aun así reconstruyó el anillo: 42,2 microsegundos de arco y una masa de 6.500 ± 500 millones de soles. El director del EHT, Laurent Loinard, lo celebró como una validación independiente.
+
+✅ Lo que sabemos: el borde es el horizonte de sucesos. Dentro, la velocidad para escapar supera la de la luz, así que nada de lo que pasa ahí puede llegarnos (NASA).
+
+❓ Lo que no sabemos:
+• La singularidad: la relatividad general predice un punto central de densidad infinita. Puede ser algo físico o solo matemático, quizá la señal de que falta una teoría cuántica de la gravedad (NASA).
+• La paradoja de la información: en 1974 Stephen Hawking mostró que los agujeros negros emiten radiación y se evaporan poco a poco; en 1976 planteó que la información de lo que cayó dentro parecería perderse. La mayoría de los físicos la sigue considerando sin resolver (APS Physics).
+
+¿Qué crees que hay dentro de un agujero negro?
+
+Fuentes: Lai, Thyagarajan, Wong y Diakogiannis, Nature 659, 317–323 (2026); nota del CSIRO (12-nov-2026); NASA, «Black Hole Anatomy»; ESO, eso1907; APS Physics, «Hawking’s Black Hole Paradox…» (2026).
+
+Imágenes: M87* y Sagitario A* (EHT Collaboration, CC BY 4.0); ALMA bajo la Vía Láctea (ESO/B. Tafreshi, CC BY 4.0), Wikimedia Commons.
+
+#agujeronegro #astronomia #espacio #grandesmisterios #elcafedeschrodinger

@@ -1,0 +1,17 @@
+Faro fantasma: la ilusión óptica que te hace ver en el mar un faro que no existe, y por qué la crea tu cerebro 🌊
+
+De noche, de espaldas a un faro, los haces de luz que pasan por encima de tu cabeza parecen salir de otro faro que está delante de ti, mar adentro. Es la ilusión del «faro fantasma», descrita al menos desde 1937. En la isla Lady Elliot (Australia), el personal cuenta que los visitantes preguntan a menudo por faros que no existen.
+
+🧠 La explicación: en la oscuridad casi no hay pistas para saber a qué distancia está una luz, así que el cerebro tira de lo que espera ver según la experiencia (lo que los científicos llaman inferencia bayesiana). El resultado es que subestima las distancias lejanas, y los haces, que en realidad se separan, parecen juntarse en un punto delante de ti.
+
+🥽 El experimento: Charles Kemp, Weilun Xu y Simon Cropper (Universidad de Melbourne y EPFL) predijeron que la ilusión empieza cuando estás a unos 67 metros del faro. Lo probaron con gafas de realidad virtual: 31 voluntarios (30 en la prueba del faro) y medianas de 75 y 112,5 metros según el método; en conjunto, unos 67-95 metros. Los textos antiguos hablaban de 1 y 4 km.
+
+⚠️ Letra pequeña: el experimento es en realidad virtual, con un haz en una escena oscura, no en un faro de verdad. La teoría explica uno de los factores propuestos; otros (la perspectiva, el brillo hacia el horizonte) también pueden influir.
+
+¿Has visto alguna vez una ilusión así en el mar?
+
+Fuente: Kemp, Xu y Cropper, «A Bayesian Account of the Phantom Lighthouse Illusion», Open Mind (MIT Press, 2026, acceso abierto, CC BY 4.0). Tema visto en Muy Interesante.
+
+Fotos: faro del río Umpqua (Oregón), Anita Ritenour (CC BY 2.0); faro de la isla Lady Elliot, Walloper69 (CC BY-SA 3.0), Wikimedia Commons. Ninguna es del estudio.
+
+#ilusionoptica #faros #cerebro #percepcion #elcafedeschrodinger
