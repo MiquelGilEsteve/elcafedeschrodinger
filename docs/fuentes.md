@@ -127,3 +127,9 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 ## 7. Notas 2026-11-29
 - **repository.cam.ac.uk** (repositorio de la Univ. de Cambridge) se lee con Firecrawl (`parsers: ["pdf"]`): versiones en acceso abierto de capítulos de libros (p. ej. la balsa muisca, Dumbarton Oaks 2021). Útil para historia y arqueología de Latinoamérica.
 - La Enciclopedia del Banco de la República (enciclopedia.banrepcultural.org) se lee con Firecrawl, pero algunas páginas (p. ej. «Laguna_de_Guatavita») dan 404.
+
+## 20. Notas 2026-11-30
+- **direct.mit.edu** (revista Open Mind, MIT Press, acceso abierto) se lee entero con Firecrawl (markdown; la página es enorme: extraer con Python del archivo guardado). **csiro.au/en/news** (notas del CSIRO, Australia) también.
+- **physics.aps.org** (APS Physics) sale con extracto útil en `firecrawl_search`: buena fuente de historia de la física (p. ej. la paradoja de la información de Hawking).
+- Para elegir fotos de Commons: la API de búsqueda con Firecrawl (`formats: ["rawHtml"]`) y luego `formats: ["screenshot"]` de la página File: (la URL de storage.googleapis.com se descarga con curl) para ver la miniatura.
+- Render local: `pip install requests edge-tts`, `pip install --ignore-installed pillow` y `pip install playwright==1.63.0`, lanzando con `executable_path="/opt/pw-browsers/chromium"`. La voz del Reel (edge-tts) falla en la sesión («No server date in headers»: speech.platform.bing.com bloqueado); GitHub sí la genera.
