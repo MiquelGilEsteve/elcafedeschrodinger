@@ -1,0 +1,19 @@
+Hackeo a 1Password: qué datos se robaron y qué hacer si usas un gestor de contraseñas 🔐
+
+El 19 de noviembre de 2026, 1Password empezó a investigar señales de que un atacante había entrado en la cuenta corporativa de GitHub de un empleado. Con ella accedió al código fuente y subió código malicioso a servicios internos, que descargaron datos administrativos de una parte de sus clientes. La empresa lo contó en su blog el 25 de noviembre.
+
+❌ Lo que se llevó: nombres y correos, identificadores de cuenta, fechas de creación y último inicio de sesión, claves públicas (públicas por diseño), parámetros del protocolo SRP (que, según la empresa, no sirven para entrar en la cuenta) y algunos tokens de enlaces de invitación y de recuperación. También copió código fuente privado y entró en su sistema de integración continua.
+
+✅ Lo que NO se llevó: las bóvedas ni lo que hay dentro, las claves que las protegen, ni las contraseñas de las cuentas ni la clave secreta (1Password no las guarda). La empresa dice que no ha encontrado cuentas de usuarios tomadas.
+
+🛠️ Lo que hizo: desactivó la cuenta afectada, cambió todas las credenciales internas expuestas, alargó los códigos de invitación y recuperación de 6 cifras a 10 caracteres y contrató a expertos independientes. Publicará un análisis completo en las próximas semanas.
+
+👀 Qué hacer: desconfía de correos, mensajes o llamadas inesperadas que hablen de 1Password, invitaciones o recuperación de cuenta. Escribe tú la dirección de la web o abre la app oficial en lugar de pulsar enlaces. Y en tus cuentas importantes, activa la verificación en dos pasos.
+
+¿Usas un gestor de contraseñas o las recuerdas de memoria?
+
+Fuentes: 1Password, «Update on a security incident involving 1Password's backend systems» (25-nov-2026); BleepingComputer (25-nov-2026). Tema visto en Xataka.
+
+Foto ilustrativa: llave y computadora portátil, Nikowsk (CC BY-SA 4.0), Wikimedia Commons.
+
+#ciberseguridad #contraseñas #1password #hackeo #elcafedeschrodinger
