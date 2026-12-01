@@ -133,3 +133,7 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - **physics.aps.org** (APS Physics) sale con extracto útil en `firecrawl_search`: buena fuente de historia de la física (p. ej. la paradoja de la información de Hawking).
 - Para elegir fotos de Commons: la API de búsqueda con Firecrawl (`formats: ["rawHtml"]`) y luego `formats: ["screenshot"]` de la página File: (la URL de storage.googleapis.com se descarga con curl) para ver la miniatura.
 - Render local: `pip install requests edge-tts`, `pip install --ignore-installed pillow` y `pip install playwright==1.63.0`, lanzando con `executable_path="/opt/pw-browsers/chromium"`. La voz del Reel (edge-tts) falla en la sesión («No server date in headers»: speech.platform.bing.com bloqueado); GitHub sí la genera.
+
+## 21. Notas 2026-12-01
+- **1password.com/blog** y **bleepingcomputer.com** se leen enteros con Firecrawl (markdown). **news.mit.edu** también (fecha y cifras); nature.com (Nature Aging) con `query` + `directQuote` da resumen, participantes y licencia. **ninds.nih.gov** (Brain Basics) para cifras básicas de sueño. pubmed.ncbi.nlm.nih.gov da resúmenes de artículos antiguos.
+- Commons: la API `action=query&titles=File:A|File:B&prop=imageinfo&iiextmetadatafilter=LicenseShortName|Artist` comprueba varias licencias en una llamada; limitar `gsrlimit` (~15) en búsquedas para no recibir respuestas enormes.
