@@ -137,3 +137,10 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 ## 21. Notas 2026-12-01
 - **1password.com/blog** y **bleepingcomputer.com** se leen enteros con Firecrawl (markdown). **news.mit.edu** también (fecha y cifras); nature.com (Nature Aging) con `query` + `directQuote` da resumen, participantes y licencia. **ninds.nih.gov** (Brain Basics) para cifras básicas de sueño. pubmed.ncbi.nlm.nih.gov da resúmenes de artículos antiguos.
 - Commons: la API `action=query&titles=File:A|File:B&prop=imageinfo&iiextmetadatafilter=LicenseShortName|Artist` comprueba varias licencias en una llamada; limitar `gsrlimit` (~15) en búsquedas para no recibir respuestas enormes.
+
+## 22. Notas 2026-12-02
+- **sfstandard.com** (The San Francisco Standard) y **cnnespanol.cnn.com** se leen enteros con Firecrawl (markdown). **finance.yahoo.com** reproduce artículos de Bloomberg completos (respuesta muy grande: extraer con python del archivo guardado). wsj.com es de pago: buscar la cifra en la fuente que cita (Compass, Redfin).
+- **news.rub.de** (Universidad del Ruhr en Bochum) se lee con Firecrawl: buenas notas de neurociencia con enlace al artículo.
+- Ver fotos de Commons antes de elegirlas: `firecrawl_scrape` de la página File: con `formats: ["screenshot"]` devuelve una URL de storage.googleapis.com que **sí se descarga con curl** desde la sesión; luego se abre el PNG con Read. Las miniaturas de upload.wikimedia.org dan 400 vía Firecrawl.
+- Commons `Special:MediaSearch?search=…&type=image` con `formats: ["screenshot","links"]` da una cuadrícula de miniaturas + los nombres de archivo: útil para elegir foto.
+- Render local (2026-12-02): `python3 -m pip install requests edge-tts playwright` + `--ignore-installed pillow`; si la versión de Playwright pide otro navegador (`chromium_headless_shell-1255`), basta con un enlace simbólico a `/opt/pw-browsers/chromium_headless_shell-1243`. La voz sigue fallando en la sesión (speech.platform.bing.com bloqueado).
