@@ -144,3 +144,11 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - Ver fotos de Commons antes de elegirlas: `firecrawl_scrape` de la página File: con `formats: ["screenshot"]` devuelve una URL de storage.googleapis.com que **sí se descarga con curl** desde la sesión; luego se abre el PNG con Read. Las miniaturas de upload.wikimedia.org dan 400 vía Firecrawl.
 - Commons `Special:MediaSearch?search=…&type=image` con `formats: ["screenshot","links"]` da una cuadrícula de miniaturas + los nombres de archivo: útil para elegir foto.
 - Render local (2026-12-02): `python3 -m pip install requests edge-tts playwright` + `--ignore-installed pillow`; si la versión de Playwright pide otro navegador (`chromium_headless_shell-1255`), basta con un enlace simbólico a `/opt/pw-browsers/chromium_headless_shell-1243`. La voz sigue fallando en la sesión (speech.platform.bing.com bloqueado).
+
+## 7. Notas 2026-12-04
+- **Licencia de Commons sin leer toda la página:** `firecrawl_scrape` con `formats: ["markdown"]` e `includeTags: [".licensetpl", ".fileinfotpl-type-information"]` devuelve solo la licencia exacta (versión) y la ficha (autor, fecha, fuente). Mucho más corto que la página entera.
+- **ESO** (eso.org/public/images/<id>/): Firecrawl lee la ficha (crédito, tipo «Photographic», tamaños). URL directa: `cdn.eso.org/images/publicationjpg/<id>.jpg` (~3 MB) o `/images/large/<id>.jpg`. Licencia CC BY 4.0 (página /public/outreach/copyright/). Útil para Chile: eso2607a, una hora de satélites sobre Atacama.
+- **planet4589.org/space/stats/active.html** (Jonathan McDowell): recuento de satélites activos y Starlink, con fecha; se lee con Firecrawl.
+- **docs.fcc.gov/public/attachments/<DOC>.txt** (notas y órdenes de la FCC) se leen con Firecrawl; desde el shell, 403.
+- **handelsblatt.com**: Firecrawl lee los primeros párrafos de los artículos de pago (cita y contexto) y los metadatos (fecha y autor).
+
