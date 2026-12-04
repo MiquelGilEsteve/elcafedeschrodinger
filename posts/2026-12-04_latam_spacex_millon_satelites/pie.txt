@@ -1,0 +1,17 @@
+SpaceX y el millón de satélites: Estados Unidos autoriza la red Starmind de centros de datos en órbita y los astrónomos protestan.
+
+🛰️ Qué se aprobó: el 25 de noviembre de 2026, la Comisión Federal de Comunicaciones de EE. UU. (FCC) autorizó a SpaceX a desplegar Starmind, una constelación de hasta 1 millón de satélites en órbita baja que funcionarían como centros de datos de inteligencia artificial, con energía solar. Es la primera autorización de este tipo, según la FCC. Según la Sociedad Astronómica Estadounidense, SpaceX debe empezar el despliegue antes de 2033, tener 100.000 satélites en 2035 y el millón completo en 2040.
+
+📊 Para comparar: el astrofísico Jonathan McDowell contaba el 26 de noviembre 17.316 satélites activos en órbita, de los que 11.177 son Starlink. Un millón son casi 58 veces todos los que funcionan hoy.
+
+🔭 Por qué preocupa: la Sociedad Astronómica Estadounidense (AAS) se declaró «consternada»: satélites más grandes y brillantes, interferencias de radio, calor que aumenta el fondo infrarrojo del cielo, contaminación por lanzamientos y reentradas y más riesgo de choques. El Observatorio Europeo Austral (ESO), con sus telescopios en el desierto de Atacama (Chile), dice que el proyecto cambiaría el cielo nocturno de todo el planeta y pide mecanismos internacionales. La FCC respondió que la astronomía óptica y el medio ambiente quedan fuera de sus competencias.
+
+⚖️ Ojo: de momento es un permiso, con plazo hasta 2033 para empezar. Amazon, rival de SpaceX, dijo a la FCC que construir la red llevaría «siglos».
+
+¿Crees que vale la pena llenar el cielo de satélites para tener más inteligencia artificial?
+
+Fuentes: FCC, autorización DA 26-1273 y nota de prensa (25-nov-2026); AAS (25-nov-2026); ESO, comunicado eso2614 (26-nov-2026); J. McDowell, planet4589.org; CNBC (25-nov-2026). Visto en El País.
+
+Fotos: satélites sobre Atacama, F. Kamphues, ESO/M. Kornmesser, CC BY 4.0; satélites Starlink apilados, SpaceX, CC0; estelas en Cerro Tololo, CTIO/NOIRLab/NSF/AURA/DECam DELVE Survey, CC BY 4.0.
+
+#SpaceX #satelites #astronomia #Chile #elcafedeschrodinger
