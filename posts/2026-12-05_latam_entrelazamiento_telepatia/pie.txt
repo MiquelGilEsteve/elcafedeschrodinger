@@ -1,0 +1,17 @@
+Entrelazamiento cuántico y telepatía entre gemelos o entre madre e hijo: ¿tiene algo que ver la física cuántica? No.
+
+🔗 Qué es el entrelazamiento: una correlación muy fuerte entre dos partículas; al medir una, sabes qué resultado saldrá en la otra, aunque estén lejos. Es real y está más que comprobado: en 2017 el satélite chino Micius repartió pares de fotones entrelazados entre dos estaciones separadas 1.203 km (Science), y Alain Aspect, John Clauser y Anton Zeilinger ganaron el Nobel de Física 2022 por sus experimentos con fotones entrelazados.
+
+🚫 Por qué no sirve para la telepatía:
+1. No transmite información. Cada resultado sale al azar; la coincidencia solo se descubre al comparar los resultados por un canal normal (teorema de no comunicación). Incluso la «teleportación cuántica» necesita enviar datos de forma clásica.
+2. Es muy frágil. El calor y el ruido lo destruyen (decoherencia). Max Tegmark calculó en 2000 (Physical Review E) que en el cerebro se perdería en entre 10⁻¹³ y 10⁻²⁰ segundos, mientras que las neuronas trabajan en escalas de 0,001 a 0,1 segundos. Hay investigadores que discuten esos cálculos, pero ni así el entrelazamiento permitiría enviar mensajes.
+
+👯 ¿Y entonces? La investigadora en computación cuántica Jara Juana Bermejo Vega (Universidad de Granada) lo explica en El País: casi siempre hay comunicación previa. Si dos personas que comparten mucho piensan a la vez en lo mismo, suele ser porque han hablado o vivido lo mismo antes, no por una conexión «mágica».
+
+¿Te ha pasado pensar lo mismo que alguien cercano al mismo tiempo?
+
+Fuentes: J. J. Bermejo Vega, «Las científicas responden», El País (1-dic-2025); M. Tegmark, Phys. Rev. E 61, 4194 (2000); J. Yin et al., Science 356, 1140 (2017); nota de prensa del Nobel de Física 2022 (nobelprize.org).
+
+Foto de portada: modelo de cera de un cerebro humano (Europa, 1801-1850) · Wellcome Collection · CC BY 4.0 (Wikimedia Commons).
+
+#fisicacuantica #entrelazamientocuantico #telepatia #cerebro #elcafedeschrodinger
