@@ -152,3 +152,7 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - **docs.fcc.gov/public/attachments/<DOC>.txt** (notas y órdenes de la FCC) se leen con Firecrawl; desde el shell, 403.
 - **handelsblatt.com**: Firecrawl lee los primeros párrafos de los artículos de pago (cita y contexto) y los metadatos (fecha y autor).
 
+## 23. Notas 2026-12-05
+- **en.yna.co.kr** (Yonhap en inglés), **english.hani.co.kr** (Hankyoreh), **aljazeera.com** y **theguardian.com** se leen enteros con Firecrawl (markdown). chosun.com y koreajoongangdaily.com salen con extracto útil en `firecrawl_search`.
+- **nobelprize.org** (notas de prensa) y **elpais.com** (artículos de «Las científicas responden») se leen con Firecrawl.
+- Fotos de física cuántica en Commons: casi todo son esquemas o fotos pequeñas con etiquetas (Category:Quantum_entanglement). Para temas abstractos, Wellcome Collection en Commons (CC BY 4.0) tiene buenos objetos reales sobre fondo neutro (p. ej. modelos anatómicos).
