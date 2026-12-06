@@ -1,0 +1,17 @@
+Enfriador solar de barro de Camerún: el ingeniero Didier Dinamou enfría cuartos con arcilla, agua y un panel solar, sin aire acondicionado.
+
+🏺 Cómo funciona: es enfriamiento por evaporación, el mismo principio del cántaro o la olla de barro que mantiene fresca el agua. Una bomba lleva agua de un depósito a unos tubos de arcilla porosa; un ventilador empuja el aire caliente entre ellos y, al evaporarse, el agua absorbe calor (cada litro que se evapora se lleva unos 2.440 kilojulios). El aire sale más fresco. No tiene compresor ni gas refrigerante: un panel solar alimenta la bomba y el ventilador, y también trae luz y un puerto USB.
+
+🌡️ Las cifras, con cuidado: según su inventor (citado por Science et Vie), el aparato dejó un cuarto a 25 °C con 48 °C afuera. Otros reportes hablan de bajar de unos 36 a 25 °C. Son pruebas del propio inventor; no hay una medición independiente publicada. Dinamou calcula un costo de unos 90.000 francos CFA (unos 137 euros). Es un prototipo: nació como su proyecto de fin de carrera en la Escuela Politécnica de Maroua (nota: 18,5 sobre 20).
+
+💧 El límite: según el Departamento de Energía de EE. UU., los enfriadores evaporativos rinden en climas secos; con mucha humedad el agua se evapora peor y enfrían menos. Además gastan agua.
+
+🏆 Su empresa, Diwa Innovation, ganó en marzo de 2024 el primer premio EDF Pulse Africa (427 startups participantes) con otro invento: un refrigerador solar de barro para conservar alimentos y medicinas.
+
+¿En tu ciudad funcionaría, o el calor allá es húmedo?
+
+Fuentes: Journal du Cameroun (nov. 2026, que cita a Science et Vie); The Daily Galaxy (17-nov-2026); EDF, ganadores de EDF Pulse Africa 2023 (8-mar-2024); Afrik-Jeunes, entrevista a Didier Dinamou (3-abr-2024); Building America Solution Center, Departamento de Energía de EE. UU.
+
+Fotos: enfriador tradicional de barro del Sahel (no es el aparato de Dinamou) · Peter Rinker · CC BY-SA 3.0; Maroua desde el monte Mayo Ibé · DDR237 · CC BY-SA 4.0 (Wikimedia Commons).
+
+#Camerun #energiasolar #inventos #ciencia #elcafedeschrodinger
