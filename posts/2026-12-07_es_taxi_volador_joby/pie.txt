@@ -1,0 +1,17 @@
+Taxi volador eléctrico de Joby Aviation: despega en vertical, vuela a 322 km/h y está en la última fase de la certificación de la FAA.
+
+🚁 Qué es: un avión eléctrico de despegue y aterrizaje vertical (eVTOL) de la empresa californiana Joby Aviation. Lleva un piloto y 4 pasajeros (y 4 maletas de mano), tiene 6 hélices eléctricas de 5 palas, 4 baterías y pesa hasta 2.400 kg. Velocidad máxima: 200 mph (unos 322 km/h).
+
+🔄 El truco: las 6 hélices basculan. En posición vertical empujan hacia arriba y el aparato despega y aterriza como un helicóptero; luego giran 90 grados hacia delante y vuela sostenido por las alas, como un avión. El cambio se hace entre 45 y 90 nudos (unos 83-167 km/h).
+
+🔇 El ruido: según la propia empresa, en crucero se oye a 45 dBA desde 500 m de altura y a 65 dBA al aterrizar, medido a 100 m. Joby lo compara con «el viento entre los árboles».
+
+⚖️ Lo que aún falta: todavía no transporta pasajeros. Joby dice estar en la quinta y última fase de la certificación de tipo de la FAA, pero no ha dado fecha para obtenerla. Ha hecho vuelos de demostración en Texas y Florida dentro del programa eIPP del Gobierno de EE. UU. (29-oct-2026, sobre Tampa) y espera los primeros vuelos comerciales en 2027. Dubái, donde Joby operará el servicio de taxi aéreo, apunta al primer semestre de 2027.
+
+¿Te subirías a un taxi volador eléctrico?
+
+Fuentes: Joby Aviation, ficha técnica (jobyaviation.com/technology) y resultados del tercer trimestre de 2026 (4-nov-2026); AVweb, «Joby, Archer Push Initial Passenger Operations to 2027» (12-nov-2026); The National, «Dubai targets first half of 2027 for commercial air taxi launch» (20-nov-2026).
+
+Fotos: el aparato de Joby en la base aérea de Edwards (California), 2023 · Harlan Huntington, U.S. Air Force · dominio público (Wikimedia Commons).
+
+#taxivolador #evtol #aviacion #jobyaviation #elcafedeschrodinger
