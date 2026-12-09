@@ -1,0 +1,17 @@
+Enzima del CSIC que rompe plásticos termoestables, los considerados no reciclables: por primera vez se degrada con una enzima una resina de poliéster de materiales compuestos.
+
+🧱 El problema: los plásticos termoestables (resinas de poliéster, epoxi…) forman una red tridimensional de enlaces que los hace ligeros, resistentes y duraderos. Se usan en coches, aviones y construcción, a menudo reforzados con fibra de vidrio o de carbono. Pero no se pueden fundir ni volver a moldear: hoy buena parte acaba en vertederos o incinerada.
+
+🍄 La solución que proponen: un equipo internacional coliderado por Miguel Alcalde (Instituto de Catálisis y Petroleoquímica, CSIC) y la empresa EvoEnzyme tomó una cutinasa, una enzima del hongo Fusarium solani, y la mejoró por evolución dirigida y diseño por ordenador. La variante RancoR tiene 19 mutaciones, es hasta 22 veces más activa frente a una molécula de prueba y es más estable: su temperatura de desnaturalización sube 11 °C. Además, sus socios industriales rediseñaron una resina comercial para que la enzima pueda cortarla.
+
+📊 Resultado: a 40 °C, en 5 horas, RancoR liberó unas 4 veces más productos de degradación que la enzima original. Según los autores, es el primer caso documentado de degradación con enzimas de una resina de poliéster compleja de materiales compuestos termoestables.
+
+⚠️ La letra pequeña: funciona con la resina rediseñada, no con cualquier plástico. Y es lento: en 15 días deshizo alrededor del 1 % de la masa de la resina. Los propios investigadores dicen que es una fase inicial y que habrá que mejorar mucho la eficiencia antes de pensar en la industria.
+
+¿Crees que algún día podremos reciclar todo el plástico?
+
+Fuentes: M. Dolz et al., «Enzymatic degradation of a polyester-based thermoset composite resin by an engineered cutinase from Fusarium solani», Science Advances (20-nov-2026), doi:10.1126/sciadv.aej7906; nota de prensa del CSIC (23-nov-2026).
+
+Imagen: Fusarium solani al microscopio, Josef Reischig (CC BY-SA 3.0, Wikimedia Commons). Resto: ilustraciones propias.
+
+#reciclaje #plasticos #csic #biotecnologia #elcafedeschrodinger
