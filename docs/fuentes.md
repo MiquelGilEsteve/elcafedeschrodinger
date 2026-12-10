@@ -168,3 +168,7 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - **Figuras de PLOS ONE desde la sesión:** `firecrawl_scrape` de `journals.plos.org/plosone/article/figure/image?size=large&id=<doi>.g00N` devuelve en `metadata.url` una URL firmada de `corpus-prod…r2.cloudflarestorage.com` que **sí se descarga con curl** (curl directo a journals.plos.org da 000). Así se pueden ver y recortar las figuras (CC BY 4.0) y subir el recorte a la carpeta del post como `foto` local (ruta relativa a la carpeta; `preparar.py` la admite).
 - **csic.es/es/actualidad-del-csic/…** y **science.org** (Science Advances, texto completo) se leen con Firecrawl (markdown; a veces hay que repetir por tiempo de espera). **ecoinventos.com** se lee y enlaza la nota del CSIC y el DOI.
 - `firecrawl_search` con `sources: ["news"]` y `tbs: "qdr:w"` sigue siendo la mejor forma de encontrar temas de España y Latinoamérica (así salieron la enzima del CSIC y el escorpión de Ascotán).
+
+## 7. Notas 2026-12-10 (defensa y clima)
+- Defensa: **sipri.org** (fact sheets de gasto militar), **fas.org/initiative/status-world-nuclear-forces/** (cabezas nucleares), **nato.int** (informe anual de gasto, PDF) y **fe-ddis.dk** (evaluaciones de amenaza de la inteligencia danesa, PDF en inglés) se leen con Firecrawl. IISS Military Balance es de pago: no usar cifras que solo citen agregadores.
+- Clima/atmósfera: la ficha de estelas EPA/FAA/NOAA (epa.gov, jul. 2025), iopscience.iop.org (ERL, acceso abierto) y gob.mx (SEMARNAT, Agricultura) se leen con Firecrawl.
