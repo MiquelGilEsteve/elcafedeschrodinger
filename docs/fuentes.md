@@ -172,3 +172,8 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 ## 7. Notas 2026-12-10 (defensa y clima)
 - Defensa: **sipri.org** (fact sheets de gasto militar), **fas.org/initiative/status-world-nuclear-forces/** (cabezas nucleares), **nato.int** (informe anual de gasto, PDF) y **fe-ddis.dk** (evaluaciones de amenaza de la inteligencia danesa, PDF en inglés) se leen con Firecrawl. IISS Military Balance es de pago: no usar cifras que solo citen agregadores.
 - Clima/atmósfera: la ficha de estelas EPA/FAA/NOAA (epa.gov, jul. 2025), iopscience.iop.org (ERL, acceso abierto) y gob.mx (SEMARNAT, Agricultura) se leen con Firecrawl.
+
+## 8. Notas 2026-12-11 (historia)
+- Historia de España: el **Centro de Información Documental de Archivos del Ministerio de Cultura** (cultura.gob.es/…/cida/…/guias-de-lectura/guerra-independencia/…) tiene fichas con cifras y fechas de la Guerra de la Independencia (Bailén, llegada de Napoleón) y enlaces a PARES. **historia-hispanica.rah.es** (RAH) da la efeméride corta. Para cifras discutidas, artículos académicos en **shs.cairn.info** (p. ej. Napoleonica. La Revue) se leen completos con Firecrawl.
+- Colombia y patrimonio sumergido: **mincultura.gov.co/noticias**, **icanh.gov.co/prensa** y **dimar.mil.co** se leen con Firecrawl; **cambiocolombia.com** (Cambio) publica documentos del arbitraje del galeón San José. **whoi.edu** (notas de prensa) también se lee.
+- Desde la sesión siguen bloqueados para curl commons.wikimedia.org, upload.wikimedia.org y speech.platform.bing.com (la voz del Reel solo se genera en GitHub).
