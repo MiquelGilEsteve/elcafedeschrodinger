@@ -2,7 +2,7 @@ name: Preparar y publicar en Instagram
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # cada 15 min (GitHub puede retrasarlo unos minutos)
+    - cron: "7,22,37,52 * * * *"   # cada 15 min, fuera de los minutos más saturados de GitHub (aun así puede retrasarse horas)
   push:
     paths: ["posts/**", "scripts/**", "render/**", ".github/workflows/publicar.yml"]
   workflow_dispatch:

@@ -13,7 +13,7 @@ import datetime as dt, json, os, pathlib, sys, time
 import requests
 
 RAIZ = pathlib.Path(__file__).resolve().parents[1]
-MAX_RETRASO_H = 6
+MAX_RETRASO_H = 24  # GitHub retrasa a veces el cron varias horas: mejor tarde que perdido
 REEL_PENDIENTE_H = 24  # Reels que faltan en posts publicados hace menos de esto se suben (uno por pasada)
 # Si Instagram bloquea la acción (código 4 / subcódigo 2207051, «se ha bloqueado la acción»), insistir cada 15 min
 # puede alargar el bloqueo: se apunta en posts/_bloqueo_instagram.json y no se reintenta hasta pasadas PAUSA_BLOQUEO_H horas.

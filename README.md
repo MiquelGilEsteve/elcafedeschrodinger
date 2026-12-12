@@ -8,7 +8,7 @@ Publica en Instagram (@elcafedeschrodinger) los carruseles que prepara Claude ca
    - descarga las fotos reales (`foto_url`) y renderiza las diapositivas con `render/render_impacto.py`;
    - guarda los JPG en `posts/<id>/img/` (tienen que estar en una URL pública para que Instagram los descargue);
    - cuando llega la hora, publica el carrusel con la **API oficial de Instagram** y guarda `publicado.json`.
-3. Si un post lleva más de 6 h de retraso no se publica solo (para evitar sorpresas): cambia su `publicar` y se publicará en la siguiente pasada.
+3. Si un post lleva más de 24 h de retraso no se publica solo (para evitar sorpresas): cambia su `publicar` y se publicará en la siguiente pasada.
 
 ## post.json
 ```json

@@ -65,7 +65,7 @@ Las reglas de contenido (estilo IMPACTO, rigor, titulares, horarios, registro) e
 - Rehacer imágenes: borrar `posts/<id>/img/` y subir.
 - Anular: borrar la carpeta del post antes de su hora.
 - Un post ya publicado tiene `publicado.json`: no tocarlo.
-- Si la hora de un post pasó hace más de 6 h, no se publica solo (cambiar `publicar`).
+- Si la hora de un post pasó hace más de 24 h, no se publica solo (cambiar `publicar`). El margen era de 6 h; se amplió el 12-dic-2026 porque GitHub retrasaba el cron varias horas y se perdían posts.
 
 ## Commits
 Autor: Miquel Albert <MiquelGilEsteve@users.noreply.github.com>. Terminar el mensaje con las líneas de atribución de Claude que indique la sesión.
