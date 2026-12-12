@@ -1,0 +1,19 @@
+CRISPR y Casgevy: el primer medicamento que edita el ADN, cuánto cuesta, qué ha conseguido (el caso del bebé KJ) y sus límites.
+
+✂️ Qué es: CRISPR es una herramienta que funciona como unas tijeras moleculares: corta el ADN en el punto exacto que se elige. Emmanuelle Charpentier y Jennifer Doudna recibieron por ella el Nobel de Química 2020.
+
+💉 El primer medicamento: Casgevy, de Vertex y CRISPR Therapeutics. El Reino Unido lo autorizó el 16 de noviembre de 2023, el primero del mundo, y EE. UU., el 8 de diciembre de 2023, para la anemia falciforme grave y la beta talasemia dependiente de transfusiones. Se sacan células madre de la sangre del paciente, se editan en el laboratorio para que fabriquen hemoglobina fetal y se le devuelven tras un tratamiento muy duro que vacía la médula. Su precio en EE. UU.: 2,2 millones de dólares. En España está autorizado (procedimiento europeo), pero según el buscador BIFIMED del Ministerio de Sanidad (diciembre de 2026) figura como «no financiado por resolución».
+
+👶 El bebé KJ: nació con un déficit grave de CPS1, una enfermedad metabólica rara. El Hospital Infantil de Filadelfia (CHOP) y Penn Medicine diseñaron y fabricó en unos seis meses una terapia de edición de bases solo para él; recibió tres dosis entre febrero y abril de 2025. Según el hospital (febrero de 2026), no es una cura, pero tolera más proteína, necesita menos medicación y ya camina y habla.
+
+⚠️ Los límites: la edición puede producir cambios no deseados en el ADN, los precios son enormes y hay líneas éticas. En 2018, He Jiankui anunció las primeras bebés con el ADN editado (gemelas) y en 2019 un tribunal de Shenzhen lo condenó a 3 años de prisión.
+
+No es un consejo médico.
+
+¿Crees que la sanidad pública debería pagar tratamientos de dos millones de dólares?
+
+Fuentes: MHRA (16-nov-2023); FDA (8-dic-2023 y 1-jul-2026); Vertex, informe a la SEC (8-dic-2023); BIFIMED, Ministerio de Sanidad (nomenclátor de dic. 2026); CHOP (25-feb-2026) y NEJM (2025); The Guardian (30-dic-2019).
+
+Imágenes (Wikimedia Commons): Ed Uthman (CC BY 2.0); FDA (dominio público). Resto: ilustraciones propias.
+
+#crispr #ediciongenetica #ciencia #medicina #elcafedeschrodinger
