@@ -187,3 +187,7 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 ## 10. Notas 2026-12-13 (misterio e historia)
 - **Licencias de Commons en bloque**: Firecrawl (`formats: ["rawHtml"]`) lee la API `commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist&titles=File:A.jpg|File:B.jpg&format=json` (licencia, autor, tamaño y URL de varios archivos en una llamada) y la búsqueda `list=search&srnamespace=6`. WebFetch a actu.epfl.ch y yougov.com no resuelve; con Firecrawl sí.
 - Útiles: yougov.com/en-us/articles (encuestas con fechas y muestra), mountvernon.org (Washington), diplomacy.state.gov (folleto «The Great Seal», PDF), greatseal.com (historia del Gran Sello, cita fuentes), bessel.masonicdigitaltrust.org (recuento de masones entre los fundadores; es fuente masónica, decirlo).
+
+## 11. Notas 2026-12-14 (China y origen de la vida)
+- China: **stats.gov.cn/english/PressRelease/** (comunicados anuales de la ONE: población, nacimientos, vivienda) y **english.customs.gov.cn** (tablas de importaciones por producto, en USD), **imf.org** (Artículo IV, PDF del informe) y **acq.osd.mil** (DoD Real Property Fast Facts) se leen con Firecrawl. Para Ream (Camboya): amti.csis.org.
+- Origen de la vida: nasa.gov/news-release (también en español), lostcity.washington.edu, nobelprize.org y fciencias.unam.mx (semblanzas de investigadores de la UNAM) se leen con Firecrawl.
