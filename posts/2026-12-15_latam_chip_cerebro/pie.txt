@@ -1,0 +1,15 @@
+Chip en el cerebro: Neuralink, Synchron y BrainGate. Qué consiguen ya las interfaces cerebro-computadora y qué no.
+
+🧠 Neuralink: según la empresa (25-nov-2026), más de 30 personas con parálisis grave llevan su implante en ensayos de Estados Unidos, Canadá y Reino Unido y lo usan para manejar computadoras, celulares y hasta un brazo robótico con el pensamiento. El primero fue Noland Arbaugh, en enero de 2024: tetrapléjico tras un accidente al tirarse al agua, movió el cursor y jugó ajedrez en línea. En enero de 2026 la empresa contaba 21 participantes y decía que algunos escriben hasta 40 palabras por minuto imaginando que mueven los dedos.
+
+🗣️ BrainGate (Universidad de California en Davis): Casey Harrell, de 47 años, tiene esclerosis lateral amiotrófica (ELA). Con cuatro pequeñas matrices de electrodos en la zona del cerebro que controla el habla, usó el sistema en casa más de 3.800 horas en casi dos años: unas 183.000 frases, a 56 palabras por minuto de media y con más del 99 % de acierto de palabras en pruebas controladas (Card et al., Nature Medicine, 15-jun-2026).
+
+🩸 Synchron: su implante, el Stentrode, se introduce por la vena yugular, sin abrir el cráneo. En el estudio COMMAND, los 6 pacientes pasaron un año sin efectos adversos graves causados por el aparato (resultados de 2024).
+
+⚠️ Ojo: todo esto es experimental y solo para personas con parálisis grave. Exige cirugía (salvo Synchron, que es un cateterismo) y tiene riesgos: al primer paciente de Neuralink se le soltaron muchos de los hilos del implante y hubo que compensarlo con software. No «lee la mente»: interpreta la intención de mover la mano o de hablar. El 25 de noviembre de 2026, la FDA aprobó el LINK Pivotal Study de Neuralink en personas con ELA: el primer ensayo «pivotal» (el decisivo antes de pedir permiso para venderlo) de una interfaz cerebro-computadora implantable en EE. UU.
+
+Fuentes: Neuralink (28-ene-2026 y 25-nov-2026); UC Davis Health y Card et al., Nature Medicine (15-jun-2026); Synchron, estudio COMMAND (2024).
+
+¿Te pondrías un chip en el cerebro si pudiera devolverte algo que perdiste?
+
+#Neuralink #neurociencia #interfazcerebrocomputadora #tecnologia #elcafedeschrodinger
