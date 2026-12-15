@@ -191,3 +191,8 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 ## 11. Notas 2026-12-14 (China y origen de la vida)
 - China: **stats.gov.cn/english/PressRelease/** (comunicados anuales de la ONE: población, nacimientos, vivienda) y **english.customs.gov.cn** (tablas de importaciones por producto, en USD), **imf.org** (Artículo IV, PDF del informe) y **acq.osd.mil** (DoD Real Property Fast Facts) se leen con Firecrawl. Para Ream (Camboya): amti.csis.org.
 - Origen de la vida: nasa.gov/news-release (también en español), lostcity.washington.edu, nobelprize.org y fciencias.unam.mx (semblanzas de investigadores de la UNAM) se leen con Firecrawl.
+
+
+## 7. Notas 2026-12-15
+- **API de Wikimedia Commons con Firecrawl** (`firecrawl_scrape` con `formats: ["rawHtml"]`): `commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=<términos>&prop=imageinfo&iiprop=url|extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist&format=json` devuelve archivos con licencia, autor y tamaño de una vez (mucho más rápido que adivinar categorías, que daban 404).
+- openai.com/index/…, huggingface.co/blog, metr.org/blog, neuralink.com/updates y health.ucdavis.edu se leen bien con Firecrawl.
