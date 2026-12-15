@@ -65,6 +65,7 @@ Las reglas de contenido (estilo IMPACTO, rigor, titulares, horarios, registro) e
 - Rehacer imágenes: borrar `posts/<id>/img/` y subir.
 - Anular: borrar la carpeta del post antes de su hora.
 - Un post ya publicado tiene `publicado.json`: no tocarlo.
+- Puntualidad (desde el 15-dic-2026): el cron de GitHub se retrasa horas, así que tres tareas programadas de Claude lanzan el workflow (`gh workflow run publicar.yml`) a las horas de publicación: España a las 12:01, 14:01, 19:01 y 21:01 (y jueves 20:46) de Madrid, y LATAM a las 20:01 de Ciudad de México. Si cambian los horarios de la guía, hay que cambiar también esas tareas.
 - Si la hora de un post pasó hace más de 24 h, no se publica solo (cambiar `publicar`). El margen era de 6 h; se amplió el 12-dic-2026 porque GitHub retrasaba el cron varias horas y se perdían posts.
 
 ## Commits
