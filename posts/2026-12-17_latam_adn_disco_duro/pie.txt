@@ -1,0 +1,17 @@
+Guardar datos en ADN: en un gramo caben 215 millones de gigabytes. Qué se ha guardado ya (libros, videos, un sistema operativo), cuánto dura y por qué aún no lo usamos.
+
+🧬 La cifra: en 2017, Yaniv Erlich y Dina Zielinski (Science) guardaron en ADN sintético un sistema operativo completo, una película y otros archivos, y los recuperaron sin errores. En una prueba de densidad llegaron a 215 petabytes por gramo de ADN (215 millones de gigabytes). Es una prueba de laboratorio, no un producto.
+
+📚 Antes: en 2012, George Church, Yuan Gao y Sriram Kosuri (Harvard; Science) guardaron un libro de 53.426 palabras con 11 imágenes y un programa: 5,27 millones de bits, con solo 10 bits erróneos. En 2016, Microsoft y la Universidad de Washington batieron el récord con 200 MB: un video musical en HD de OK Go, la Declaración Universal de los Derechos Humanos en más de 100 idiomas y una base de datos de semillas, entre otras cosas.
+
+⏳ Cuánto dura: el ADN más antiguo leído hasta ahora tiene unos 2 millones de años y salió de sedimentos helados de Kap København, en Groenlandia (Nature, 2022). Seco y protegido de la luz y el calor, puede durar milenios, y nunca quedará obsoleto como un disquete: siempre sabremos leer ADN.
+
+💸 El problema: escribir ADN sigue siendo caro y lento. En 2019, la primera máquina totalmente automática (Microsoft y la U. de Washington) tardó 21 horas en guardar y leer la palabra «hello» (5 bytes). En 2026, Thomas Heinis (Imperial College) decía a la BBC que todavía es «demasiado caro» y que en la escritura no ha llegado el gran avance. En julio de 2026, Harvard presentó un chip que escribe 64 secuencias de ADN a la vez con electricidad y agua (Nature Electronics).
+
+📸 Portada: secuenciadores de ADN en BGI (Hong Kong), las máquinas que leen el ADN para recuperar los datos.
+
+Fuentes: Science (Church et al., 2012; Erlich y Zielinski, 2017); Universidad de Washington (2016 y 2019); Scientific Reports (2019); Nature (Kjær et al., 2022).
+
+¿Qué guardarías tú en ADN para dentro de mil años?
+
+#adn #almacenamientodedatos #tecnologia #biotecnologia #elcafedeschrodinger
