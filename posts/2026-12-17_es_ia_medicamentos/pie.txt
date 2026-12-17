@@ -1,0 +1,17 @@
+Fármacos diseñados por inteligencia artificial: rentosertib, el primero con diana y molécula elegidas por una IA, entra en la fase 3 de ensayos clínicos. Y AlphaFold, el Nobel que lo empezó todo.
+
+🧬 AlphaFold: en 2020, Demis Hassabis y John Jumper (Google DeepMind) presentaron AlphaFold2, una IA que predice la forma 3D de las proteínas a partir de su secuencia, un problema de 50 años. Con ella se ha predicho la estructura de casi todos los 200 millones de proteínas conocidas. Nobel de Química 2024, compartido con David Baker (diseño de proteínas).
+
+💊 El fármaco: rentosertib (Insilico Medicine), para la fibrosis pulmonar idiopática, una enfermedad que va dejando cicatrices en el pulmón. La IA de la empresa eligió una diana nueva (la proteína TNIK) y diseñó la molécula. En la fase 2a (71 pacientes en 22 hospitales de China, 12 semanas; Nature Medicine, junio de 2025), la capacidad vital forzada subió una media de 98,4 ml con la dosis de 60 mg al día, frente a una bajada de 20,3 ml con placebo. Los efectos adversos fueron parecidos entre grupos, aunque con la dosis alta hubo 3 agudizaciones de la enfermedad frente a 1 con placebo.
+
+🏥 Ahora: el 7 de julio de 2026 empezó la fase 3, con 320 pacientes en 47 hospitales de China y 52 semanas de tratamiento. Según la propia Insilico, es el primer fármaco con diana descubierta y molécula diseñada por IA que llega a esta fase. Todavía no está aprobado por ninguna agencia.
+
+⏱️ Lo que acelera la IA: según Insilico, llega a un candidato para ensayos en 12-18 meses, frente a los 2,5-4 años habituales. Pero los ensayos en personas siguen llevando años. En noviembre, su director, Alex Zhavoronkov, probó en sí mismo otro fármaco de su IA, un analgésico, en un ensayo con una sola persona en Emiratos; expertos como Peter Pitts, exalto cargo de la FDA, lo criticaron (The Scientist, 9-dic-2026).
+
+Esto no es un consejo médico.
+
+Fuentes: Nature Medicine (Xu et al., 2025); Insilico Medicine (7-jul-2026); nobelprize.org; The Scientist (9-dic-2026).
+
+¿Te tomarías un medicamento diseñado por una IA?
+
+#inteligenciaartificial #medicamentos #alphafold #fibrosispulmonar #elcafedeschrodinger
