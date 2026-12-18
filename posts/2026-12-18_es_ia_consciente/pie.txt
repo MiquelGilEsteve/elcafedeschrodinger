@@ -1,0 +1,17 @@
+¿Puede ser consciente una inteligencia artificial? El 67 % cree que ChatGPT podría sentir algo, pero un informe de 19 expertos concluye que ninguna IA actual lo es. Lo que dicen los datos.
+
+📊 La encuesta: Clara Colombatto y Stephen Fleming (University College London) preguntaron a 300 personas de EE. UU. si ChatGPT puede tener experiencias conscientes, en una escala de 1 a 100. Un tercio (33 %) respondió que «claramente no»; el 67 % le atribuyó alguna posibilidad, y cuanto más lo usaban, más consciencia le atribuían (Neuroscience of Consciousness, 2024). Es una muestra pequeña y de un solo país.
+
+🧠 El informe: en agosto de 2023, 19 investigadores de neurociencia, filosofía e IA (Patrick Butlin, Robert Long, Yoshua Bengio y otros) sacaron de las principales teorías científicas de la consciencia una lista de «indicadores» y revisaron varias IA de entonces. Conclusión: ninguna IA actual parece consciente, pero no hay barreras técnicas evidentes para construir una que cumpla esos indicadores. Es un análisis teórico, no un experimento.
+
+🔬 El experimento: en octubre de 2025, Anthropic «inyectó» conceptos en la actividad interna de su modelo Claude Opus 4.1 y le preguntó si notaba algo raro. Con el mejor método, lo detectó solo un 20 % de las veces. La empresa insiste en que el resultado no dice si Claude es consciente.
+
+⚖️ El debate: Anthropic tiene un equipo de «bienestar de los modelos» y Google DeepMind ha contratado al filósofo Henry Shevlin; Mustafa Suleyman (Microsoft AI) escribió en septiembre que las IA no son conscientes, no sienten ni sufren (Fortune, 21-nov-2026). Hoy no hay ninguna prueba de que una IA sea consciente.
+
+📸 Portada: el superordenador MareNostrum 4 del Barcelona Supercomputing Center (foto ilustrativa, no aparece en los estudios).
+
+Fuentes: Colombatto y Fleming, Neuroscience of Consciousness (2024); Butlin et al., arXiv 2308.08708 (2023); Anthropic, «Signs of introspection in large language models» (2025); Fortune (21-nov-2026).
+
+¿Tú crees que una IA podrá llegar a sentir algo?
+
+#inteligenciaartificial #consciencia #chatgpt #neurociencia #elcafedeschrodinger
