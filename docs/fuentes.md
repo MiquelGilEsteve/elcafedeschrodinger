@@ -196,3 +196,8 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 ## 7. Notas 2026-12-15
 - **API de Wikimedia Commons con Firecrawl** (`firecrawl_scrape` con `formats: ["rawHtml"]`): `commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=<términos>&prop=imageinfo&iiprop=url|extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist&format=json` devuelve archivos con licencia, autor y tamaño de una vez (mucho más rápido que adivinar categorías, que daban 404).
 - openai.com/index/…, huggingface.co/blog, metr.org/blog, neuralink.com/updates y health.ucdavis.edu se leen bien con Firecrawl.
+
+## 8. Notas 2026-12-19
+- WebFetch no llega a notebookcheck.net ni ibtimes.co.uk (dominio no permitido), pero Firecrawl sí los lee. sonyinteractive.com/en/our-company/business-data-sales/ (ventas oficiales de PlayStation por trimestre) y sbs.com.au se leen con Firecrawl.
+- El PDF de Sarah Thomason sobre xenoglosia (public.websites.umich.edu/~thomason/papers/xenogl.pdf) se lee con Firecrawl (`parsers: ["pdf"]`).
+- Render local: el paquete pip `playwright` busca chromium_headless_shell-1260; basta con un directorio con enlaces simbólicos a /opt/pw-browsers/*-1243 y `PLAYWRIGHT_BROWSERS_PATH` apuntando a él. speech.platform.bing.com sigue bloqueado en la sesión (el Reel con voz se hace en GitHub).
