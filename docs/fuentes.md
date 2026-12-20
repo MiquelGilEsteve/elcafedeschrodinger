@@ -201,3 +201,7 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - WebFetch no llega a notebookcheck.net ni ibtimes.co.uk (dominio no permitido), pero Firecrawl sí los lee. sonyinteractive.com/en/our-company/business-data-sales/ (ventas oficiales de PlayStation por trimestre) y sbs.com.au se leen con Firecrawl.
 - El PDF de Sarah Thomason sobre xenoglosia (public.websites.umich.edu/~thomason/papers/xenogl.pdf) se lee con Firecrawl (`parsers: ["pdf"]`).
 - Render local: el paquete pip `playwright` busca chromium_headless_shell-1260; basta con un directorio con enlaces simbólicos a /opt/pw-browsers/*-1243 y `PLAYWRIGHT_BROWSERS_PATH` apuntando a él. speech.platform.bing.com sigue bloqueado en la sesión (el Reel con voz se hace en GitHub).
+
+## 9. Notas 2026-12-20
+- Economía: newzoo.com/key-numbers (cifras vigentes del mercado de videojuegos, con fecha de actualización y cifras «superadas»), steamdb.info/stats/releases (juegos por año), deepmind.google/blog, sagaftra.org, ifpi.org, federalreserve.gov (comunicados del FOMC), banxico.org.mx (anuncios de política monetaria) y el PDF de los capítulos del FMI en elibrary.imf.org (`parsers: ["pdf"]`) se leen con Firecrawl. El Global Debt Monitor del IIF (iif.com) es solo para socios: citar la nota de Reuters (p. ej. repostada en devdiscourse.com).
+- Para ver una foto de Commons desde la sesión: Firecrawl con `formats: ["screenshot"]` en la página File: y descargar la captura (storage.googleapis.com sí responde a curl).
