@@ -205,3 +205,9 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 ## 9. Notas 2026-12-20
 - Economía: newzoo.com/key-numbers (cifras vigentes del mercado de videojuegos, con fecha de actualización y cifras «superadas»), steamdb.info/stats/releases (juegos por año), deepmind.google/blog, sagaftra.org, ifpi.org, federalreserve.gov (comunicados del FOMC), banxico.org.mx (anuncios de política monetaria) y el PDF de los capítulos del FMI en elibrary.imf.org (`parsers: ["pdf"]`) se leen con Firecrawl. El Global Debt Monitor del IIF (iif.com) es solo para socios: citar la nota de Reuters (p. ej. repostada en devdiscourse.com).
 - Para ver una foto de Commons desde la sesión: Firecrawl con `formats: ["screenshot"]` en la página File: y descargar la captura (storage.googleapis.com sí responde a curl).
+
+## 10. Notas 2026-12-21
+- **Historia militar española:** las páginas de historial de los regimientos en ejercito.defensa.gob.es (p. ej. /unidades/Las_Palmas/ril9/Historial/index.html) y el PDF de la Biblioteca Histórico Militar de Ceuta «Los Tercios Españoles» (expovirtual-tercios.pdf, con `parsers: ["pdf"]`) se leen con Firecrawl. britannica.com (event/…) se lee con Firecrawl y da bajas y fechas. despertaferro-ediciones.com solo trae la entradilla de cada artículo.
+- **Negocio del deporte:** sportico.com se lee con Firecrawl en modo `query` + `directQuote` (cifras de ingresos por liga, con fecha); deloitte.com (Annual Review of Football Finance) también; inside.fifa.com («FIFA World Cup 2026 by the numbers» y subpáginas) da las cifras oficiales del Mundial. insideworldfootball.com resume las cuentas de la FIFA.
+- En la sesión programada, speech.platform.bing.com sigue bloqueado (403): el Reel con voz solo se genera en GitHub.
+
