@@ -69,8 +69,7 @@
     "visuales": [
      {
       "tipo": "barras",
-      "titulo": "Ingresos al año, miles de millones de dólares",
-      "fuente": "Sportico y Deloitte; Premier League convertida de libras",
+      "fuente": "Miles de millones de dólares al año · Sportico y Deloitte (Premier convertida de libras)",
       "items": [
        {
         "etiqueta": "Premier ≈9",
