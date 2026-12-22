@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-22_latam_cdmx_centro_mundo",
+ "publicar": "2026-12-22T20:00:00-06:00",
+ "audiencia": "LATAM",
+ "story_auto": false,
+ "diapositivas": [
+  {
+   "texto": "Durante *250 años*, Asia, América y Europa se cruzaron en un mismo lugar: la *Ciudad de México*",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista_de_la_Plaza_Mayor_de_la_Ciudad_de_M%C3%A9xico_-_Cristobal_de_Villalpando.jpg?width=2000",
+   "foto_pos": "center 40%",
+   "credito": "Cuadro: Vista de la Plaza Mayor de la Ciudad de México, Cristóbal de Villalpando, 1695 · Dominio público (Wikimedia Commons)",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M150,420 Q330,170 520,400\" fill=\"none\" stroke=\"#7FA0FF\" stroke-width=\"7\" stroke-dasharray=\"18 12\"/><path d=\"M520,400 Q300,570 150,420\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"7\" stroke-dasharray=\"18 12\"/><path d=\"M520,400 L610,330 L690,370\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M690,370 Q800,220 930,260\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"7\" stroke-dasharray=\"18 12\"/><circle cx=\"150\" cy=\"420\" r=\"16\" fill=\"#fff\"/><text x=\"150\" y=\"420\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"1\" fill=\"#fff\" text-anchor=\"middle\"></text><text x=\"105\" y=\"480\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#fff\" text-anchor=\"middle\">MANILA</text><circle cx=\"520\" cy=\"400\" r=\"14\" fill=\"#fff\"/><text x=\"520\" y=\"400\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"1\" fill=\"#fff\" text-anchor=\"middle\"></text><text x=\"590\" y=\"458\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"28\" fill=\"#fff\" text-anchor=\"middle\">ACAPULCO</text><circle cx=\"610\" cy=\"330\" r=\"24\" fill=\"#FFD84D\"/><text x=\"610\" y=\"282\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#FFD84D\" text-anchor=\"middle\">MÉXICO</text><circle cx=\"690\" cy=\"370\" r=\"14\" fill=\"#fff\"/><text x=\"690\" y=\"370\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"1\" fill=\"#fff\" text-anchor=\"middle\"></text><text x=\"715\" y=\"395\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"28\" fill=\"#fff\" text-anchor=\"start\">VERACRUZ</text><circle cx=\"930\" cy=\"260\" r=\"16\" fill=\"#fff\"/><text x=\"930\" y=\"224\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"32\" fill=\"#fff\" text-anchor=\"middle\">ESPAÑA</text></svg>"
+  },
+  {
+   "texto": "En 1604, el poeta Balbuena la retrató como el *centro del mundo*: aquí se juntaban España con China e Italia con Japón. Exageraba, pero la ruta existía",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Forma_y_Levantado_de_La_Ciudad_de_Mexico%2C_1628%2C_por_Juan_Gomez_de_Trasmonte.jpg?width=2000",
+   "foto_pos": "center 40%",
+   "credito": "Plano: Forma y levantado de la Ciudad de México, Juan Gómez de Trasmonte, 1628 · Dominio público (Wikimedia Commons)",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><rect x=\"330\" y=\"150\" width=\"420\" height=\"380\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\"/><rect x=\"355\" y=\"175\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"355\" y=\"261\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"355\" y=\"347\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"355\" y=\"433\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"433\" y=\"175\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"433\" y=\"261\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"433\" y=\"347\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"433\" y=\"433\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"511\" y=\"175\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"511\" y=\"261\" width=\"56\" height=\"62\" fill=\"#FFD84D\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"511\" y=\"347\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"511\" y=\"433\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"589\" y=\"175\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"589\" y=\"261\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"589\" y=\"347\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"589\" y=\"433\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"667\" y=\"175\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"667\" y=\"261\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"667\" y=\"347\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"667\" y=\"433\" width=\"56\" height=\"62\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"540\" y=\"595\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#FFD84D\" text-anchor=\"middle\">MÉXICO, 1604</text></svg>"
+  },
+  {
+   "texto": "Desde 1565, el Galeón de Manila llevaba plata a Asia y volvía con seda y porcelana. En el siglo XVII, al menos *50 toneladas* de plata al año acababan en China",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M150,420 Q330,170 520,400\" fill=\"none\" stroke=\"#7FA0FF\" stroke-width=\"7\" stroke-dasharray=\"18 12\"/><path d=\"M520,400 Q300,570 150,420\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"7\" stroke-dasharray=\"18 12\"/><path d=\"M520,400 L610,330 L690,370\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M690,370 Q800,220 930,260\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"7\" stroke-dasharray=\"18 12\"/><circle cx=\"150\" cy=\"420\" r=\"16\" fill=\"#fff\"/><text x=\"150\" y=\"420\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"1\" fill=\"#fff\" text-anchor=\"middle\"></text><text x=\"105\" y=\"480\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#fff\" text-anchor=\"middle\">MANILA</text><circle cx=\"520\" cy=\"400\" r=\"14\" fill=\"#fff\"/><text x=\"520\" y=\"400\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"1\" fill=\"#fff\" text-anchor=\"middle\"></text><text x=\"590\" y=\"458\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"28\" fill=\"#fff\" text-anchor=\"middle\">ACAPULCO</text><circle cx=\"610\" cy=\"330\" r=\"24\" fill=\"#FFD84D\"/><text x=\"610\" y=\"282\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#FFD84D\" text-anchor=\"middle\">MÉXICO</text><circle cx=\"690\" cy=\"370\" r=\"14\" fill=\"#fff\"/><text x=\"690\" y=\"370\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"1\" fill=\"#fff\" text-anchor=\"middle\"></text><text x=\"715\" y=\"395\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"28\" fill=\"#fff\" text-anchor=\"start\">VERACRUZ</text><circle cx=\"930\" cy=\"260\" r=\"16\" fill=\"#fff\"/><text x=\"930\" y=\"224\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"32\" fill=\"#fff\" text-anchor=\"middle\">ESPAÑA</text><text x=\"335\" y=\"215\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#7FA0FF\" text-anchor=\"middle\">SEDA Y PORCELANA</text><text x=\"335\" y=\"560\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"34\" fill=\"#FFD84D\" text-anchor=\"middle\">PLATA</text><text x=\"850\" y=\"200\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#FFD84D\" text-anchor=\"middle\"></text></svg>"
+  },
+  {
+   "texto": "En 1535 tuvo la primera casa de moneda de América. Sus pesos de plata llegaron tan lejos que en Estados Unidos fueron dinero legal hasta *1857*",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mexico_Carlos_III_Pillar_Dollar_of_8_Reales_1771_(obv).jpg",
+   "foto_pos": "center 40%",
+   "credito": "Foto: real de a ocho acuñado en México, 1771 · Heritage Auctions · CC BY 4.0 · Wikimedia Commons",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"540\" cy=\"340\" r=\"210\" fill=\"#C9D2E6\" stroke=\"#fff\" stroke-width=\"10\"/><circle cx=\"540\" cy=\"340\" r=\"180\" fill=\"none\" stroke=\"#0A1534\" stroke-width=\"5\" stroke-dasharray=\"6 10\"/><text x=\"540\" y=\"380\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"130\" fill=\"#0A1534\" text-anchor=\"middle\">8 R</text></svg>"
+  },
+  {
+   "texto": "El precio fue brutal: México pasó de entre 15 y 30 millones de habitantes en 1519 a unos *2 millones* en 1600, por epidemias, guerra y hambre",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Healer_(ticitl)_tending_to_people_suffering_from_smallpox_in_1520_in_Book_12_of_the_Florentine_Codex%2C_1577.jpg",
+   "foto_pos": "center 40%",
+   "credito": "Imagen: enfermos de viruela en 1520, Códice Florentino, libro XII, 1577 · Dominio público (Wikimedia Commons)",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><rect x=\"300\" y=\"150\" width=\"170\" height=\"410\" rx=\"10\" fill=\"#fff\" opacity=\".9\"/><rect x=\"620\" y=\"523\" width=\"170\" height=\"37\" rx=\"6\" fill=\"#FF6B6B\"/><line x1=\"230\" y1=\"562\" x2=\"860\" y2=\"562\" stroke=\"#fff\" stroke-width=\"5\"/><text x=\"385\" y=\"130\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"36\" fill=\"#fff\" text-anchor=\"middle\">15-30 MILLONES</text><text x=\"705\" y=\"500\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"36\" fill=\"#FF6B6B\" text-anchor=\"middle\">2 MILLONES</text><text x=\"385\" y=\"612\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"36\" fill=\"#fff\" text-anchor=\"middle\">1519</text><text x=\"705\" y=\"612\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"36\" fill=\"#FF6B6B\" text-anchor=\"middle\">1600</text></svg>",
+   "fuente": "UNAM · INAH · Flynn y Giráldez · Acuña-Soto et al. (2006)"
+  }
+ ],
+ "story": {
+  "texto": "Cuando el mundo se cruzaba en la *Ciudad de México*",
+  "llamada": "NUEVO POST ↓",
+  "svg": "<svg viewBox=\"0 0 1080 1300\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"1300\" fill=\"url(#bg)\"/><g transform=\"translate(0,150)\"><path d=\"M150,420 Q330,170 520,400\" fill=\"none\" stroke=\"#7FA0FF\" stroke-width=\"7\" stroke-dasharray=\"18 12\"/><path d=\"M520,400 Q300,570 150,420\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"7\" stroke-dasharray=\"18 12\"/><path d=\"M520,400 L610,330 L690,370\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M690,370 Q800,220 930,260\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"7\" stroke-dasharray=\"18 12\"/><circle cx=\"150\" cy=\"420\" r=\"16\" fill=\"#fff\"/><text x=\"150\" y=\"420\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"1\" fill=\"#fff\" text-anchor=\"middle\"></text><text x=\"105\" y=\"480\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#fff\" text-anchor=\"middle\">MANILA</text><circle cx=\"520\" cy=\"400\" r=\"14\" fill=\"#fff\"/><text x=\"520\" y=\"400\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"1\" fill=\"#fff\" text-anchor=\"middle\"></text><text x=\"590\" y=\"458\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"28\" fill=\"#fff\" text-anchor=\"middle\">ACAPULCO</text><circle cx=\"610\" cy=\"330\" r=\"24\" fill=\"#FFD84D\"/><text x=\"610\" y=\"282\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#FFD84D\" text-anchor=\"middle\">MÉXICO</text><circle cx=\"690\" cy=\"370\" r=\"14\" fill=\"#fff\"/><text x=\"690\" y=\"370\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"1\" fill=\"#fff\" text-anchor=\"middle\"></text><text x=\"715\" y=\"395\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"28\" fill=\"#fff\" text-anchor=\"start\">VERACRUZ</text><circle cx=\"930\" cy=\"260\" r=\"16\" fill=\"#fff\"/><text x=\"930\" y=\"224\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"32\" fill=\"#fff\" text-anchor=\"middle\">ESPAÑA</text></g></svg>"
+ },
+ "reel_voz": {
+  "pregunta": "¿Conocías esta historia de la Ciudad de México?",
+  "bloques": [
+   {
+    "texto": "Hace cuatrocientos años, la seda de China y la plata de América se cruzaban en una misma ciudad: la *Ciudad de México*. Un poeta la retrató como el centro del mundo. Pero esa gloria tuvo un precio.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "contraste",
+      "al": "plata",
+      "items": [
+       "Seda de China",
+       "Plata de América"
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "al": "poeta",
+      "diapositiva": 2,
+      "titulo": "México, 1628"
+     }
+    ]
+   },
+   {
+    "texto": "Todo cambia en mil quinientos sesenta y cinco, cuando los barcos españoles aprenden a volver de Asia. Nace el *Galeón de Manila*, que une Filipinas y Acapulco durante doscientos cincuenta años.",
+    "visuales": [
+     {
+      "tipo": "cifra",
+      "valor": "1565",
+      "contar": false,
+      "texto": "ida y vuelta por el Pacífico"
+     },
+     {
+      "tipo": "imagen",
+      "al": "Galeón",
+      "diapositiva": 3
+     },
+     {
+      "tipo": "cifra",
+      "al": "doscientos",
+      "valor": "250",
+      "texto": "años de ruta",
+      "fuente": "Museo Nacional de las Culturas del Mundo"
+     }
+    ]
+   },
+   {
+    "texto": "De Asia llegaban seda, porcelana y especias. Desde Acapulco subían a la capital, y por Veracruz seguían hacia España. De vuelta iba *la plata*: al menos cincuenta toneladas al año acababan en China.",
+    "visuales": [
+     {
+      "tipo": "lista",
+      "items": [
+       "Seda",
+       "Porcelana",
+       "Especias"
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "al": "Acapulco",
+      "diapositiva": 3
+     },
+     {
+      "tipo": "cifra",
+      "al": "cincuenta",
+      "valor": "50",
+      "texto": "toneladas de plata al año",
+      "sub": "siglo XVII, como mínimo",
+      "fuente": "Flynn y Giráldez"
+     }
+    ]
+   },
+   {
+    "texto": "Aquí estaba la primera casa de moneda de América. Y sus *pesos de plata* llegaron tan lejos que en Estados Unidos fueron dinero legal hasta mil ochocientos cincuenta y siete.",
+    "visuales": [
+     {
+      "tipo": "cifra",
+      "valor": "1535",
+      "contar": false,
+      "texto": "primera casa de moneda de América"
+     },
+     {
+      "tipo": "imagen",
+      "al": "pesos",
+      "diapositiva": 4
+     },
+     {
+      "tipo": "cifra",
+      "al": "legal",
+      "valor": "1857",
+      "contar": false,
+      "texto": "dinero legal en EE. UU. hasta",
+      "fuente": "Congressional Record"
+     }
+    ]
+   },
+   {
+    "texto": "Ojo: lo de centro del mundo era *una exageración* de poeta. Y el precio lo pagaron los pueblos indígenas. De al menos quince millones de habitantes, en mil seiscientos quedaban unos dos millones.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 5
+     },
+     {
+      "tipo": "barras",
+      "al": "quince",
+      "items": [
+       {
+        "etiqueta": "1519: 15 millones o más",
+        "valor": 15
+       },
+       {
+        "etiqueta": "1600: unos 2 millones",
+        "valor": 2,
+        "al": "dos"
+       }
+      ],
+      "fuente": "Acuña-Soto et al., 2006"
+     }
+    ]
+   },
+   {
+    "texto": "Por esta ciudad pasó *medio mundo*. Y su plaza mayor hoy la conoces con otro nombre: el Zócalo.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1,
+      "titulo": "El Zócalo, 1695"
+     }
+    ]
+   }
+  ]
+ },
+ "pie": "Ciudad de México virreinal: cómo la capital de la Nueva España unió Asia, América y Europa durante 250 años con el Galeón de Manila y la plata.\n\n📜 ¿Centro del mundo? Es una forma de decirlo. En 1604, Bernardo de Balbuena escribió en «Grandeza mexicana» que en ella se juntaban «España con China, Italia con Japón». Un estudio publicado por la UNAM lo llama una visión «triunfalista y parcial». Pero el historiador Serge Gruzinski muestra que en 1606 el cosmógrafo Heinrich Martin ya calculaba las horas del mundo tomando la ciudad como centro.\n\n🚢 El Galeón de Manila (1565-1815). Traía seda, porcelana, marfil y especias a Acapulco. De ahí, una parte subía a la capital y otra seguía por Veracruz hacia España. Para Flynn y Giráldez, el comercio mundial nace en 1571, el año en que se funda Manila.\n\n🪙 La plata. Según las estimaciones que citan, México y Perú produjeron quizá más del 80 % de la plata del mundo entre 1500 y 1800. China la pagaba al doble que el resto.\n\n🏛️ Las primeras de América: la Casa de Moneda (1535) y la imprenta (1539). La universidad se fundó en 1551.\n\n⚠️ El costo. En 1519 vivían en México entre 15 y 30 millones de personas; en 1600 quedaban unos 2 millones, por epidemias, guerra y hambre. Son estimaciones y los historiadores las discuten.\n\n¿Conocías esta historia de la Ciudad de México?\n\nFuentes: Museo Nacional de las Culturas del Mundo (INAH); UNAM, «A 500 años del hallazgo del Pacífico»; Flynn y Giráldez, «China and the Spanish Empire» y «Born with a Silver Spoon»; Gruzinski (Fundación Rafael del Pino); Acuña-Soto et al., FEMS (2006); Congressional Record (1890); gob.mx.\n\nImágenes (Wikimedia Commons): Villalpando, 1695; Gómez de Trasmonte, 1628; Códice Florentino (dominio público); real de a ocho de 1771, Heritage Auctions (CC BY 4.0). Mapa: ilustración propia.\n\n#ciudaddemexico #nuevaespaña #galeondemanila #historiademexico #elcafedeschrodinger"
+}

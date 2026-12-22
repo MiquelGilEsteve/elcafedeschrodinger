@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-22_es_interstellar",
+ "publicar": "2026-12-22T14:00:00+01:00",
+ "audiencia": "ES",
+ "story_auto": false,
+ "diapositivas": [
+  {
+   "texto": "_INTERSTELLAR:_ una hora allí son *7 años* en la Tierra. Un Nobel de Física hizo los cálculos: es posible",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Black_Hole_Desktop_%26_Phone_Wallpapers_(SVS14146_-_BH_accretion_disk_viz_desktop).png",
+   "foto_pos": "center 50%",
+   "credito": "Simulación de un agujero negro (no es de la película): NASA's Goddard Space Flight Center/Jeremy Schnittman · Dominio público",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><ellipse cx=\"540\" cy=\"340\" rx=\"175.5\" ry=\"175.5\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"28.6\" opacity=\".85\"/><circle cx=\"540\" cy=\"340\" r=\"130\" fill=\"#000\"/><ellipse cx=\"540\" cy=\"355.6\" rx=\"325.0\" ry=\"26.0\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"20.8\"/></svg>"
+  },
+  {
+   "texto": "La trampa: el planeta debe rozar un agujero negro que gire casi al máximo, a solo 1 parte entre *100 billones*. Según Kip Thorne, improbable, pero posible",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><ellipse cx=\"540\" cy=\"250\" rx=\"114.75000000000001\" ry=\"114.75000000000001\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"18.7\" opacity=\".85\"/><circle cx=\"540\" cy=\"250\" r=\"85\" fill=\"#000\"/><ellipse cx=\"540\" cy=\"260.2\" rx=\"212.5\" ry=\"17.0\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"13.6\"/><circle cx=\"700\" cy=\"330\" r=\"22\" fill=\"#7FA0FF\" stroke=\"#fff\" stroke-width=\"5\"/><circle cx=\"280\" cy=\"470\" r=\"72\" fill=\"#0A1534\" stroke=\"#7FA0FF\" stroke-width=\"9\"/><line x1=\"280\" y1=\"470\" x2=\"280\" y2=\"419.6\" stroke=\"#7FA0FF\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"280\" y1=\"470\" x2=\"316.0\" y2=\"470\" stroke=\"#7FA0FF\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(-60 280 470)\"/><circle cx=\"800\" cy=\"470\" r=\"72\" fill=\"#0A1534\" stroke=\"#fff\" stroke-width=\"9\"/><line x1=\"800\" y1=\"470\" x2=\"800\" y2=\"419.6\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"800\" y1=\"470\" x2=\"836.0\" y2=\"470\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(40 800 470)\"/><path d=\"M400,470 H670 M645,450 l28,20 -28,20\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"280\" y=\"595\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#7FA0FF\" text-anchor=\"middle\">1 HORA</text><text x=\"800\" y=\"595\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#fff\" text-anchor=\"middle\">7 AÑOS</text></svg>"
+  },
+  {
+   "texto": "_VERDAD._ Gargantúa se creó con las ecuaciones de Einstein. Pero Nolan la *retocó*: así se ve un agujero negro real, fotografiado en 2019",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Black_hole_-_Messier_87_crop_max_res.jpg?width=2000",
+   "foto_pos": "center 50%",
+   "credito": "Imagen: agujero negro de la galaxia M87 · EHT Collaboration · CC BY 4.0 · Wikimedia Commons",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><ellipse cx=\"540\" cy=\"320\" rx=\"162.0\" ry=\"162.0\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"26.4\" opacity=\".85\"/><circle cx=\"540\" cy=\"320\" r=\"120\" fill=\"#000\"/><ellipse cx=\"540\" cy=\"334.4\" rx=\"300.0\" ry=\"24.0\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"19.2\"/><text x=\"540\" y=\"585\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"32\" fill=\"#7FA0FF\" text-anchor=\"middle\">SIMULADO CON LAS ECUACIONES DE EINSTEIN</text></svg>"
+  },
+  {
+   "texto": "¿Olas de *1.200 metros*? Thorne cree que la gravedad del agujero negro podría levantarlas. Pero admite que su forma está exagerada",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M-20,560 C180,555 300,520 400,380 C450,300 490,190 560,170 C630,190 670,300 720,380 C820,520 900,555 1100,560 V940 H-20Z\" fill=\"#24459A\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M150,650 q60,-24 120,0 t120,0 t120,0 t120,0 t120,0 t120,0\" fill=\"none\" stroke=\"#7FA0FF\" stroke-width=\"6\"/><line x1=\"850\" y1=\"170\" x2=\"850\" y2=\"545\" stroke=\"#FFD84D\" stroke-width=\"7\"/><path d=\"M835,190 l15,-22 15,22 M835,525 l15,22 15,-22\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"7\" stroke-linecap=\"round\"/><text x=\"872\" y=\"350\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"46\" fill=\"#FFD84D\" text-anchor=\"start\">1.200 M</text><path d=\"M112,556 l75,-6 -12,26 h-52z\" fill=\"#fff\"/><text x=\"150\" y=\"515\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"28\" fill=\"#fff\" text-anchor=\"middle\">NAVE</text></svg>"
+  },
+  {
+   "texto": "_LO MENOS CREÍBLE._ ¿Viajar por un agujero de gusano? Los asesores de la película ven *muy improbable* que existan de forma natural",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><ellipse cx=\"540\" cy=\"150\" rx=\"230\" ry=\"46.0\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"5\"/><ellipse cx=\"540\" cy=\"470\" rx=\"230\" ry=\"46.0\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"5\"/><ellipse cx=\"540\" cy=\"182\" rx=\"190\" ry=\"38.0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><ellipse cx=\"540\" cy=\"438\" rx=\"190\" ry=\"38.0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><ellipse cx=\"540\" cy=\"214\" rx=\"150\" ry=\"30.0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><ellipse cx=\"540\" cy=\"406\" rx=\"150\" ry=\"30.0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><ellipse cx=\"540\" cy=\"246\" rx=\"115\" ry=\"23.0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><ellipse cx=\"540\" cy=\"374\" rx=\"115\" ry=\"23.0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><ellipse cx=\"540\" cy=\"278\" rx=\"90\" ry=\"18.0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><ellipse cx=\"540\" cy=\"342\" rx=\"90\" ry=\"18.0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><path d=\"M310,150 C420,200 450,260 450,310 C450,360 420,420 310,470 M770,150 C660,200 630,260 630,310 C630,360 660,420 770,470\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><text x=\"540\" y=\"575\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"34\" fill=\"#FFD84D\" text-anchor=\"middle\">AGUJERO DE GUSANO: HIPOTÉTICO</text></svg>",
+   "fuente": "K. Thorne, The Science of Interstellar (2014) · James et al., CQG y AJP (2015) · EHT"
+  }
+ ],
+ "story": {
+  "texto": "Interstellar: ¿1 hora = *7 años*? Lo calculó un Nobel",
+  "llamada": "NUEVO POST ↓",
+  "svg": "<svg viewBox=\"0 0 1080 1300\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"1300\" fill=\"url(#bg)\"/><ellipse cx=\"540\" cy=\"560\" rx=\"229.50000000000003\" ry=\"229.50000000000003\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"37.4\" opacity=\".85\"/><circle cx=\"540\" cy=\"560\" r=\"170\" fill=\"#000\"/><ellipse cx=\"540\" cy=\"580.4\" rx=\"425.0\" ry=\"34.0\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"27.2\"/></svg>"
+ },
+ "reel_voz": {
+  "pregunta": "¿Qué escena de Interstellar te voló la cabeza?",
+  "bloques": [
+   {
+    "texto": "Una hora en este planeta son *siete años* en la Tierra. Parece un invento de Hollywood. Pero un físico hizo los cálculos, y hay un detalle que casi nadie conoce.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "contraste",
+      "al": "siete",
+      "items": [
+       "Allí: 1 hora",
+       "Tierra: 7 años"
+      ],
+      "titulo": "Interstellar"
+     },
+     {
+      "tipo": "imagen",
+      "al": "físico",
+      "diapositiva": 2
+     }
+    ]
+   },
+   {
+    "texto": "La película es Interstellar, de dos mil catorce. Su asesor fue Kip Thorne, que tres años después ganó el *Nobel de Física*. Cuando el director le pidió esos siete años, le dijo que era imposible.",
+    "visuales": [
+     {
+      "tipo": "cifra",
+      "valor": "2014",
+      "contar": false,
+      "texto": "se estrena Interstellar"
+     },
+     {
+      "tipo": "cifra",
+      "al": "Nobel",
+      "valor": "2017",
+      "contar": false,
+      "texto": "Nobel de Física para Thorne",
+      "fuente": "NobelPrize.org"
+     },
+     {
+      "tipo": "sellos",
+      "al": "imposible",
+      "estilo": "no",
+      "items": [
+       "¿Imposible?"
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "Luego se fue a casa, lo calculó y se sorprendió: *sí se puede*. La gravedad frena el tiempo. Pero el planeta tiene que rozar un agujero negro que gire casi al máximo. Ojo: el propio Thorne lo ve improbable.",
+    "visuales": [
+     {
+      "tipo": "sellos",
+      "estilo": "ok",
+      "items": [
+       "Sí se puede"
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "al": "gravedad",
+      "diapositiva": 2
+     },
+     {
+      "tipo": "cifra",
+      "al": "máximo",
+      "valor": "1",
+      "contar": false,
+      "texto": "parte entre 100 billones",
+      "sub": "por debajo del giro máximo",
+      "fuente": "The Science of Interstellar"
+     }
+    ]
+   },
+   {
+    "texto": "El agujero negro de la película también salió de las *ecuaciones de Einstein*. Eso sí: le quitaron los cambios de color y brillo, y frenaron su giro, para no confundir al público.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1,
+      "titulo": "Simulación de la NASA"
+     },
+     {
+      "tipo": "lista",
+      "al": "quitaron",
+      "items": [
+       "Sin cambios de color",
+       "Sin cambios de brillo",
+       "Giro más lento"
+      ],
+      "titulo": "Los retoques",
+      "fuente": "James et al., 2015"
+     }
+    ]
+   },
+   {
+    "texto": "¿Y el agujero de gusano? Los propios asesores ven *muy improbable* que existan de forma natural.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 5
+     }
+    ]
+   },
+   {
+    "texto": "¿Y el detalle? Para lograr esos siete años, el agujero negro debía girar casi al máximo. El que ves en pantalla gira *mucho más despacio*. Hasta Interstellar hizo trampa.",
+    "visuales": [
+     {
+      "tipo": "barras",
+      "items": [
+       {
+        "etiqueta": "El que exige el guion",
+        "valor": 100
+       },
+       {
+        "etiqueta": "El que se ve",
+        "valor": 60,
+        "al": "pantalla"
+       }
+      ],
+      "fuente": "% del giro máximo · James et al., 2015"
+     },
+     {
+      "tipo": "imagen",
+      "al": "Hasta",
+      "diapositiva": 1
+     }
+    ]
+   }
+  ]
+ },
+ "pie": "Interstellar, ¿qué hay de cierto? La ciencia de la película de Christopher Nolan (2014), según su asesor, el físico Kip Thorne, premio Nobel de Física en 2017.\n\nEn su libro, Thorne separa la ciencia de la película en tres categorías: verdad, suposición razonada y especulación.\n\n⏳ 1 hora = 7 años. Nolan lo puso como condición «no negociable». Thorne pensó que era imposible, hizo los cálculos y encontró la forma: el planeta de Miller tiene que orbitar lo más cerca posible de Gargantúa, y el agujero negro debe girar a solo 1 parte entre 100 billones (10¹⁴) del máximo. En la mayoría de los entornos reales no espera giros por encima del 99,8 % del máximo: «improbable, pero posible».\n\n🕳️ Gargantúa (verdad). La curvatura de la luz se simuló con las ecuaciones de la relatividad y dio para un artículo científico. Pero se retocó: en pantalla gira al 60 % del máximo y sin los cambios de color y brillo que tendría, para no confundir al público. La primera imagen real de un agujero negro, el de M87, llegó en 2019.\n\n🌊 Las olas de 1.200 metros. Según Thorne, podrían crearlas las fuerzas de marea de Gargantúa. Admite que su forma está exagerada.\n\n🌽 La plaga. Que sea posible es una suposición razonada. Que llegue a ocurrir, especulación: la mayoría de los biólogos lo ve muy improbable.\n\n🌀 El agujero de gusano. No se conoce ningún mecanismo que los cree, y haría falta «materia exótica» para mantenerlos abiertos. Thorne y sus colegas ven «muy improbable» que existan de forma natural.\n\n¿Qué escena de Interstellar te voló la cabeza?\n\nFuentes: K. Thorne, «The Science of Interstellar» (2014; extracto en Space.com); James et al., Classical and Quantum Gravity 32, 065001 (2015); James et al., «Visualizing Interstellar's Wormhole» (2015); entrevista a Thorne en StarTalk; NobelPrize.org; EHT.\n\nImágenes: simulación de la NASA/Goddard, J. Schnittman (dominio público; no es de la película); M87*, EHT Collaboration (CC BY 4.0). Resto: ilustraciones propias.\n\n#interstellar #agujerosnegros #kipthorne #física #elcafedeschrodinger"
+}

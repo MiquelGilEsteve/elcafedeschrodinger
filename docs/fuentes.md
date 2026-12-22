@@ -211,3 +211,7 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - **Negocio del deporte:** sportico.com se lee con Firecrawl en modo `query` + `directQuote` (cifras de ingresos por liga, con fecha); deloitte.com (Annual Review of Football Finance) también; inside.fifa.com («FIFA World Cup 2026 by the numbers» y subpáginas) da las cifras oficiales del Mundial. insideworldfootball.com resume las cuentas de la FIFA.
 - En la sesión programada, speech.platform.bing.com sigue bloqueado (403): el Reel con voz solo se genera en GitHub.
 
+
+## 11. Notas 2026-12-22
+- **Interstellar / Thorne:** extracto del libro en space.com/28077-science-of-interstellar-book-excerpt.html; los artículos en arxiv.org/html/1502.03808v2 (Gargantúa) y 1502.03809 (agujero de gusano) se leen con Firecrawl. Las figuras de esos artículos son CC BY-NC-ND: no usarlas.
+- **Historia de México:** historicas.unam.mx (capítulos en PDF), museodelasculturas.mx (INAH), dialnet.unirioja.es (PDF), frdelpino.es (Gruzinski, PDF) y pmc.ncbi.nlm.nih.gov se leen con Firecrawl. Para leyes históricas de EE. UU., `firecrawl_search` con `categories: ["gov"]` (Congressional Record).
