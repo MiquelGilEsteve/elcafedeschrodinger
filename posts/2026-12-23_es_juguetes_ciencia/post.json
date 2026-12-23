@@ -109,7 +109,12 @@
     "texto": "Ojo antes de pagar. Busca el marcado *CE* y la edad mínima. Y si es un kit de química, siempre con un adulto al lado.",
     "visuales": [
      {
+      "tipo": "imagen",
+      "diapositiva": 5
+     },
+     {
       "tipo": "lista",
+      "al": "CE",
       "items": [
        {
         "texto": "Marcado CE",

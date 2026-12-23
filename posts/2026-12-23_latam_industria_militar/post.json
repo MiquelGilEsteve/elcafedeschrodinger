@@ -22,7 +22,7 @@
   {
    "texto": "Ninguna de las 100 es *latinoamericana*. Brasil es el único de la región entre los 25 mayores exportadores, con el 0,3 %",
    "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Embraer_KC-390_Millennium_For%C3%A7a_A%C3%A9rea_Brasileira.PT-ZNG_5D4_1837_(53920573206).jpg?width=2000",
-   "foto_pos": "center 45%",
+   "foto_pos": "30% 45%",
    "credito": "Foto: KC-390, de la brasileña Embraer · Ronnie Macdonald · CC BY 2.0 · Wikimedia Commons",
    "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><g transform=\"translate(540,300)\"><path d=\"M-330,0 C-330,-40 -260,-52 -200,-52 H240 L330,-150 H370 L345,-10 C300,30 200,42 100,42 H-230 C-300,42 -330,24 -330,0 Z\" fill=\"#C9D2E6\"/><path d=\"M-60,-40 L70,-190 H130 L90,-40 Z\" fill=\"#fff\" opacity=\".0\"/><path d=\"M-70,-30 L150,150 H215 L110,-30 Z\" fill=\"#7FA0FF\"/><rect x=\"0\" y=\"62\" width=\"100\" height=\"42\" rx=\"20\" fill=\"#fff\"/><path d=\"M-318,-14 l40,-28 h50 v28 Z\" fill=\"#0A1534\"/></g><text x=\"540\" y=\"565\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"46\" fill=\"#FFD84D\" text-anchor=\"middle\">BRASIL: 0,3 %</text></svg>"
   },
@@ -60,6 +60,10 @@
     "texto": "Lo calcula el SIPRI, el instituto de Estocolmo que estudia la paz. En dos mil veinticinco ingresaron setecientos sesenta y seis mil millones de dólares. Es *récord*: más de un millón cuatrocientos mil por minuto.",
     "visuales": [
      {
+      "tipo": "imagen",
+      "diapositiva": 2
+     },
+     {
       "tipo": "cifra",
       "al": "setecientos",
       "valor": "766.000 M$",
@@ -82,22 +86,22 @@
     "visuales": [
      {
       "tipo": "barras",
-      "fuente": "Miles de millones de dólares, 2025 · SIPRI",
+      "fuente": "Miles de millones de dólares, 2025: 352, 98, 56,9 y 45,5 · SIPRI",
       "items": [
        {
-        "etiqueta": "Rusia 45,5",
+        "etiqueta": "Rusia",
         "valor": 45.5
        },
        {
-        "etiqueta": "R. Unido 56,9",
+        "etiqueta": "R. Unido",
         "valor": 56.9
        },
        {
-        "etiqueta": "China 98",
+        "etiqueta": "China",
         "valor": 98
        },
        {
-        "etiqueta": "EE. UU. 352",
+        "etiqueta": "EE. UU.",
         "valor": 352
        }
       ]
@@ -126,8 +130,8 @@
       "tipo": "contraste",
       "al": "cambio",
       "items": [
-       "EE. UU.: del 36 al 42 %",
-       "Rusia: del 21 al 6,8 %"
+       "EE. UU.: 36 → 42 %",
+       "Rusia: 21 → 6,8 %"
       ],
       "fuente": "SIPRI, 2016-20 frente a 2021-25"
      }
@@ -140,8 +144,7 @@
       "tipo": "cifra",
       "valor": "0",
       "contar": false,
-      "texto": "empresas latinoamericanas",
-      "sub": "en el Top 100"
+      "texto": "de América Latina"
      },
      {
       "tipo": "imagen",
