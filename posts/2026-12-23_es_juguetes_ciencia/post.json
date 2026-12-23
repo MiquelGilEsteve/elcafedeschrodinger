@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-23_es_juguetes_ciencia",
+ "publicar": "2026-12-23T21:00:00+01:00",
+ "audiencia": "ES",
+ "story_auto": false,
+ "diapositivas": [
+  {
+   "texto": "En 1950 se vendía un juguete con *uranio de verdad*. Hoy la ciencia se regala así",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gilbert%27s_Atomic_Energy_Lab.jpg?width=2000",
+   "foto_pos": "center 40%",
+   "credito": "Foto: laboratorio Gilbert U-238 · Atomicdragon136 · CC BY-SA 4.0 · Wikimedia Commons",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><rect x=\"250\" y=\"150\" width=\"580\" height=\"400\" rx=\"24\" fill=\"#B8322E\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M460,150 v-40 h160 v40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\"/><circle cx=\"540\" cy=\"320\" r=\"120\" fill=\"#FFD84D\"/><path d=\"M487,229 A106,106 0 0 1 593,229 L556,292 A32,32 0 0 0 524,292 Z\" fill=\"#0A1534\"/><path d=\"M646,320 A106,106 0 0 1 593,411 L556,348 A32,32 0 0 0 572,320 Z\" fill=\"#0A1534\"/><path d=\"M487,411 A106,106 0 0 1 434,320 L508,320 A32,32 0 0 0 524,348 Z\" fill=\"#0A1534\"/><circle cx=\"540\" cy=\"320\" r=\"20\" fill=\"#0A1534\"/><text x=\"540\" y=\"510\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#fff\" text-anchor=\"middle\">LABORATORIO, 1950</text></svg>"
+  },
+  {
+   "texto": "Desde 3 años: circuitos magnéticos con bolas, por unos 35 €. Es uno de los tres juguetes de ciencia que premiaron *663 familias*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M250,230 L560,310 L330,410 L700,500\" fill=\"none\" stroke=\"#7FA0FF\" stroke-width=\"46\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\"/><path d=\"M250,230 L560,310 L330,410 L700,500\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"4 18\"/><circle cx=\"400\" cy=\"268\" r=\"24\" fill=\"#FFD84D\"/><circle cx=\"450\" cy=\"360\" r=\"24\" fill=\"#FF6B6B\"/><circle cx=\"640\" cy=\"486\" r=\"24\" fill=\"#5BE08A\"/><rect x=\"740\" y=\"190\" width=\"150\" height=\"150\" rx=\"14\" fill=\"#FFD84D\" opacity=\".9\"/><text x=\"815\" y=\"290\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"70\" fill=\"#0A1534\" text-anchor=\"middle\">+3</text><text x=\"815\" y=\"390\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"34\" fill=\"#fff\" text-anchor=\"middle\">AÑOS</text></svg>"
+  },
+  {
+   "texto": "Desde 6: un kit para montar hasta *32 circuitos* eléctricos, por unos 30 €. Desde 7: un telescopio con pantalla, por 100-125 €",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><rect x=\"170\" y=\"220\" width=\"350\" height=\"270\" rx=\"18\" fill=\"none\" stroke=\"#7FA0FF\" stroke-width=\"12\"/><rect x=\"145\" y=\"315\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#fff\"/><text x=\"170\" y=\"300\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"34\" fill=\"#fff\" text-anchor=\"middle\">+</text><circle cx=\"520\" cy=\"355\" r=\"46\" fill=\"#FFD84D\"/><g stroke=\"#FFD84D\" stroke-width=\"8\" stroke-linecap=\"round\"><path d=\"M585,355 h36 M572,300 l28,-24 M572,410 l28,24\"/></g><text x=\"345\" y=\"370\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#fff\" text-anchor=\"middle\">+6 AÑOS</text><g transform=\"rotate(-28 790 330)\"><rect x=\"680\" y=\"295\" width=\"190\" height=\"70\" rx=\"10\" fill=\"#fff\"/><rect x=\"865\" y=\"284\" width=\"36\" height=\"92\" rx=\"8\" fill=\"#7FA0FF\"/><rect x=\"650\" y=\"310\" width=\"34\" height=\"40\" rx=\"6\" fill=\"#7FA0FF\"/></g><path d=\"M780,360 L720,500 M780,360 L780,510 M780,360 L840,500\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/><text x=\"780\" y=\"565\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#fff\" text-anchor=\"middle\">+7 AÑOS</text><circle cx=\"920\" cy=\"180\" r=\"34\" fill=\"#FFD84D\"/></svg>"
+  },
+  {
+   "texto": "Desde 8: un *microscopio*, por unos 40 €. O un juego de mesa de lógica para descifrar un código secreto, por unos 27 €",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Child_explores_science_with_a_microscope_in_a_home_setting_during_daylight.jpg?width=2000",
+   "foto_pos": "center 40%",
+   "credito": "Foto: Nenad Stojković · CC BY 2.0 · Wikimedia Commons",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><g transform=\"translate(0,-10)\"><g transform=\"rotate(-20 520 280)\"><rect x=\"480\" y=\"150\" width=\"80\" height=\"230\" rx=\"12\" fill=\"#fff\"/><rect x=\"492\" y=\"110\" width=\"56\" height=\"50\" rx=\"8\" fill=\"#7FA0FF\"/><rect x=\"496\" y=\"376\" width=\"48\" height=\"50\" rx=\"6\" fill=\"#FFD84D\"/></g><path d=\"M600,240 C740,300 740,480 600,520\" fill=\"none\" stroke=\"#fff\" stroke-width=\"26\"/><rect x=\"430\" y=\"455\" width=\"230\" height=\"20\" rx=\"6\" fill=\"#7FA0FF\"/><rect x=\"410\" y=\"520\" width=\"300\" height=\"38\" rx=\"14\" fill=\"#fff\"/></g><text x=\"840\" y=\"330\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">+8</text><text x=\"840\" y=\"385\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"38\" fill=\"#FFD84D\" text-anchor=\"middle\">AÑOS</text></svg>"
+  },
+  {
+   "texto": "Antes de pagar, mira el marcado *CE* y la edad mínima. ¿Un kit de química? Siempre con un adulto al lado",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><rect x=\"120\" y=\"200\" width=\"260\" height=\"330\" rx=\"24\" fill=\"#14245A\" stroke=\"#7FA0FF\" stroke-width=\"5\"/><text x=\"250\" y=\"345\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"96\" fill=\"#FFD84D\" text-anchor=\"middle\">CE</text><text x=\"250\" y=\"435\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"32\" fill=\"#fff\" text-anchor=\"middle\">MARCADO</text><text x=\"250\" y=\"480\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"32\" fill=\"#fff\" text-anchor=\"middle\">OBLIGATORIO</text><rect x=\"410\" y=\"200\" width=\"260\" height=\"330\" rx=\"24\" fill=\"#14245A\" stroke=\"#7FA0FF\" stroke-width=\"5\"/><text x=\"540\" y=\"345\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"96\" fill=\"#FFD84D\" text-anchor=\"middle\">+3</text><text x=\"540\" y=\"435\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"32\" fill=\"#fff\" text-anchor=\"middle\">EDAD</text><text x=\"540\" y=\"480\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"32\" fill=\"#fff\" text-anchor=\"middle\">MÍNIMA</text><rect x=\"700\" y=\"200\" width=\"260\" height=\"330\" rx=\"24\" fill=\"#14245A\" stroke=\"#FF6B6B\" stroke-width=\"5\"/><path d=\"M800,250 h60 M812,250 v60 l-40,70 h116 l-40,-70 v-60\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"830\" y=\"435\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"36\" fill=\"#fff\" text-anchor=\"middle\">QUÍMICA:</text><text x=\"830\" y=\"482\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"36\" fill=\"#fff\" text-anchor=\"middle\">CON ADULTO</text></svg>",
+   "fuente": "AIJU · ORAU · Dpto. de Energía de EE. UU. · BOE · OCU"
+  }
+ ],
+ "story": {
+  "texto": "El juguete con *uranio de verdad* y los de ciencia de hoy",
+  "llamada": "NUEVO POST ↓",
+  "svg": "<svg viewBox=\"0 0 1080 1300\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16285F\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"1300\" fill=\"url(#bg)\"/><g transform=\"translate(0,170)\"><rect x=\"250\" y=\"150\" width=\"580\" height=\"400\" rx=\"24\" fill=\"#B8322E\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M460,150 v-40 h160 v40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\"/><circle cx=\"540\" cy=\"320\" r=\"120\" fill=\"#FFD84D\"/><path d=\"M487,229 A106,106 0 0 1 593,229 L556,292 A32,32 0 0 0 524,292 Z\" fill=\"#0A1534\"/><path d=\"M646,320 A106,106 0 0 1 593,411 L556,348 A32,32 0 0 0 572,320 Z\" fill=\"#0A1534\"/><path d=\"M487,411 A106,106 0 0 1 434,320 L508,320 A32,32 0 0 0 524,348 Z\" fill=\"#0A1534\"/><circle cx=\"540\" cy=\"320\" r=\"20\" fill=\"#0A1534\"/><text x=\"540\" y=\"510\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#fff\" text-anchor=\"middle\">LABORATORIO, 1950</text></g></svg>"
+ },
+ "reel_voz": {
+  "pregunta": "¿Qué juguete de ciencia te marcó de pequeño?",
+  "bloques": [
+   {
+    "texto": "En mil novecientos cincuenta, los padres podían regalar por Navidad un juguete con *uranio de verdad*. Y no fue un éxito. Pero el motivo te va a sorprender.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "sellos",
+      "al": "éxito",
+      "items": [
+       "No fue un éxito"
+      ],
+      "estilo": "no"
+     }
+    ]
+   },
+   {
+    "texto": "Era el laboratorio atómico de Gilbert, en Estados Unidos. Traía *cuatro* minerales de uranio y un contador Geiger para medir la radiación. Hoy, por suerte, la ciencia se regala de otra forma.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1,
+      "titulo": "Gilbert U-238, 1950"
+     },
+     {
+      "tipo": "cifra",
+      "al": "cuatro",
+      "valor": "4",
+      "contar": false,
+      "texto": "minerales de uranio",
+      "fuente": "Museo de la Radiación (ORAU)"
+     }
+    ]
+   },
+   {
+    "texto": "Desde los *tres años*, circuitos magnéticos por los que ruedan bolas. Cuestan unos treinta y cinco euros, y los premiaron seiscientas sesenta y tres familias en la guía del instituto del juguete.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 2
+     },
+     {
+      "tipo": "cifra",
+      "al": "seiscientas",
+      "valor": "663",
+      "texto": "familias votaron",
+      "fuente": "Family Choice 2026, AIJU"
+     }
+    ]
+   },
+   {
+    "texto": "Desde los *seis*, un kit para montar circuitos eléctricos, por unos treinta. Desde los siete, un telescopio con pantalla: ese ronda los ciento veinte. Y desde los ocho, un *microscopio*, por unos cuarenta.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 3
+     },
+     {
+      "tipo": "imagen",
+      "al": "ocho",
+      "diapositiva": 4
+     }
+    ]
+   },
+   {
+    "texto": "Ojo antes de pagar. Busca el marcado *CE* y la edad mínima. Y si es un kit de química, siempre con un adulto al lado.",
+    "visuales": [
+     {
+      "tipo": "lista",
+      "items": [
+       {
+        "texto": "Marcado CE",
+        "al": "CE"
+       },
+       {
+        "texto": "Edad mínima",
+        "al": "edad"
+       },
+       {
+        "texto": "Química, con un adulto",
+        "al": "química"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "¿Y por qué fracasó el juguete del uranio? No fue por la radiación. Según su fabricante, era *demasiado caro* y demasiado complicado.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "cifra",
+      "al": "caro",
+      "valor": "49,50 $",
+      "contar": false,
+      "texto": "costaba en 1950",
+      "fuente": "Departamento de Energía de EE. UU."
+     }
+    ]
+   }
+  ]
+ },
+ "pie": "Juguetes de ciencia para regalar en Navidad y Reyes, por edades: microscopio, telescopio, circuitos y juegos de lógica.\n\n☢️ El juguete de la portada existió: el Gilbert U-238 Atomic Energy Lab se vendió en EE. UU. en 1950 y 1951, por 49,50 dólares. Traía cuatro minerales de uranio y un contador Geiger. Se vendieron menos de 5.000. Según el fabricante, se retiró por caro y complejo.\n\n🎁 Lo que recomienda hoy la guía de AIJU, el instituto tecnológico del juguete de Ibi (Alicante):\n\n3+ · Educa Magnetics STEM Tracks (31-35 €)\n6+ · Circuit Genius, de Miniland: 32 circuitos (25-30 €)\n6+ · Brainópolis, de Educa: más de 1.000 preguntas (unos 40 €)\n7+ · Telescopio multimedia, de VTech: zoom 110x (100-125 €)\n8+ · Código 5, de Lúdilo: lógica (unos 27 €)\n8+ · Microscopio Smart Deluxe, de Clementoni (37-45 €; de la guía 2023-24)\n\nLos premios Family Choice de ciencia (STEM), votados por 663 familias, fueron para STEM Tracks, Código 5 y Brainópolis.\n\n✅ Antes de comprar: marcado CE, edad mínima del fabricante y ojo con las piezas pequeñas si hay menores de 3 años en casa. Los juguetes químicos se usan bajo la supervisión de un adulto: lo dice la propia norma española.\n\nEsto no es publicidad: no hay marcas patrocinadas ni enlaces de afiliado. Precios orientativos, vistos el 23 de diciembre de 2026 en AIJU y en tiendas; pueden cambiar.\n\n¿Qué juguete de ciencia te marcó de pequeño?\n\nFuentes: Guía AIJU 2026-27 y Family Choice; Museo de la Radiación (ORAU); Departamento de Energía de EE. UU.; Real Decreto 1205/2011 (BOE); OCU.\n\nFotos (Wikimedia Commons): laboratorio Gilbert, Atomicdragon136 (CC BY-SA 4.0); microscopio, Nenad Stojković (CC BY 2.0; no es el modelo citado). Resto: ilustración propia.\n\n#juguetes #regalosnavidad #ciencia #reyesmagos #elcafedeschrodinger"
+}
