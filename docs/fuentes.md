@@ -215,3 +215,8 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 ## 11. Notas 2026-12-22
 - **Interstellar / Thorne:** extracto del libro en space.com/28077-science-of-interstellar-book-excerpt.html; los artículos en arxiv.org/html/1502.03808v2 (Gargantúa) y 1502.03809 (agujero de gusano) se leen con Firecrawl. Las figuras de esos artículos son CC BY-NC-ND: no usarlas.
 - **Historia de México:** historicas.unam.mx (capítulos en PDF), museodelasculturas.mx (INAH), dialnet.unirioja.es (PDF), frdelpino.es (Gruzinski, PDF) y pmc.ncbi.nlm.nih.gov se leen con Firecrawl. Para leyes históricas de EE. UU., `firecrawl_search` con `categories: ["gov"]` (Congressional Record).
+
+## Notas 2026-12-24
+- **Luna y planetas:** proveedor Alexandria `ssd-jpl-nasa-gov`, capacidad `ephemerides/observer_ephemeris` (`target: "301"` = Luna): distancia exacta, % iluminado y altura sobre el horizonte desde un lugar. Para salidas y puestas, `aa-usno-navy-mil` `astronomy/sun_moon_day`. Para comprobar «la más cercana desde…», `pip install astronomy-engine` calcula siglos de lunas llenas en segundos.
+- **Ver una foto de Commons antes de subirla:** `firecrawl_scrape` de la página File: o de la categoría con `formats: ["screenshot"]`; la captura (storage.googleapis.com) sí se descarga con curl desde la sesión.
+- Travel + Leisure no se lee con Firecrawl. gob.mx/agricultura, pubmed, apsnet.org y gaceta.unam.mx sí.
