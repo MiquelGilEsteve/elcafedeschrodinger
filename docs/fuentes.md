@@ -220,3 +220,9 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - **Luna y planetas:** proveedor Alexandria `ssd-jpl-nasa-gov`, capacidad `ephemerides/observer_ephemeris` (`target: "301"` = Luna): distancia exacta, % iluminado y altura sobre el horizonte desde un lugar. Para salidas y puestas, `aa-usno-navy-mil` `astronomy/sun_moon_day`. Para comprobar «la más cercana desde…», `pip install astronomy-engine` calcula siglos de lunas llenas en segundos.
 - **Ver una foto de Commons antes de subirla:** `firecrawl_scrape` de la página File: o de la categoría con `formats: ["screenshot"]`; la captura (storage.googleapis.com) sí se descarga con curl desde la sesión.
 - Travel + Leisure no se lee con Firecrawl. gob.mx/agricultura, pubmed, apsnet.org y gaceta.unam.mx sí.
+
+## Notas 2026-12-25
+- **Navidad:** labrujulaverde.com (artículos completos con enlace al estudio), pmc.ncbi.nlm.nih.gov, bmj.com, eurekalert.org y fda.gov se leen con Firecrawl. Buscar «BMJ Christmas issue» cada diciembre: estudios curiosos con datos reales.
+- `firecrawl_search` de noticias: las consultas largas con mes y año devuelven 0 resultados; mejor 3-4 palabras y `tbs: "qdr:w"`.
+- Commons: `Category:Quality_images_of_<especie>` con `formats: ["screenshot"]` y `fullPage` da una cuadrícula para elegir foto.
+- Render local: `preparar.py` tarda minutos porque la voz reintenta 4 veces (Bing bloqueado); para probar, sustituir `reel_voz.tts` por tiempos simulados.
