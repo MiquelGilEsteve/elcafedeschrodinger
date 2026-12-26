@@ -233,3 +233,4 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - **nature.com** dio 503 varias veces; salió con `proxy: "enhanced"` y `maxAge` alto (copia en caché). Las figuras (media.springernature.com) no se pudieron descargar desde la sesión.
 - Licencias: que un artículo sea «open access» no basta. El del Journal of Palaeogeography es CC BY-NC-ND: no usar sus figuras.
 - Render local de los dos posts: más de 5 minutos por el Reel; lanzarlo en segundo plano.
+- **Reel:** los rótulos de `sellos` y `contraste` se salen del recuadro a partir de unos 18 caracteres, y los créditos de más de ~75 se cortan por la izquierda: escribirlos cortos.

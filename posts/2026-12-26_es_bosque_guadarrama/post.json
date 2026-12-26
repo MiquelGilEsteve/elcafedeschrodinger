@@ -8,7 +8,7 @@
    "texto": "Aparecen en la sierra de Madrid los restos de un bosque de hace *casi 4.000 años*",
    "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pino%20cerca%20del%20Pe%C3%B1alara%20en%20la%20Sierra%20de%20Guadarrama.jpg?width=2000",
    "foto_pos": "45% center",
-   "credito": "Foto: pino actual en Guadarrama (no es del yacimiento) · Tanja Freibott · CC BY-SA 4.0 · Wikimedia Commons",
+   "credito": "Foto: pino actual en Guadarrama · Tanja Freibott · CC BY-SA 4.0 · Commons",
    "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1B3070\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"1053\" cy=\"48\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"256\" cy=\"204\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"923\" cy=\"362\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"427\" cy=\"330\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"791\" cy=\"38\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"611\" cy=\"346\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"992\" cy=\"390\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"727\" cy=\"247\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"206\" cy=\"34\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"646\" cy=\"183\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"603\" cy=\"289\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"743\" cy=\"110\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"406\" cy=\"32\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"502\" cy=\"108\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"692\" cy=\"281\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"696\" cy=\"365\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"626\" cy=\"232\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"978\" cy=\"323\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"540\" cy=\"248\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"942\" cy=\"224\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"840\" cy=\"291\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"671\" cy=\"162\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"682\" cy=\"283\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"847\" cy=\"252\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"529\" cy=\"310\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"668\" cy=\"357\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"502\" cy=\"378\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"801\" cy=\"157\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><path d=\"M0 560L180 380L330 480L540 270L740 460L880 360L1080 530V920H0Z\" fill=\"#22397A\"/><path d=\"M540 270L475 335L520 350L550 325L590 360L615 340Z\" fill=\"#fff\" opacity=\".9\"/><g transform=\"translate(200,640) scale(0.8)\" opacity=\"1\"><rect x=\"-9\" y=\"-60\" width=\"18\" height=\"60\" fill=\"#C98B4E\"/><path d=\"M0 -300L62 -190H34L84 -115H46L100 -45H-100L-46 -115H-84L-34 -190H-62Z\" fill=\"#6E93CC\"/></g><g transform=\"translate(420,620) scale(0.75)\" opacity=\"1\"><rect x=\"-9\" y=\"-60\" width=\"18\" height=\"60\" fill=\"#C98B4E\"/><path d=\"M0 -300L62 -190H34L84 -115H46L100 -45H-100L-46 -115H-84L-34 -190H-62Z\" fill=\"#6E93CC\"/></g><g transform=\"translate(660,625) scale(0.8)\" opacity=\"1\"><rect x=\"-9\" y=\"-60\" width=\"18\" height=\"60\" fill=\"#C98B4E\"/><path d=\"M0 -300L62 -190H34L84 -115H46L100 -45H-100L-46 -115H-84L-34 -190H-62Z\" fill=\"#6E93CC\"/></g><g transform=\"translate(900,640) scale(0.8)\" opacity=\"1\"><rect x=\"-9\" y=\"-60\" width=\"18\" height=\"60\" fill=\"#C98B4E\"/><path d=\"M0 -300L62 -190H34L84 -115H46L100 -45H-100L-46 -115H-84L-34 -190H-62Z\" fill=\"#6E93CC\"/></g><g transform=\"translate(300,700) scale(1.05)\" opacity=\"1\"><rect x=\"-9\" y=\"-60\" width=\"18\" height=\"60\" fill=\"#C98B4E\"/><path d=\"M0 -300L62 -190H34L84 -115H46L100 -45H-100L-46 -115H-84L-34 -190H-62Z\" fill=\"#A9C6F0\"/></g><g transform=\"translate(540,690) scale(1.15)\" opacity=\"1\"><rect x=\"-9\" y=\"-60\" width=\"18\" height=\"60\" fill=\"#C98B4E\"/><path d=\"M0 -300L62 -190H34L84 -115H46L100 -45H-100L-46 -115H-84L-34 -190H-62Z\" fill=\"#FFD84D\"/></g><g transform=\"translate(790,700) scale(1.05)\" opacity=\"1\"><rect x=\"-9\" y=\"-60\" width=\"18\" height=\"60\" fill=\"#C98B4E\"/><path d=\"M0 -300L62 -190H34L84 -115H46L100 -45H-100L-46 -115H-84L-34 -190H-62Z\" fill=\"#A9C6F0\"/></g></svg>"
   },
   {
@@ -140,10 +140,10 @@
       "al": "Los",
       "items": [
        {
-        "texto": "Antes: pinar natural"
+        "texto": "Antes: natural"
        },
        {
-        "texto": "Hoy: pinos repoblados"
+        "texto": "Hoy: repoblado"
        }
       ]
      }
@@ -161,7 +161,7 @@
       "al": "bajan",
       "items": [
        {
-        "texto": "Suben: plantas de pasto"
+        "texto": "Suben: pastos"
        },
        {
         "texto": "Bajan: pinos"
