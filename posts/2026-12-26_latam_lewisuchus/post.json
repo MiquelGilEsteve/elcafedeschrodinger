@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-26_latam_lewisuchus",
+ "publicar": "2026-12-26T20:00:00-06:00",
+ "audiencia": "LATAM",
+ "story_auto": false,
+ "diapositivas": [
+  {
+   "texto": "Este desierto argentino guardaba al pariente *más cercano* de los dinosaurios: *236 millones* de años",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Talampaya%20National%20Park%20-%2054491700813.jpg?width=2000",
+   "foto_pos": "60% center",
+   "credito": "Foto: Parque Nacional Talampaya, La Rioja · gedankenstuecke · CC BY-SA 2.0 · Wikimedia Commons",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1B3070\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"655\" cy=\"157\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"316\" cy=\"215\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"553\" cy=\"267\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"828\" cy=\"255\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"741\" cy=\"20\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"620\" cy=\"208\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"517\" cy=\"127\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"760\" cy=\"122\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"695\" cy=\"371\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"867\" cy=\"227\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"189\" cy=\"51\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"263\" cy=\"236\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"285\" cy=\"358\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"308\" cy=\"296\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"806\" cy=\"305\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"883\" cy=\"46\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"689\" cy=\"62\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"792\" cy=\"234\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"658\" cy=\"331\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"724\" cy=\"35\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"366\" cy=\"359\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"534\" cy=\"205\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"859\" cy=\"178\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"428\" cy=\"140\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"542\" cy=\"210\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"198\" cy=\"215\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"203\" cy=\"285\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"397\" cy=\"365\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><path d=\"M0 250H210L240 380L265 420V920H0Z\" fill=\"#B4552F\"/><path d=\"M1080 200H800L770 330L735 420V920H1080Z\" fill=\"#9C4526\"/><path d=\"M400 520V330H440V290H520V330H560V520Z\" fill=\"#C8683B\"/><path d=\"M0 560Q540 480 1080 560V920H0Z\" fill=\"#D27A48\"/><g stroke=\"#7E351B\" stroke-width=\"7\" opacity=\".6\"><path d=\"M60 270V540M120 270V530M180 280V520M850 220V520M920 215V530M1000 215V540\"/></g></svg>"
+  },
+  {
+   "texto": "Se llama *Lewisuchus*. Medía *1 metro*, corría muy rápido y, según el estudio, cazaba de noche",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1B3070\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"435\" cy=\"168\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"837\" cy=\"138\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"1060\" cy=\"135\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"303\" cy=\"56\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"932\" cy=\"170\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"611\" cy=\"84\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"452\" cy=\"95\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"983\" cy=\"154\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"932\" cy=\"243\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"982\" cy=\"151\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"1040\" cy=\"139\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"943\" cy=\"301\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"856\" cy=\"206\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"823\" cy=\"180\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"524\" cy=\"324\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"877\" cy=\"249\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"620\" cy=\"366\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"718\" cy=\"110\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"377\" cy=\"111\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"429\" cy=\"210\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"438\" cy=\"330\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"575\" cy=\"86\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"733\" cy=\"140\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"369\" cy=\"379\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"304\" cy=\"57\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"836\" cy=\"342\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"569\" cy=\"21\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"1058\" cy=\"42\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"890\" cy=\"130\" r=\"62\" fill=\"#FFD84D\"/><circle cx=\"865\" cy=\"115\" r=\"56\" fill=\"#1A2E6C\"/><g transform=\"translate(0,40) scale(1)\"><path d=\"M150 420C230 330 380 290 560 262C650 225 790 220 880 285C940 330 945 400 915 440L880 510L820 455C700 470 560 468 430 470C320 474 220 476 160 462Z\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M175 500C300 505 500 505 690 500L850 480L905 530L840 560C650 575 350 575 190 545Z\" fill=\"#E4D2AE\" stroke=\"#fff\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"705\" cy=\"345\" r=\"78\" fill=\"#0A1534\"/><circle cx=\"705\" cy=\"345\" r=\"60\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"20\" stroke-dasharray=\"13 4\"/><path d=\"M430 415L560 310Q610 330 600 415Z\" fill=\"#0A1534\"/><ellipse cx=\"225\" cy=\"395\" rx=\"30\" ry=\"13\" fill=\"#0A1534\" transform=\"rotate(-20 225 395)\"/><path d=\"M815 300Q880 320 870 390L825 400Z\" fill=\"#0A1534\"/><path d=\"M215 466l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M229 505l-18 0l5 -30z\" fill=\"#fff\"/><path d=\"M249 466l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M263 505l-18 0l5 -30z\" fill=\"#fff\"/><path d=\"M283 466l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M297 505l-18 0l5 -30z\" fill=\"#fff\"/><path d=\"M317 466l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M331 505l-18 0l5 -30z\" fill=\"#fff\"/><path d=\"M351 466l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M365 505l-18 0l5 -30z\" fill=\"#fff\"/><path d=\"M385 466l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M399 505l-18 0l5 -30z\" fill=\"#fff\"/><path d=\"M419 466l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M433 505l-18 0l5 -30z\" fill=\"#fff\"/><path d=\"M453 466l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M467 505l-18 0l5 -30z\" fill=\"#fff\"/><path d=\"M487 466l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M501 505l-18 0l5 -30z\" fill=\"#fff\"/><path d=\"M521 464l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M535 505l-18 0l5 -30z\" fill=\"#fff\"/><path d=\"M555 464l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M569 505l-18 0l5 -30z\" fill=\"#fff\"/><path d=\"M589 464l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M603 505l-18 0l5 -30z\" fill=\"#fff\"/><path d=\"M623 464l-22 0l-2 38z\" fill=\"#fff\"/><path d=\"M637 505l-18 0l5 -30z\" fill=\"#fff\"/></g></svg>"
+  },
+  {
+   "texto": "Es la *primera vez* que se conocen el cráneo y la mano, casi completos, de un *precursor* de los dinosaurios",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1B3070\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"279\" cy=\"335\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"447\" cy=\"396\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"468\" cy=\"395\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"844\" cy=\"250\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"647\" cy=\"370\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"573\" cy=\"80\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"398\" cy=\"181\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"997\" cy=\"153\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"993\" cy=\"343\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"334\" cy=\"302\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"338\" cy=\"25\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"295\" cy=\"324\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"198\" cy=\"62\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"379\" cy=\"215\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"767\" cy=\"244\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"826\" cy=\"371\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"762\" cy=\"321\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"355\" cy=\"68\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"696\" cy=\"364\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"447\" cy=\"251\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"666\" cy=\"164\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"274\" cy=\"82\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"455\" cy=\"163\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"198\" cy=\"102\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"286\" cy=\"371\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"605\" cy=\"265\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"717\" cy=\"217\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"486\" cy=\"268\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><path d=\"M400 640L390 510Q540 455 690 510L680 640Z\" fill=\"#E4D2AE\" stroke=\"#fff\" stroke-width=\"6\"/><g transform=\"translate(415,500) rotate(-24)\"><rect x=\"-21.0\" y=\"-79.8\" width=\"42\" height=\"71.8\" rx=\"17.5\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"-21.0\" y=\"-140.6\" width=\"42\" height=\"52.800000000000004\" rx=\"17.5\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"-21.0\" y=\"-190.0\" width=\"42\" height=\"41.4\" rx=\"17.5\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M-21.0 -190.0Q-21.0 -260.0 29.4 -285.0Q25.2 -230.0 21.0 -190.0Z\" fill=\"#FFD84D\"/></g><g transform=\"translate(490,500) rotate(-8)\"><rect x=\"-21.0\" y=\"-113.39999999999999\" width=\"42\" height=\"105.39999999999999\" rx=\"17.5\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"-21.0\" y=\"-199.8\" width=\"42\" height=\"78.4\" rx=\"17.5\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"-21.0\" y=\"-270.0\" width=\"42\" height=\"62.2\" rx=\"17.5\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M-21.0 -270.0Q-21.0 -340.0 29.4 -365.0Q25.2 -310.0 21.0 -270.0Z\" fill=\"#FFD84D\"/></g><g transform=\"translate(570,500) rotate(7)\"><rect x=\"-20.0\" y=\"-117.6\" width=\"40\" height=\"109.6\" rx=\"16.666666666666668\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"-20.0\" y=\"-207.2\" width=\"40\" height=\"81.60000000000001\" rx=\"16.666666666666668\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"-20.0\" y=\"-280.0\" width=\"40\" height=\"64.8\" rx=\"16.666666666666668\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M-20.0 -280.0Q-20.0 -350.0 28.0 -375.0Q24.0 -320.0 20.0 -280.0Z\" fill=\"#FFD84D\"/></g><g transform=\"translate(638,500) rotate(24)\"><rect x=\"-13.0\" y=\"-50.4\" width=\"26\" height=\"42.4\" rx=\"10.833333333333334\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"-13.0\" y=\"-88.8\" width=\"26\" height=\"30.4\" rx=\"10.833333333333334\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"-13.0\" y=\"-120.0\" width=\"26\" height=\"23.200000000000003\" rx=\"10.833333333333334\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/></g><g transform=\"translate(682,500) rotate(42)\"><rect x=\"-10.0\" y=\"-25.2\" width=\"20\" height=\"17.2\" rx=\"8.333333333333334\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"-10.0\" y=\"-44.4\" width=\"20\" height=\"11.2\" rx=\"8.333333333333334\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"-10.0\" y=\"-60.0\" width=\"20\" height=\"7.600000000000001\" rx=\"8.333333333333334\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"4\"/></g></svg>"
+  },
+  {
+   "texto": "Cadera perforada y dedos externos reducidos: se creían *exclusivos* de los dinosaurios. Ya existían *antes*",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eoraptor%20Japan.jpg?width=2000",
+   "foto_pos": "38% center",
+   "credito": "Foto: Eoraptor, dinosaurio primitivo argentino (no es Lewisuchus) · Kentaro Ohno · CC BY 2.0 · Wikimedia Commons",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1B3070\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"383\" cy=\"25\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"331\" cy=\"142\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"226\" cy=\"368\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"1047\" cy=\"375\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"415\" cy=\"79\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"647\" cy=\"382\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"457\" cy=\"220\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"522\" cy=\"137\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"533\" cy=\"180\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"482\" cy=\"392\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"406\" cy=\"315\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"1030\" cy=\"234\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"250\" cy=\"256\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"619\" cy=\"311\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"880\" cy=\"350\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"584\" cy=\"53\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"1028\" cy=\"29\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"313\" cy=\"293\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"798\" cy=\"373\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"463\" cy=\"291\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"325\" cy=\"71\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"574\" cy=\"44\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"649\" cy=\"391\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"581\" cy=\"277\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"353\" cy=\"298\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"250\" cy=\"140\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"488\" cy=\"104\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"566\" cy=\"263\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><path d=\"M250 260Q540 130 840 250Q880 330 770 400L700 420Q690 520 830 640L760 670Q600 560 560 470L500 470Q440 600 300 680L250 640Q390 520 400 410Q250 380 250 260Z\" fill=\"#F3E6CC\" stroke=\"#fff\" stroke-width=\"8\" stroke-linejoin=\"round\"/><circle cx=\"545\" cy=\"390\" r=\"74\" fill=\"#0A1534\" stroke=\"#FFD84D\" stroke-width=\"16\"/></svg>"
+  },
+  {
+   "texto": "Ojo: lo apodan el abuelo, pero *no* es su ancestro directo. Y su esqueleto se armó con *varios* ejemplares",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1B3070\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><g stroke=\"#fff\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M540 680V560L250 300\"/><path d=\"M540 560L700 420L560 270\"/><path d=\"M700 420L730 270M700 420L890 270\"/></g><circle cx=\"250\" cy=\"280\" r=\"42\" fill=\"#FFD84D\"/><g fill=\"#7FA0FF\"><circle cx=\"560\" cy=\"255\" r=\"36\"/><circle cx=\"730\" cy=\"255\" r=\"36\"/><circle cx=\"890\" cy=\"255\" r=\"36\"/></g><circle cx=\"540\" cy=\"560\" r=\"26\" fill=\"#FF6B5E\"/><g fill=\"#fff\" font-family=\"Anton\" font-size=\"44\" text-anchor=\"middle\"><text x=\"270\" y=\"205\" fill=\"#FFD84D\">LEWISUCHUS</text><text x=\"725\" y=\"185\">DINOSAURIOS</text><text x=\"700\" y=\"600\" font-size=\"38\">ANCESTRO COMÚN</text></g></svg>",
+   "fuente": "Ezcurra et al., Nature Ecology & Evolution (16-dic-2026) · CONICET"
+  }
+ ],
+ "story": {
+  "texto": "Hallan en Argentina, casi completo, al pariente *más cercano* de los dinosaurios",
+  "llamada": "NUEVO POST ↓",
+  "foto_pos": "72% center",
+  "svg": "<svg viewBox=\"0 0 1080 1300\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1B3070\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"1300\" fill=\"url(#bg)\"/><circle cx=\"704\" cy=\"444\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"544\" cy=\"316\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"954\" cy=\"573\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"282\" cy=\"47\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"563\" cy=\"449\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"1050\" cy=\"533\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"825\" cy=\"431\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"734\" cy=\"83\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"1002\" cy=\"221\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"892\" cy=\"565\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"508\" cy=\"572\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"902\" cy=\"90\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"589\" cy=\"103\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"825\" cy=\"165\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"1002\" cy=\"538\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"188\" cy=\"463\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"755\" cy=\"72\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"221\" cy=\"508\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"763\" cy=\"25\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"414\" cy=\"139\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"424\" cy=\"559\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"229\" cy=\"293\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"975\" cy=\"302\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"935\" cy=\"565\" r=\"2\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"426\" cy=\"334\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"496\" cy=\"194\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"266\" cy=\"299\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><circle cx=\"179\" cy=\"71\" r=\"3\" fill=\"#fff\" opacity=\".55\"/><g transform=\"translate(0,180) scale(1)\"><path d=\"M0 250H210L240 380L265 420V920H0Z\" fill=\"#B4552F\"/><path d=\"M1080 200H800L770 330L735 420V920H1080Z\" fill=\"#9C4526\"/><path d=\"M400 520V330H440V290H520V330H560V520Z\" fill=\"#C8683B\"/><path d=\"M0 560Q540 480 1080 560V920H0Z\" fill=\"#D27A48\"/><g stroke=\"#7E351B\" stroke-width=\"7\" opacity=\".6\"><path d=\"M60 270V540M120 270V530M180 280V520M850 220V520M920 215V530M1000 215V540\"/></g></g></svg>"
+ },
+ "reel_voz": {
+  "pregunta": "¿Qué dinosaurio te gustaría que contáramos?",
+  "bloques": [
+   {
+    "texto": "Lo llaman el *abuelo* de los dinosaurios. Tiene *doscientos treinta y seis millones* de años y apareció en Argentina. Pero el apodo tiene un problema.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "cifra",
+      "al": "doscientos",
+      "valor": "236",
+      "texto": "millones de años",
+      "fuente": "Ezcurra et al., 2026"
+     },
+     {
+      "tipo": "imagen",
+      "al": "apodo",
+      "diapositiva": 2
+     }
+    ]
+   },
+   {
+    "texto": "Se llama *Lewisuchus*. Se conocía desde mil novecientos setenta y dos, pero faltaban piezas clave: casi todo el cráneo, la mano y el pie. Ahora, científicos del CONICET las han encontrado en el Parque Nacional *Talampaya*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 2,
+      "titulo": "Lewisuchus admixtus"
+     },
+     {
+      "tipo": "lista",
+      "al": "faltaban",
+      "titulo": "Lo que faltaba",
+      "items": [
+       {
+        "texto": "Casi todo el cráneo",
+        "al": "cráneo"
+       },
+       {
+        "texto": "La mano",
+        "al": "mano"
+       },
+       {
+        "texto": "El pie",
+        "al": "pie"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "al": "Parque",
+      "diapositiva": 1
+     }
+    ]
+   },
+   {
+    "texto": "Medía apenas *un metro*. Tenía dientes como cuchillas, patas de corredor y ojos preparados para ver *de noche*.",
+    "visuales": [
+     {
+      "tipo": "cifra",
+      "valor": "1 metro",
+      "contar": false,
+      "texto": "de largo"
+     },
+     {
+      "tipo": "imagen",
+      "al": "dientes",
+      "diapositiva": 2
+     }
+    ]
+   },
+   {
+    "texto": "¿Y por qué importa? Porque su cadera y su mano ya tenían rasgos que creíamos *exclusivos* de los dinosaurios. Es decir: aparecieron *antes* que ellos.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 3
+     },
+     {
+      "tipo": "imagen",
+      "al": "exclusivos",
+      "diapositiva": 4,
+      "titulo": "Eoraptor, un dinosaurio"
+     }
+    ]
+   },
+   {
+    "texto": "Eso sí, el tobillo seguía siendo antiguo, parecido al de un *cocodrilo*. Y el esqueleto completo es una reconstrucción hecha con *varios* ejemplares.",
+    "visuales": [
+     {
+      "tipo": "sellos",
+      "estilo": "ok",
+      "items": [
+       {
+        "texto": "Cadera: como un dinosaurio"
+       },
+       {
+        "texto": "Mano: como un dinosaurio"
+       }
+      ]
+     },
+     {
+      "tipo": "sellos",
+      "al": "cocodrilo",
+      "estilo": "no",
+      "items": [
+       {
+        "texto": "Tobillo: como un cocodrilo"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "¿Y el problema del apodo? Que *no* es el abuelo directo. Es el pariente *más cercano* que conocemos. Más que un abuelo, un tío abuelo. Pero nadie nos había mostrado tan bien cómo *empezó todo*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 5
+     },
+     {
+      "tipo": "imagen",
+      "al": "Pero",
+      "diapositiva": 1
+     }
+    ]
+   }
+  ]
+ },
+ "pie": "Lewisuchus, el “abuelo de los dinosaurios”: hallan en Talampaya (La Rioja, Argentina) los restos mejor conservados del pariente más cercano de los dinosaurios que se conoce.\n\n🦴 El hallazgo. Un equipo encabezado por investigadores del CONICET describió fósiles nuevos de Lewisuchus admixtus, un reptil de hace 236 millones de años. La especie se conocía desde 1972, pero faltaban casi todo el cráneo, la mano y el pie. Ahora se tienen el primer cráneo y la primera mano, casi completos, de un precursor de los dinosaurios.\n\n🌙 Cómo era. Medía cerca de 1 metro, con un cráneo de 14,8 cm, más largo que su fémur. Tenía dientes curvos y aserrados, y patas de corredor. Los huesos que rodeaban el ojo apuntan a que era nocturno.\n\n🧬 Por qué importa. La cadera perforada y los dedos externos reducidos se consideraban inventos de los dinosaurios. Lewisuchus ya los tenía, así que surgieron antes. En cambio, su tobillo recuerda al de los cocodrilos.\n\n⚠️ La letra pequeña. “Abuelo” es un apodo: los autores aclaran que es el pariente más cercano conocido, no el ancestro de todos los dinosaurios. El esqueleto completo es una reconstrucción que combina varios ejemplares. Y su lugar en el árbol evolutivo se ha discutido durante años; este análisis, con 268 especies, lo sitúa justo al lado de los dinosaurios.\n\n¿Qué dinosaurio te gustaría que contáramos?\n\nFuentes: Ezcurra et al., Nature Ecology & Evolution (16-dic-2026), doi.org/10.1038/s41559-026-03242-8; CONICET (16-dic-2026).\n\nFotos (Wikimedia Commons): Talampaya, gedankenstuecke (CC BY-SA 2.0); esqueleto de Eoraptor, un dinosaurio primitivo, Kentaro Ohno (CC BY 2.0). Resto: ilustración propia, no a escala.\n\n#dinosaurios #paleontología #argentina #talampaya #elcafedeschrodinger"
+}

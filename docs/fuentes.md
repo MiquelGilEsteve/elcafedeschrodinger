@@ -226,3 +226,10 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - `firecrawl_search` de noticias: las consultas largas con mes y año devuelven 0 resultados; mejor 3-4 palabras y `tbs: "qdr:w"`.
 - Commons: `Category:Quality_images_of_<especie>` con `formats: ["screenshot"]` y `fullPage` da una cuadrícula para elegir foto.
 - Render local: `preparar.py` tarda minutos porque la voz reintenta 4 veces (Bing bloqueado); para probar, sustituir `reel_voz.tts` por tiempos simulados.
+
+## Notas 2026-12-26
+- **infobae.com/america/ciencia-america/** y la portada de **agenciasinc.es** se leen con Firecrawl (`maxAge: 0`): buenos índices del día. WebFetch no resolvía sci.news ni sciencedaily.com.
+- **conicet.gov.ar** (notas oficiales con cifras y DOI) se lee entero con Firecrawl. **sciencedirect.com** (artículo abierto completo) también.
+- **nature.com** dio 503 varias veces; salió con `proxy: "enhanced"` y `maxAge` alto (copia en caché). Las figuras (media.springernature.com) no se pudieron descargar desde la sesión.
+- Licencias: que un artículo sea «open access» no basta. El del Journal of Palaeogeography es CC BY-NC-ND: no usar sus figuras.
+- Render local de los dos posts: más de 5 minutos por el Reel; lanzarlo en segundo plano.
