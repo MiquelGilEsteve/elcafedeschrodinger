@@ -153,7 +153,14 @@
     "visuales": [
      {
       "tipo": "imagen",
-      "diapositiva": 4
+      "diapositiva": 4,
+      "foto_pos": "15% center"
+     },
+     {
+      "tipo": "imagen",
+      "al": "apareció",
+      "diapositiva": 4,
+      "foto_pos": "100% center"
      }
     ]
    },
