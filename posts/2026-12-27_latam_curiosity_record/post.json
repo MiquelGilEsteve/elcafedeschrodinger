@@ -1,0 +1,198 @@
+{
+ "id": "2026-12-27_latam_curiosity_record",
+ "publicar": "2026-12-27T20:00:00-06:00",
+ "audiencia": "LATAM",
+ "story_auto": false,
+ "diapositivas": [
+  {
+   "texto": "Fue a Marte para *687 días*. Lleva *14 años* y acaba de romper el récord",
+   "foto_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=2000",
+   "foto_pos": "center 45%",
+   "credito": "Foto: selfie de Curiosity, dic. 2026 · NASA/JPL-Caltech/MSSS",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C98A62\"/><stop offset=\".6\" stop-color=\"#6B3419\"/><stop offset=\"1\" stop-color=\"#120603\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"633\" cy=\"301\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"632\" cy=\"275\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"359\" cy=\"277\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"814\" cy=\"329\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"266\" cy=\"243\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"315\" cy=\"61\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"779\" cy=\"217\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"839\" cy=\"393\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"808\" cy=\"22\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"230\" cy=\"33\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"417\" cy=\"322\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"966\" cy=\"252\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"621\" cy=\"317\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"701\" cy=\"134\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"681\" cy=\"17\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"638\" cy=\"350\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"586\" cy=\"297\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"894\" cy=\"145\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"946\" cy=\"132\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"200\" cy=\"50\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"580\" cy=\"70\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"565\" cy=\"49\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1037\" cy=\"365\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"388\" cy=\"122\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"651\" cy=\"207\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"599\" cy=\"52\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"967\" cy=\"360\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"514\" cy=\"59\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"510\" cy=\"22\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"946\" cy=\"75\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"422\" cy=\"376\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"181\" cy=\"45\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"986\" cy=\"264\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"868\" cy=\"301\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"628\" cy=\"275\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"919\" cy=\"408\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"599\" cy=\"344\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"289\" cy=\"217\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"387\" cy=\"15\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1055\" cy=\"318\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><path d=\"M0 560C160 480 300 520 460 540C640 500 860 470 1080 540V920H0Z\" fill=\"#8E4A28\"/><rect x=\"330\" y=\"350\" width=\"400\" height=\"110\" rx=\"16\" fill=\"#F3F0EA\" stroke=\"#fff\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M650 350V215\" stroke=\"#fff\" stroke-width=\"20\"/><rect x=\"595\" y=\"150\" width=\"130\" height=\"75\" rx=\"12\" fill=\"#F3F0EA\" stroke=\"#fff\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"640\" cy=\"187\" r=\"17\" fill=\"#0A1534\"/><circle cx=\"686\" cy=\"187\" r=\"11\" fill=\"#0A1534\"/><path d=\"M330 380L220 300L170 400\" fill=\"none\" stroke=\"#fff\" stroke-width=\"18\" stroke-linejoin=\"round\"/><circle cx=\"220\" cy=\"300\" r=\"18\" fill=\"#FFD84D\"/><circle cx=\"365\" cy=\"520\" r=\"52\" fill=\"#1A1412\" stroke=\"#fff\" stroke-width=\"9\"/><circle cx=\"365\" cy=\"520\" r=\"14\" fill=\"#FFD84D\"/><circle cx=\"530\" cy=\"520\" r=\"52\" fill=\"#1A1412\" stroke=\"#fff\" stroke-width=\"9\"/><circle cx=\"530\" cy=\"520\" r=\"14\" fill=\"#FFD84D\"/><circle cx=\"695\" cy=\"520\" r=\"52\" fill=\"#1A1412\" stroke=\"#fff\" stroke-width=\"9\"/><circle cx=\"695\" cy=\"520\" r=\"14\" fill=\"#FFD84D\"/></svg>"
+  },
+  {
+   "texto": "El 23 de diciembre llegó a *5.112 días marcianos*: uno más que el robot Opportunity. Nadie duró tanto *en Marte*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1B3070\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"655\" cy=\"152\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"316\" cy=\"210\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"553\" cy=\"262\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"828\" cy=\"250\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"741\" cy=\"15\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"620\" cy=\"203\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"517\" cy=\"122\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"760\" cy=\"117\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"695\" cy=\"366\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"867\" cy=\"222\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"189\" cy=\"46\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"263\" cy=\"231\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"285\" cy=\"353\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"308\" cy=\"291\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"806\" cy=\"300\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"883\" cy=\"41\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"689\" cy=\"57\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"792\" cy=\"229\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"658\" cy=\"326\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"724\" cy=\"30\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"366\" cy=\"418\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"534\" cy=\"200\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"859\" cy=\"173\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"428\" cy=\"135\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"542\" cy=\"205\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"198\" cy=\"210\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"203\" cy=\"280\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"397\" cy=\"360\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"214\" cy=\"213\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"960\" cy=\"325\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"941\" cy=\"296\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"352\" cy=\"54\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"207\" cy=\"236\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"680\" cy=\"191\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"696\" cy=\"250\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"383\" cy=\"188\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"636\" cy=\"258\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"415\" cy=\"100\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"732\" cy=\"201\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"363\" cy=\"407\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><path d=\"M170 560H930\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"255\" y=\"206\" width=\"220\" height=\"354\" fill=\"#7FA0FF\"/><rect x=\"605\" y=\"205\" width=\"220\" height=\"355\" fill=\"#FFD84D\"/><g font-family=\"Anton,Impact,sans-serif\" text-anchor=\"middle\" fill=\"#fff\"><text x=\"365\" y=\"180\" font-size=\"74\">5.111</text><text x=\"715\" y=\"180\" font-size=\"74\">5.112</text></g><g font-family=\"Anton,Impact,sans-serif\" text-anchor=\"middle\" fill=\"#0A1534\" font-size=\"40\"><text x=\"365\" y=\"530\">OPPORTUNITY</text><text x=\"715\" y=\"530\">CURIOSITY</text></g></svg>"
+  },
+  {
+   "texto": "En agosto completó *1 kilómetro* de ascenso por el monte Sharp, una montaña marciana de *5 km*",
+   "foto_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/august-images/PIA26691-Curiosity%20Views%20Gale%20Craters%20Floor%20From%20Valle%20Grande-Figure%20A.png?w=2048",
+   "foto_pos": "center",
+   "credito": "Foto: sus huellas en Marte · NASA/JPL-Caltech/MSSS",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C98A62\"/><stop offset=\".6\" stop-color=\"#6B3419\"/><stop offset=\"1\" stop-color=\"#120603\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"435\" cy=\"163\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"837\" cy=\"133\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1060\" cy=\"130\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"303\" cy=\"51\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"932\" cy=\"165\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"611\" cy=\"79\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"452\" cy=\"90\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1062\" cy=\"149\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"932\" cy=\"238\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"982\" cy=\"146\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1040\" cy=\"134\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"943\" cy=\"296\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"856\" cy=\"201\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"823\" cy=\"175\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"524\" cy=\"319\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"877\" cy=\"244\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"620\" cy=\"361\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"718\" cy=\"105\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"377\" cy=\"106\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"429\" cy=\"205\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"438\" cy=\"325\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"575\" cy=\"81\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"733\" cy=\"135\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"369\" cy=\"374\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"304\" cy=\"52\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"836\" cy=\"337\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"569\" cy=\"16\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1058\" cy=\"37\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"315\" cy=\"269\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"824\" cy=\"144\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"920\" cy=\"226\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"948\" cy=\"194\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"892\" cy=\"337\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"702\" cy=\"381\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"890\" cy=\"323\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"910\" cy=\"269\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1052\" cy=\"331\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"764\" cy=\"374\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"537\" cy=\"313\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"356\" cy=\"166\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><path d=\"M0 560C160 480 300 520 460 540C640 500 860 470 1080 540V920H0Z\" fill=\"#8E4A28\"/><path d=\"M80 640L480 190L640 330L740 270L1040 640Z\" fill=\"#A65A32\" stroke=\"#fff\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M140 640C300 610 330 560 330 480\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"13\" stroke-dasharray=\"6 26\" stroke-linecap=\"round\"/><circle cx=\"332\" cy=\"455\" r=\"26\" fill=\"#FFD84D\"/></svg>"
+  },
+  {
+   "texto": "Su perforación número *49* está en una roca apodada *Nazca*. Muy cerca hay otra: *Chiu Chiu*",
+   "foto_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26809/PIA26809.jpg?w=1607",
+   "foto_pos": "center",
+   "credito": "Foto: agujero de 16 mm en Nazca · NASA/JPL-Caltech/MSSS",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C98A62\"/><stop offset=\".6\" stop-color=\"#6B3419\"/><stop offset=\"1\" stop-color=\"#120603\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"279\" cy=\"330\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"447\" cy=\"391\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"468\" cy=\"390\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"844\" cy=\"245\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"647\" cy=\"365\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"573\" cy=\"413\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"439\" cy=\"129\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"536\" cy=\"148\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"993\" cy=\"338\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"334\" cy=\"297\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"338\" cy=\"20\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"295\" cy=\"319\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"198\" cy=\"57\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"379\" cy=\"210\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"767\" cy=\"239\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1063\" cy=\"343\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"762\" cy=\"316\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"355\" cy=\"63\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"696\" cy=\"359\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"447\" cy=\"246\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"666\" cy=\"159\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"274\" cy=\"77\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"455\" cy=\"158\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"198\" cy=\"97\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"286\" cy=\"366\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"605\" cy=\"260\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"717\" cy=\"212\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"486\" cy=\"263\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"617\" cy=\"228\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"432\" cy=\"257\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"411\" cy=\"245\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"238\" cy=\"306\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"670\" cy=\"375\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"755\" cy=\"240\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1015\" cy=\"375\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"603\" cy=\"25\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"896\" cy=\"306\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"652\" cy=\"149\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"479\" cy=\"286\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"213\" cy=\"336\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><ellipse cx=\"540\" cy=\"350\" rx=\"330\" ry=\"250\" fill=\"#A8683F\" stroke=\"#fff\" stroke-width=\"7\"/><circle cx=\"540\" cy=\"345\" r=\"135\" fill=\"#D9A57C\"/><circle cx=\"540\" cy=\"345\" r=\"82\" fill=\"#120603\" stroke=\"#FFD84D\" stroke-width=\"9\"/></svg>"
+  },
+  {
+   "texto": "Pero hay que *cuidarlo*: para no gastar su brazo, llevaba *5 años* sin tomarse una selfie",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1B3070\"/><stop offset=\".6\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040B\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"383\" cy=\"20\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"331\" cy=\"137\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"226\" cy=\"363\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1047\" cy=\"370\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"415\" cy=\"74\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"647\" cy=\"377\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"457\" cy=\"215\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"522\" cy=\"132\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1065\" cy=\"196\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"398\" cy=\"171\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"406\" cy=\"310\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1030\" cy=\"229\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"250\" cy=\"251\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"619\" cy=\"306\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"880\" cy=\"345\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"584\" cy=\"412\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"672\" cy=\"24\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"313\" cy=\"288\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"798\" cy=\"416\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"463\" cy=\"286\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"325\" cy=\"66\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"574\" cy=\"39\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"649\" cy=\"386\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"581\" cy=\"272\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"353\" cy=\"293\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"250\" cy=\"135\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"488\" cy=\"99\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"566\" cy=\"258\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1061\" cy=\"241\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"945\" cy=\"154\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"315\" cy=\"74\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"569\" cy=\"207\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1030\" cy=\"148\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"464\" cy=\"47\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"631\" cy=\"45\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"332\" cy=\"270\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1063\" cy=\"270\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"682\" cy=\"46\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1033\" cy=\"56\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"407\" cy=\"413\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><path d=\"M190 600V440L430 210L700 330L700 420\" fill=\"none\" stroke=\"#F3F0EA\" stroke-width=\"50\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"440\" r=\"46\" fill=\"#FFD84D\" stroke=\"#fff\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"430\" cy=\"210\" r=\"46\" fill=\"#FFD84D\" stroke=\"#fff\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"700\" cy=\"330\" r=\"42\" fill=\"#FFD84D\" stroke=\"#fff\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"610\" y=\"405\" width=\"180\" height=\"120\" rx=\"18\" fill=\"#2A3558\" stroke=\"#fff\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"700\" cy=\"465\" r=\"42\" fill=\"#0A1534\" stroke=\"#7FA0FF\" stroke-width=\"10\"/><path d=\"M840 400L900 360M855 465H930M840 530L900 570\" stroke=\"#FFD84D\" stroke-width=\"12\" stroke-linecap=\"round\"/></svg>",
+   "fuente": "NASA/JPL (23-dic, 8-dic y 26-ago-2026) · Dosier de aterrizaje (2012)"
+  }
+ ],
+ "story": {
+  "texto": "Fue a Marte para *687 días*. Ya lleva *14 años*",
+  "llamada": "NUEVO POST ↓",
+  "foto_pos": "center",
+  "svg": "<svg viewBox=\"0 0 1080 1300\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C98A62\"/><stop offset=\".6\" stop-color=\"#6B3419\"/><stop offset=\"1\" stop-color=\"#120603\"/></linearGradient></defs><rect width=\"1080\" height=\"1300\" fill=\"url(#bg)\"/><circle cx=\"540\" cy=\"255\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"461\" cy=\"228\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"627\" cy=\"17\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1044\" cy=\"351\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"413\" cy=\"340\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"180\" cy=\"166\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1004\" cy=\"186\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"931\" cy=\"323\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"192\" cy=\"419\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"787\" cy=\"144\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"327\" cy=\"325\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"645\" cy=\"248\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"399\" cy=\"415\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"540\" cy=\"147\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"976\" cy=\"59\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"676\" cy=\"231\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"746\" cy=\"165\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"459\" cy=\"57\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"705\" cy=\"206\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"671\" cy=\"94\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"481\" cy=\"177\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"634\" cy=\"48\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"886\" cy=\"261\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"625\" cy=\"266\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1030\" cy=\"258\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"635\" cy=\"328\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"681\" cy=\"350\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"317\" cy=\"377\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"585\" cy=\"204\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"722\" cy=\"37\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"788\" cy=\"178\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"693\" cy=\"357\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"403\" cy=\"178\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"894\" cy=\"62\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"418\" cy=\"19\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"810\" cy=\"38\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"925\" cy=\"366\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"1037\" cy=\"406\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"326\" cy=\"341\" r=\"3\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"415\" cy=\"106\" r=\"2\" fill=\"#fff\" opacity=\".5\"/><g transform=\"translate(0,220)\"><path d=\"M0 560C160 480 300 520 460 540C640 500 860 470 1080 540V1080H0Z\" fill=\"#8E4A28\"/><rect x=\"330\" y=\"350\" width=\"400\" height=\"110\" rx=\"16\" fill=\"#F3F0EA\" stroke=\"#fff\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M650 350V215\" stroke=\"#fff\" stroke-width=\"20\"/><rect x=\"595\" y=\"150\" width=\"130\" height=\"75\" rx=\"12\" fill=\"#F3F0EA\" stroke=\"#fff\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"640\" cy=\"187\" r=\"17\" fill=\"#0A1534\"/><circle cx=\"686\" cy=\"187\" r=\"11\" fill=\"#0A1534\"/><path d=\"M330 380L220 300L170 400\" fill=\"none\" stroke=\"#fff\" stroke-width=\"18\" stroke-linejoin=\"round\"/><circle cx=\"220\" cy=\"300\" r=\"18\" fill=\"#FFD84D\"/><circle cx=\"365\" cy=\"520\" r=\"52\" fill=\"#1A1412\" stroke=\"#fff\" stroke-width=\"9\"/><circle cx=\"365\" cy=\"520\" r=\"14\" fill=\"#FFD84D\"/><circle cx=\"530\" cy=\"520\" r=\"52\" fill=\"#1A1412\" stroke=\"#fff\" stroke-width=\"9\"/><circle cx=\"530\" cy=\"520\" r=\"14\" fill=\"#FFD84D\"/><circle cx=\"695\" cy=\"520\" r=\"52\" fill=\"#1A1412\" stroke=\"#fff\" stroke-width=\"9\"/><circle cx=\"695\" cy=\"520\" r=\"14\" fill=\"#FFD84D\"/></g></svg>"
+ },
+ "reel_voz": {
+  "pregunta": "¿Qué nombre de tu país le pondrías a una roca de Marte?",
+  "bloques": [
+   {
+    "texto": "Lo mandaron a Marte para menos de *dos años*. Lleva *catorce*. Y acaba de tomarse esta selfie para celebrar un *récord*. Pero la foto tiene truco.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "cifra",
+      "valor": "687",
+      "texto": "días era el plan",
+      "al": "dos",
+      "contar": false,
+      "fuente": "NASA/JPL"
+     },
+     {
+      "tipo": "cifra",
+      "valor": "14",
+      "texto": "años lleva",
+      "al": "catorce"
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 1,
+      "al": "selfie"
+     }
+    ]
+   },
+   {
+    "texto": "Es Curiosity, un robot de la NASA del tamaño de un *auto*. El veintitrés de diciembre sumó cinco mil ciento doce días marcianos. *Uno más* que Opportunity, el campeón anterior.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1,
+      "titulo": "Curiosity"
+     },
+     {
+      "tipo": "cifra",
+      "valor": "5.112",
+      "texto": "días marcianos",
+      "al": "cinco",
+      "contar": false
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 2,
+      "al": "Uno"
+     }
+    ]
+   },
+   {
+    "texto": "Su secreto: no depende del Sol. Usa el calor del *plutonio*. A Opportunity, que usaba paneles solares, lo apagó una *tormenta de polvo*.",
+    "visuales": [
+     {
+      "tipo": "contraste",
+      "items": [
+       {
+        "texto": "Curiosity: plutonio"
+       },
+       {
+        "texto": "Opportunity: Sol"
+       }
+      ]
+     },
+     {
+      "tipo": "sellos",
+      "al": "tormenta",
+      "estilo": "no",
+      "items": [
+       "Sin luz solar"
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "Mientras tanto, *escala*. En agosto completó un kilómetro de ascenso por una montaña marciana, buscando huellas de *agua antigua*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 3
+     },
+     {
+      "tipo": "cifra",
+      "valor": "1 km",
+      "texto": "de ascenso",
+      "al": "kilómetro",
+      "contar": false
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 3,
+      "al": "buscando"
+     }
+    ]
+   },
+   {
+    "texto": "Y allá arriba hay nombres muy nuestros. Esta roca que perforó se llama *Nazca*. Y otra, muy cerca, *Chiu Chiu*, como el pueblo de Atacama.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 4
+     },
+     {
+      "tipo": "lista",
+      "al": "Nazca",
+      "titulo": "Rocas de Marte",
+      "items": [
+       {
+        "texto": "Nazca",
+        "al": "Nazca"
+       },
+       {
+        "texto": "Chiu Chiu",
+        "al": "Chiu"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 4,
+      "al": "pueblo"
+     }
+    ]
+   },
+   {
+    "texto": "¿Y el truco de la foto? Son cincuenta y siete imágenes *unidas*, más otras del paisaje. Llevaba *cinco años* sin hacerse una, para no gastar los frenos del brazo.",
+    "visuales": [
+     {
+      "tipo": "cifra",
+      "valor": "57",
+      "texto": "imágenes unidas"
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 5,
+      "al": "Llevaba"
+     }
+    ]
+   },
+   {
+    "texto": "Iba para dos años. Y *sigue trabajando*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     }
+    ]
+   }
+  ]
+ },
+ "pie": "Curiosity rompe el récord en Marte: el robot de la NASA ya es la misión que más tiempo ha funcionado en la superficie del planeta rojo.\n\n🏆 El récord. El 23 de diciembre de 2026 llegó a 5.112 días marcianos (cada uno dura 24 horas y 39 minutos), uno más que Opportunity. Aterrizó en agosto de 2012 con un plan de un año marciano: 687 días terrestres.\n\n🔋 Por qué dura tanto. Su energía viene del calor del plutonio, no del Sol. Opportunity usaba paneles solares y dejó de comunicarse en 2018, durante una tormenta de polvo que cubrió todo Marte.\n\n⛰️ La montaña. El 26 de agosto completó 1 kilómetro de ascenso por el monte Sharp, que se eleva unos 5 km desde el fondo del cráter Gale. Allí estudia si Marte pudo tener condiciones para la vida microbiana. No ha encontrado vida.\n\n🌎 Nombres de casa. En 2025 entró en una zona del mapa bautizada como Uyuni, por la ciudad de Bolivia, y el equipo empezó a usar nombres de esa región y del desierto de Atacama, en Chile. Su perforación número 49 está en “Nazca”, junto a “Chiu Chiu”. Son apodos informales. Las dos rocas tienen formas de cristal del tamaño de un grano de arroz, una pista de agua antigua.\n\n📸 La selfie. Se armó con 57 imágenes del 11 de diciembre y otras del paisaje del día 17, con el color ajustado a la luz de la Tierra. Era la primera en cinco años, porque el equipo cuida los frenos del brazo.\n\n⚠️ La letra pequeña. Es el récord de duración. El de distancia lo tiene Perseverance desde octubre: superó los 45,16 km de Opportunity.\n\n¿Qué nombre de tu país le pondrías a una roca de Marte?\n\nFuentes: NASA/JPL (23-dic, 8-dic y 26-ago-2026); blog de Curiosity (jun. 2025 y oct. 2026); dosier de aterrizaje de la NASA (2012).\n\nFotos: NASA/JPL-Caltech/MSSS. Resto: ilustración propia.\n\n#curiosity #marte #nasa #espacio #elcafedeschrodinger"
+}

@@ -234,3 +234,8 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - Licencias: que un artículo sea «open access» no basta. El del Journal of Palaeogeography es CC BY-NC-ND: no usar sus figuras.
 - Render local de los dos posts: más de 5 minutos por el Reel; lanzarlo en segundo plano.
 - **Reel:** los rótulos de `sellos` y `contraste` se salen del recuadro a partir de unos 18 caracteres, y los créditos de más de ~75 se cortan por la izquierda: escribirlos cortos.
+
+## Notas 2026-12-27
+- **sci.news** (portada) y **journals.plos.org** (artículo completo) se leen con Firecrawl. Las notas de EurekAlert de artículos de PLOS llevan foto con licencia CC BY 4.0 (página /multimedia/<id>: licencia y captura).
+- **Marte:** jpl.nasa.gov/news y el blog de Curiosity (science.nasa.gov/blog/curiosity-blog-sols-…) dan cifras y nombres de rocas; hay muchos apodos de Sudamérica, buen gancho para LATAM. En las fotos grandes de NASA Science, usar la versión `assets.science.nasa.gov/dynamicimage/…?w=2048` en vez del original (hasta 290 MB).
+- **Reel:** en `cifra`, si la escena dura menos de ~1,5 s el contador no llega al valor final: poner `"contar": false`. Así también se conserva el punto de los miles (5.112).
