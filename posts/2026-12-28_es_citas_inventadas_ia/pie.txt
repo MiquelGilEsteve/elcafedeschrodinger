@@ -1,0 +1,19 @@
+Citas falsas de la IA en la ciencia: solo en 2025 se colaron unas 128.000 referencias a estudios que no existen. Y no, no es una inocentada.
+
+🔎 El estudio. Un equipo liderado por la Universidad de Cornell revisó 111 millones de citas de cuatro grandes repositorios (arXiv, bioRxiv, SSRN y PubMed Central). Estima 128.193 citas inventadas en 2025. Hasta finales de 2022 las citas imposibles de localizar eran muy pocas y estables; luego se dispararon, sobre todo a mediados de 2024.
+
+👻 El artículo fantasma. En diciembre de 2025, el investigador Ben Williamson vio citado un trabajo suyo que nunca escribió: “Education governance and datafication”. Otro estudio localizó 196 trabajos que lo mencionan y pudo confirmar la cita en 181. Además, al pedir a ChatGPT 110 ensayos sobre ese tema, el título fantasma apareció en 2 de cada 3.
+
+🤖 Por qué pasa. Si no comprueba la fuente, el modelo compone una referencia creíble con piezas reales: autores, revistas y años.
+
+⚠️ La letra pequeña. Los 128.193 son una estimación, no un recuento una a una. Incluye prepublicaciones, es decir, textos aún sin revisar por otros científicos. Son una parte pequeña del total de citas y suelen ser una o dos por artículo. Que haya una cita falsa no significa que todo el trabajo lo sea. Y los modelos más nuevos están mejorando al buscar citas reales.
+
+✅ Qué hacer. Busca el título exacto entre comillas, abre el estudio y comprueba que dice lo que te han contado.
+
+¿Alguna vez te ha dado la IA una fuente que no existía?
+
+Fuentes: Zhao et al., Nature (23-dic-2026), doi.org/10.1038/s41586-026-11457-9; Cornell Chronicle; Spennemann, Publications 14(3), 38 (2026); blog de Ben Williamson. Visto en SINC.
+
+Fotos (ilustrativas): mattbuck (CC BY-SA 3.0) y PeaceSeekers (CC BY 4.0), Wikimedia Commons. Resto: ilustración propia.
+
+#inteligenciaartificial #chatgpt #ciencia #diadelosinocentes #elcafedeschrodinger
