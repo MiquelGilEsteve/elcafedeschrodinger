@@ -239,3 +239,8 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - **sci.news** (portada) y **journals.plos.org** (artículo completo) se leen con Firecrawl. Las notas de EurekAlert de artículos de PLOS llevan foto con licencia CC BY 4.0 (página /multimedia/<id>: licencia y captura).
 - **Marte:** jpl.nasa.gov/news y el blog de Curiosity (science.nasa.gov/blog/curiosity-blog-sols-…) dan cifras y nombres de rocas; hay muchos apodos de Sudamérica, buen gancho para LATAM. En las fotos grandes de NASA Science, usar la versión `assets.science.nasa.gov/dynamicimage/…?w=2048` en vez del original (hasta 290 MB).
 - **Reel:** en `cifra`, si la escena dura menos de ~1,5 s el contador no llega al valor final: poner `"contar": false`. Así también se conserva el punto de los miles (5.112).
+
+## Notas 2026-12-28
+- **nature.com** y static-content.springer.com dieron 503 todo el rato (también el proveedor Alexandria `nature-com`): el resumen salió de **pubmed.ncbi.nlm.nih.gov** y las cifras de la nota de la universidad (news.cornell.edu). onlinelibrary.wiley.com (Palaeontology) da el resumen con Firecrawl; **mdpi.com** y **museohn.unmsm.edu.pe** (notas del Museo de Historia Natural de Lima, PDF) se leen enteros.
+- Si un preprint llega a revista, volver a mirar las cifras: aquí cambiaron de 146.932 a 128.193.
+- **Render local rápido:** probar con las fotos recortadas de las capturas de Firecrawl (sustituyendo `preparar.descargar`) permite ver el encuadre antes de subir. En el Reel, los SVG salen sin fondo: no dibujar suelos rellenos de borde a borde (se ve una caja cortada).
