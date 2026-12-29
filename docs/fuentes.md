@@ -244,3 +244,8 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - **nature.com** y static-content.springer.com dieron 503 todo el rato (también el proveedor Alexandria `nature-com`): el resumen salió de **pubmed.ncbi.nlm.nih.gov** y las cifras de la nota de la universidad (news.cornell.edu). onlinelibrary.wiley.com (Palaeontology) da el resumen con Firecrawl; **mdpi.com** y **museohn.unmsm.edu.pe** (notas del Museo de Historia Natural de Lima, PDF) se leen enteros.
 - Si un preprint llega a revista, volver a mirar las cifras: aquí cambiaron de 146.932 a 128.193.
 - **Render local rápido:** probar con las fotos recortadas de las capturas de Firecrawl (sustituyendo `preparar.descargar`) permite ver el encuadre antes de subir. En el Reel, los SVG salen sin fondo: no dibujar suelos rellenos de borde a borde (se ve una caja cortada).
+
+## Notas 2026-12-29
+- **ESO:** las notas (eso.org/public/news/eso26NN/) enlazan el artículo completo en PDF y se leen con Firecrawl. Buscador de imágenes: `eso.org/public/images/archive/search/?adv=&description=<tema>`; URL directas `cdn.eso.org/images/large/<id>.jpg` (CC BY 4.0). Ojo: si el tipo es «Artwork», poner «Recreación artística» en el crédito.
+- **BMJ:** las notas de prensa dejan el artículo entero en `press.psprings.co.uk/bcr/<mes>/bcr<número>.pdf`. **cooperativaciencia.cl** (Chile) es un buen índice de ciencia para LATAM.
+- **Reel:** en `barras`, un título de dos líneas choca con la barra más alta: usar una sola palabra o línea corta.
