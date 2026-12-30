@@ -1,0 +1,185 @@
+{
+ "id": "2026-12-30_latam_el_nino_record",
+ "publicar": "2026-12-30T20:00:00-06:00",
+ "audiencia": "LATAM",
+ "story_auto": false,
+ "diapositivas": [
+  {
+   "texto": "El Niño *más fuerte desde 1950*: el mar frente a Perú y Ecuador llegó a estar *5 °C* más caliente",
+   "foto_url": "https://sealevel.jpl.nasa.gov/internal_resources/990/ENSO_ortho_zoom_20261207.jpg",
+   "foto_pos": "center",
+   "credito": "Mapa satelital del 7-dic-2026 · NASA/JPL-Caltech",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"540\" cy=\"330\" r=\"270\" fill=\"#2A5BD0\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M391.5 330C540 270.6 702.0 276.0 801.9 276.0V384.0C702.0 384.0 540 362.4 391.5 330Z\" fill=\"#E0483B\"/><path d=\"M270 330H810\" stroke=\"#fff\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\".7\"/></svg>"
+  },
+  {
+   "texto": "Ya superó en los registros a los de *1997 y 2015*. Y su pico se espera *entre diciembre y enero*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"140\" font-family=\"Anton,Impact,sans-serif\" font-size=\"56\" fill=\"#fff\" text-anchor=\"middle\">CALOR EXTRA EN EL PACÍFICO</text><rect x=\"200\" y=\"285\" width=\"180\" height=\"255\" rx=\"10\" fill=\"#7FA0FF\"/><text x=\"290\" y=\"270\" font-family=\"Anton,Impact,sans-serif\" font-size=\"64\" fill=\"#7FA0FF\" text-anchor=\"middle\">+2,4 °C</text><text x=\"290\" y=\"600\" font-family=\"Anton,Impact,sans-serif\" font-size=\"48\" fill=\"#fff\" text-anchor=\"middle\">1997</text><rect x=\"450\" y=\"262\" width=\"180\" height=\"278\" rx=\"10\" fill=\"#7FA0FF\"/><text x=\"540\" y=\"247\" font-family=\"Anton,Impact,sans-serif\" font-size=\"64\" fill=\"#7FA0FF\" text-anchor=\"middle\">+2,6 °C</text><text x=\"540\" y=\"600\" font-family=\"Anton,Impact,sans-serif\" font-size=\"48\" fill=\"#fff\" text-anchor=\"middle\">2015</text><rect x=\"700\" y=\"245\" width=\"180\" height=\"295\" rx=\"10\" fill=\"#FFD84D\"/><text x=\"790\" y=\"230\" font-family=\"Anton,Impact,sans-serif\" font-size=\"64\" fill=\"#FFD84D\" text-anchor=\"middle\">+2,7 °C</text><text x=\"790\" y=\"600\" font-family=\"Anton,Impact,sans-serif\" font-size=\"48\" fill=\"#fff\" text-anchor=\"middle\">2026</text></svg>"
+  },
+  {
+   "texto": "Unos se inundan: *emergencia* en Perú y Ecuador, y unas *121.000 personas* afectadas en Paraguay",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inundación_de_Residencial_Angamos_Piura_diciembre_2026_05.jpg?width=2000",
+   "foto_pos": "center",
+   "credito": "Foto: Piura (Perú), diciembre de 2026 · Majoreds · CC BY-SA 4.0",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M300 300a90 90 0 0 1 60 -165a140 140 0 0 1 265 -20a105 105 0 0 1 150 185Z\" fill=\"#C9D2EA\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M330 340l-26 80\" stroke=\"#7FA0FF\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M405 340l-26 80\" stroke=\"#7FA0FF\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M480 340l-26 80\" stroke=\"#7FA0FF\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M555 340l-26 80\" stroke=\"#7FA0FF\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M630 340l-26 80\" stroke=\"#7FA0FF\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M705 340l-26 80\" stroke=\"#7FA0FF\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M780 340l-26 80\" stroke=\"#7FA0FF\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M0 520q90 -50 180 0t180 0t180 0t180 0t180 0t180 0V920H0Z\" fill=\"#8A6A3E\"/><path d=\"M430 520V430L540 355L650 430V520Z\" fill=\"#F3F6FF\" stroke=\"#fff\" stroke-width=\"6\"/></svg>"
+  },
+  {
+   "texto": "Otros se secan: el Canal de Panamá tuvo su *noviembre más seco* y ya limita a los *barcos gigantes*",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agua_Clara_Locks_09_2019_0744.jpg?width=2000",
+   "foto_pos": "center",
+   "credito": "Foto: esclusas de Agua Clara, 2019 · Mariordo · CC BY-SA 4.0",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M160 380H920L850 520H230Z\" fill=\"#33467F\" stroke=\"#fff\" stroke-width=\"8\"/><rect x=\"250\" y=\"300\" width=\"85\" height=\"75\" fill=\"#FFD84D\" stroke=\"#0B1A3A\" stroke-width=\"5\"/><rect x=\"345\" y=\"240\" width=\"85\" height=\"135\" fill=\"#7FA0FF\" stroke=\"#0B1A3A\" stroke-width=\"5\"/><rect x=\"440\" y=\"180\" width=\"85\" height=\"195\" fill=\"#E0483B\" stroke=\"#0B1A3A\" stroke-width=\"5\"/><rect x=\"535\" y=\"300\" width=\"85\" height=\"75\" fill=\"#FFD84D\" stroke=\"#0B1A3A\" stroke-width=\"5\"/><rect x=\"630\" y=\"240\" width=\"85\" height=\"135\" fill=\"#7FA0FF\" stroke=\"#0B1A3A\" stroke-width=\"5\"/><rect x=\"725\" y=\"180\" width=\"85\" height=\"195\" fill=\"#E0483B\" stroke=\"#0B1A3A\" stroke-width=\"5\"/><path d=\"M0 500q90 -40 180 0t180 0t180 0t180 0t180 0t180 0V920H0Z\" fill=\"#2A5BD0\" opacity=\".85\"/></svg>"
+  },
+  {
+   "texto": "Seguirá al menos hasta *marzo*, casi con total seguridad. Y puede hacer de *2027* un año aún más caliente",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><rect x=\"490\" y=\"90\" width=\"100\" height=\"370\" rx=\"50\" fill=\"#F3F6FF\"/><circle cx=\"540\" cy=\"490\" r=\"90\" fill=\"#E0483B\" stroke=\"#fff\" stroke-width=\"8\"/><rect x=\"512\" y=\"150\" width=\"56\" height=\"350\" rx=\"28\" fill=\"#E0483B\"/><text x=\"250\" y=\"360\" font-family=\"Anton,Impact,sans-serif\" font-size=\"130\" fill=\"#fff\" text-anchor=\"middle\">2026</text><text x=\"830\" y=\"360\" font-family=\"Anton,Impact,sans-serif\" font-size=\"170\" fill=\"#FFD84D\" text-anchor=\"middle\">2027</text><path d=\"M770 200L830 130L890 200\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"16\" stroke-linecap=\"round\"/></svg>",
+   "fuente": "OMM · NOAA · NASA/JPL · OPS · Canal de Panamá (dic-2026)"
+  }
+ ],
+ "story": {
+  "texto": "El Niño *más fuerte* desde *1950* ya está aquí",
+  "llamada": "NUEVO POST ↓",
+  "svg": "<svg viewBox=\"0 0 1080 1300\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"1300\" fill=\"url(#bg)\"/><circle cx=\"540\" cy=\"600\" r=\"400\" fill=\"#2A5BD0\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M320.0 600C540 512.0 780.0 520.0 928.0 520.0V680.0C780.0 680.0 540 648.0 320.0 600Z\" fill=\"#E0483B\"/><path d=\"M140 600H940\" stroke=\"#fff\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\".7\"/></svg>"
+ },
+ "reel_voz": {
+  "pregunta": "¿Cómo se está sintiendo El Niño donde vives?",
+  "bloques": [
+   {
+    "texto": "El mar frente a Perú y Ecuador llegó a estar *cinco grados* más caliente de lo normal. Y eso está inundando unos países y *secando* otros.",
+    "visuales": [
+     {
+      "tipo": "cifra",
+      "valor": "+5 °C",
+      "texto": "frente a Perú y Ecuador, en noviembre",
+      "contar": false,
+      "fuente": "NOAA, 10-dic-2026"
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 3,
+      "al": "inundando"
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 4,
+      "al": "secando"
+     }
+    ]
+   },
+   {
+    "texto": "Es El Niño, y la Organización Meteorológica Mundial dice que es el más fuerte desde mil novecientos *cincuenta*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "cifra",
+      "valor": "1950",
+      "texto": "desde que hay registros modernos",
+      "contar": false,
+      "al": "cincuenta",
+      "fuente": "OMM, 3-dic-2026"
+     }
+    ]
+   },
+   {
+    "texto": "Funciona así. Normalmente, el viento empuja el agua caliente hacia *Asia*. Cuando el viento se debilita, ese calor *regresa* hacia Sudamérica. Y cambia dónde llueve.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"540\" cy=\"330\" r=\"270\" fill=\"#2A5BD0\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M391.5 330C540 270.6 702.0 276.0 801.9 276.0V384.0C702.0 384.0 540 362.4 391.5 330Z\" fill=\"#E0483B\"/><path d=\"M270 330H810\" stroke=\"#fff\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\".7\"/><path d=\"M800 120H330M390 75L320 120L390 165\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "titulo": "Normal: hacia Asia"
+     },
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><circle cx=\"540\" cy=\"330\" r=\"270\" fill=\"#2A5BD0\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M391.5 330C540 270.6 702.0 276.0 801.9 276.0V384.0C702.0 384.0 540 362.4 391.5 330Z\" fill=\"#E0483B\"/><path d=\"M270 330H810\" stroke=\"#fff\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\".7\"/><path d=\"M280 120H750M690 75L760 120L690 165\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "titulo": "El Niño: hacia Sudamérica",
+      "al": "debilita"
+     }
+    ]
+   },
+   {
+    "texto": "Por eso Perú y Ecuador están en *emergencia* por lluvias, y Paraguay tiene unas ciento veintiún mil personas *afectadas*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 3
+     },
+     {
+      "tipo": "cifra",
+      "valor": "121.000",
+      "texto": "personas afectadas en Paraguay",
+      "contar": false,
+      "al": "Paraguay",
+      "fuente": "OPS, 18-dic-2026"
+     }
+    ]
+   },
+   {
+    "texto": "Mientras tanto, el Canal de Panamá vivió su noviembre *más seco*. Desde el domingo, los barcos más grandes no pueden ir tan *hundidos*: les toca limitar la carga.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 4
+     },
+     {
+      "tipo": "contraste",
+      "al": "domingo",
+      "titulo": "Calado máximo",
+      "items": [
+       {
+        "texto": "Antes: 50 pies"
+       },
+       {
+        "texto": "Ahora: 49 pies"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "Ojo: no todo lo que pasa es culpa de El Niño. Y un índice de la NOAA, que descuenta el calentamiento de los trópicos, le da *una* posibilidad entre *cuatro* de llegar a nivel histórico.",
+    "visuales": [
+     {
+      "tipo": "sellos",
+      "estilo": "no",
+      "items": [
+       "No todo es El Niño"
+      ]
+     },
+     {
+      "tipo": "cifra",
+      "valor": "1 de 4",
+      "texto": "de ser «histórico», según la NOAA",
+      "contar": false,
+      "al": "posibilidad",
+      "fuente": "NOAA, 10-dic-2026"
+     }
+    ]
+   },
+   {
+    "texto": "El pico llega *ahora*, entre diciembre y enero. Pero ese calor del mar no se va de golpe: seguirá al menos hasta *marzo*.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"140\" font-family=\"Anton,Impact,sans-serif\" font-size=\"56\" fill=\"#fff\" text-anchor=\"middle\">CALOR EXTRA EN EL PACÍFICO</text><rect x=\"200\" y=\"285\" width=\"180\" height=\"255\" rx=\"10\" fill=\"#7FA0FF\"/><text x=\"290\" y=\"270\" font-family=\"Anton,Impact,sans-serif\" font-size=\"64\" fill=\"#7FA0FF\" text-anchor=\"middle\">+2,4 °C</text><text x=\"290\" y=\"600\" font-family=\"Anton,Impact,sans-serif\" font-size=\"48\" fill=\"#fff\" text-anchor=\"middle\">1997</text><rect x=\"450\" y=\"262\" width=\"180\" height=\"278\" rx=\"10\" fill=\"#7FA0FF\"/><text x=\"540\" y=\"247\" font-family=\"Anton,Impact,sans-serif\" font-size=\"64\" fill=\"#7FA0FF\" text-anchor=\"middle\">+2,6 °C</text><text x=\"540\" y=\"600\" font-family=\"Anton,Impact,sans-serif\" font-size=\"48\" fill=\"#fff\" text-anchor=\"middle\">2015</text><rect x=\"700\" y=\"245\" width=\"180\" height=\"295\" rx=\"10\" fill=\"#FFD84D\"/><text x=\"790\" y=\"230\" font-family=\"Anton,Impact,sans-serif\" font-size=\"64\" fill=\"#FFD84D\" text-anchor=\"middle\">+2,7 °C</text><text x=\"790\" y=\"600\" font-family=\"Anton,Impact,sans-serif\" font-size=\"48\" fill=\"#fff\" text-anchor=\"middle\">2026</text></svg>"
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 1,
+      "al": "calor"
+     },
+     {
+      "tipo": "cifra",
+      "valor": "Marzo",
+      "texto": "de 2027, como mínimo",
+      "contar": false,
+      "al": "marzo",
+      "fuente": "OMM"
+     }
+    ]
+   }
+  ]
+ },
+ "pie": "El Niño 2026-2027: por qué es el más fuerte desde 1950 y cómo está golpeando a América Latina.\n\n🌊 Qué pasa. El Niño es un calentamiento natural del Pacífico tropical que aparece cada 2 a 7 años. Los vientos que empujan el agua caliente hacia Asia se debilitan, y ese calor avanza hacia Sudamérica. En noviembre, el mar frente a Perú y Ecuador estuvo 5 °C por encima de lo normal, según la NOAA.\n\n📈 El récord. La Organización Meteorológica Mundial (OMM) lo llama el más fuerte desde que hay registros modernos (1950). En el Pacífico central, la media de septiembre a noviembre fue de +2,7 °C. Los máximos de 2015-16 y 1997-98 fueron +2,6 y +2,4 °C.\n\n🌧️ Demasiada agua. Emergencias por lluvias en Perú y Ecuador. En Paraguay, la tormenta del 8 de diciembre y la crecida del río afectaron a unas 121.000 personas (OPS, 18-dic).\n\n🏜️ Y muy poca. El Canal de Panamá registró su noviembre más seco. Desde el 27 de diciembre, el calado máximo en las esclusas grandes bajó de 50 a 49 pies. Colombia, Honduras y El Salvador también tomaron medidas por falta de agua.\n\n🔎 La letra pequeña:\n• Con otro índice de la NOAA, que descuenta el calentamiento general de los trópicos, la probabilidad de llegar a nivel «histórico» es de 1 entre 4.\n• No toda inundación o sequía se debe a El Niño: la OPS aclara que son eventos vigilados en ese contexto.\n• Un El Niño fuerte no significa el mismo impacto en cada país.\n\n📅 Qué viene. Pico entre diciembre y enero, y casi 100 % de probabilidad de que siga hasta marzo. Consulta siempre los avisos de tu servicio meteorológico y de protección civil.\n\n¿Cómo se está sintiendo El Niño donde vives?\n\nFuentes: OMM (3-dic-2026), NOAA (10-dic), NASA/JPL (7-dic), OPS (18-dic), Canal de Panamá vía EFE. Visto en Infobae.\n\nImágenes: NASA/JPL-Caltech (el rojo marca el mar más alto de lo normal, señal de agua caliente); Majoreds y Mariordo (CC BY-SA 4.0, Wikimedia Commons).\n\n#ElNiño #clima #AmericaLatina #oceanoPacifico #elcafedeschrodinger"
+}

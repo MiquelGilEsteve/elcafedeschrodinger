@@ -249,3 +249,9 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - **ESO:** las notas (eso.org/public/news/eso26NN/) enlazan el artículo completo en PDF y se leen con Firecrawl. Buscador de imágenes: `eso.org/public/images/archive/search/?adv=&description=<tema>`; URL directas `cdn.eso.org/images/large/<id>.jpg` (CC BY 4.0). Ojo: si el tipo es «Artwork», poner «Recreación artística» en el crédito.
 - **BMJ:** las notas de prensa dejan el artículo entero en `press.psprings.co.uk/bcr/<mes>/bcr<número>.pdf`. **cooperativaciencia.cl** (Chile) es un buen índice de ciencia para LATAM.
 - **Reel:** en `barras`, un título de dos líneas choca con la barra más alta: usar una sola palabra o línea corta.
+
+## Notas 2026-12-30
+- **El Niño y clima:** cpc.ncep.noaa.gov (boletín ENSO `/products/analysis_monitoring/enso_advisory/ensodisc.shtml` e índice ONI `/data/indices/oni.ascii.txt`), wmo.int (notas de prensa) y los informes de la OPS en reliefweb.int (PDF con `parsers: ["pdf"]`) se leen con Firecrawl. **sealevel.jpl.nasa.gov/data/el-nino-la-nina-watch-and-pdo/** tiene globos satelitales limpios de cada El Niño con URL directa (`/internal_resources/NNN/…jpg`).
+- **DOI de SINC:** la nota de las tortugas bobas llevaba el DOI mal (…123 en vez de …124). Si el DOI da 404, buscar el título en PubMed.
+- Commons: varias capturas seguidas con Firecrawl dan 429 y las miniaturas salen en gris. Mejor pocas peticiones. Las fotos importadas de Flickr con «Flickr review needed» no tienen la licencia confirmada (Firecrawl no lee flickr.com): no usarlas.
+- Render local: edge-tts reintenta la voz (bloqueada) y agota el tiempo; para revisar solo las imágenes, anular `reel_voz.crear` y `montar_reel` desde un envoltorio fuera del repositorio.
