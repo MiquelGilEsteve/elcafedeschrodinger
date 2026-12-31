@@ -255,3 +255,9 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - **DOI de SINC:** la nota de las tortugas bobas llevaba el DOI mal (…123 en vez de …124). Si el DOI da 404, buscar el título en PubMed.
 - Commons: varias capturas seguidas con Firecrawl dan 429 y las miniaturas salen en gris. Mejor pocas peticiones. Las fotos importadas de Flickr con «Flickr review needed» no tienen la licencia confirmada (Firecrawl no lee flickr.com): no usarlas.
 - Render local: edge-tts reintenta la voz (bloqueada) y agota el tiempo; para revisar solo las imágenes, anular `reel_voz.crear` y `montar_reel` desde un envoltorio fuera del repositorio.
+
+## Notas 2026-12-31
+- **Inquisición y brujería:** el artículo de Henningsen en Príncipe de Viana 278 (2020), con la tabla de ejecuciones por país, se lee completo en dialnet.unirioja.es/descarga/articulo/8036280.pdf (Firecrawl). ereticopedia.org reúne las estimaciones de víctimas de los distintos historiadores. revistas.navarra.es falla.
+- **PMC** (pmc.ncbi.nlm.nih.gov) y frontiersin.org dan los artículos completos con Firecrawl; WebFetch no llega a casi ningún dominio desde la sesión.
+- **Commons:** las categorías (`Category:…`) y las páginas `File:` con `includeTags: [".fileinfotpl-type-information", ".licensetpl"]` dan autor y licencia sin tanto texto. El buscador de Commons devuelve sobre todo PDF.
+- Render local: hace falta `playwright` de Python con la misma versión que el de Node (1.63.0), instalado en un entorno virtual fuera del repositorio.

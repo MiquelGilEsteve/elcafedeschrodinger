@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-31_latam_parque_jurasico",
+ "publicar": "2026-12-31T20:00:00-06:00",
+ "audiencia": "LATAM",
+ "story_auto": false,
+ "diapositivas": [
+  {
+   "texto": "Elon Musk quiere un *Parque Jurásico* de verdad. El problema: *no queda ADN* de dinosaurio",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M300 330a55 55 0 1 1 60-75L700 440a55 55 0 1 1 25 90a55 55 0 1 1-85 15L300 400a55 55 0 1 1 0-70Z\" fill=\"#F3F6FF\" stroke=\"#C9D2EA\" stroke-width=\"8\"/><text x=\"590\" y=\"130\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">ADN: NO QUEDA</text></svg>",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/FMNH_SUE_Trex.jpg?width=2000",
+   "foto_pos": "center",
+   "credito": "T. rex «SUE», Field Museum · Evolutionnumber9 · CC BY-SA 4.0"
+  },
+  {
+   "texto": "Ni congelado, el ADN dura más de *6,8 millones de años*. Los dinosaurios murieron hace *66 millones*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"140\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">MILLONES DE AÑOS</text><rect x=\"270\" y=\"516\" width=\"230\" height=\"24\" rx=\"8\" fill=\"#7FA0FF\"/><text x=\"385.0\" y=\"496\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#7FA0FF\" text-anchor=\"middle\">6,8</text><text x=\"385.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">LÍMITE DEL ADN</text><rect x=\"600\" y=\"302\" width=\"230\" height=\"238\" rx=\"8\" fill=\"#FFD84D\"/><text x=\"715.0\" y=\"282\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">66</text><text x=\"715.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">DINOSAURIOS</text></svg>"
+  },
+  {
+   "texto": "¿Y los lobos terribles que revivieron? Para los expertos *no lo son*: son *lobos grises editados*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M340 200L430 310H650L740 200L770 400L620 590H460L310 400Z\" fill=\"#C9D2EA\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M480 520L540 580L600 520Z\" fill=\"#0B1A3A\"/><circle cx=\"450\" cy=\"410\" r=\"18\" fill=\"#FFD84D\"/><circle cx=\"630\" cy=\"410\" r=\"18\" fill=\"#FFD84D\"/></svg>",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canis_dirus_Sternberg_Museum.jpg?width=2000",
+   "foto_pos": "center",
+   "credito": "Lobo terrible fósil, Sternberg Museum · James St. John · CC BY 2.0"
+  },
+  {
+   "texto": "El New York Times dice que dos de ellos tienen *5 cambios* genéticos, no 20. La empresa *lo niega*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"140\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">EDICIONES GENÉTICAS</text><rect x=\"270\" y=\"480\" width=\"230\" height=\"60\" rx=\"8\" fill=\"#E0483B\"/><text x=\"385.0\" y=\"460\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#E0483B\" text-anchor=\"middle\">5</text><text x=\"385.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">SEGÚN EL NYT</text><rect x=\"600\" y=\"302\" width=\"230\" height=\"238\" rx=\"8\" fill=\"#7FA0FF\"/><text x=\"715.0\" y=\"282\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#7FA0FF\" text-anchor=\"middle\">20</text><text x=\"715.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">LO ANUNCIADO</text></svg>"
+  },
+  {
+   "texto": "Lo más cerca que se ha llegado: embriones de pollo con huesos de *hocico de dinosaurio*. *No nacieron*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M540 160C660 160 740 340 740 440C740 540 650 600 540 600C430 600 340 540 340 440C340 340 420 160 540 160Z\" fill=\"#F3E3C3\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M345 400L420 350L480 420L545 350L610 420L670 350L735 400\" fill=\"none\" stroke=\"#0B1A3A\" stroke-width=\"10\"/><circle cx=\"500\" cy=\"490\" r=\"16\" fill=\"#0B1A3A\"/><path d=\"M560 480C640 470 690 490 700 510C680 540 610 540 560 530Z\" fill=\"#5BD68A\" stroke=\"#0B1A3A\" stroke-width=\"7\"/></svg>",
+   "fuente": "Allentoft et al. (2012); Bhullar et al. (2015); New York Times; UICN"
+  }
+ ],
+ "story": {
+  "texto": "¿Un *Parque Jurásico* de verdad? Esto dice la *ciencia*",
+  "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M300 330a55 55 0 1 1 60-75L700 440a55 55 0 1 1 25 90a55 55 0 1 1-85 15L300 400a55 55 0 1 1 0-70Z\" fill=\"#F3F6FF\" stroke=\"#C9D2EA\" stroke-width=\"8\"/><text x=\"590\" y=\"130\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">ADN: NO QUEDA</text></svg>",
+  "llamada": "NUEVO POST ↓"
+ },
+ "reel_voz": {
+  "pregunta": "¿Entrarías a un Parque Jurásico de verdad?",
+  "bloques": [
+   {
+    "texto": "Elon Musk quiere un *Parque Jurásico* de verdad. Dijo que iría aunque hubiera riesgo de *muerte*. Pero hay un problema que ni su dinero arregla.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "sellos",
+      "al": "riesgo",
+      "estilo": "no",
+      "items": [
+       "Riesgo de muerte"
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 1,
+      "al": "Pero"
+     }
+    ]
+   },
+   {
+    "texto": "El *ADN* se rompe con el tiempo. En huesos de moa, un ave gigante extinta, la mitad se perdía cada *quinientos veintiún* años.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M518 150H562\" stroke=\"#7FA0FF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"1.00\"/><path d=\"M496 178H584\" stroke=\"#FFD84D\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.94\"/><path d=\"M474 206H606\" stroke=\"#7FA0FF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.89\"/><path d=\"M452 234H628\" stroke=\"#FFD84D\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.83\"/><path d=\"M430 262H650\" stroke=\"#7FA0FF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.78\"/><path d=\"M452 290H628\" stroke=\"#FFD84D\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.72\"/><path d=\"M474 318H606\" stroke=\"#7FA0FF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.67\"/><path d=\"M496 346H584\" stroke=\"#FFD84D\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.61\"/><path d=\"M518 374H562\" stroke=\"#7FA0FF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.56\"/><path d=\"M496 402H584\" stroke=\"#FFD84D\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.51\"/><path d=\"M474 430H606\" stroke=\"#7FA0FF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.45\"/><path d=\"M452 458H628\" stroke=\"#FFD84D\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.40\"/><path d=\"M430 486H650\" stroke=\"#7FA0FF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.34\"/><path d=\"M452 514H628\" stroke=\"#FFD84D\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.29\"/><path d=\"M474 542H606\" stroke=\"#7FA0FF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.23\"/><path d=\"M496 570H584\" stroke=\"#FFD84D\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.18\"/></svg>"
+     },
+     {
+      "tipo": "cifra",
+      "al": "mitad",
+      "valor": "521",
+      "texto": "años para perder la mitad",
+      "contar": false,
+      "fuente": "Allentoft et al., 2012"
+     }
+    ]
+   },
+   {
+    "texto": "Ni congelado aguantaría *siete millones* de años. Y los dinosaurios se extinguieron hace *sesenta y seis*.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"140\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">MILLONES DE AÑOS</text><rect x=\"270\" y=\"516\" width=\"230\" height=\"24\" rx=\"8\" fill=\"#7FA0FF\"/><text x=\"385.0\" y=\"496\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#7FA0FF\" text-anchor=\"middle\">6,8</text><text x=\"385.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">LÍMITE DEL ADN</text><rect x=\"600\" y=\"302\" width=\"230\" height=\"238\" rx=\"8\" fill=\"#FFD84D\"/><text x=\"715.0\" y=\"282\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">66</text><text x=\"715.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">DINOSAURIOS</text></svg>"
+     }
+    ]
+   },
+   {
+    "texto": "¿Y la empresa que revivió a los *lobos terribles*? Se llama Colossal. Pero los expertos en cánidos dicen que son lobos grises *modificados*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 3
+     },
+     {
+      "tipo": "contraste",
+      "al": "Pero",
+      "items": [
+       "Lobo gris editado",
+       "Lobo terrible"
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "Y este mes, el New York Times publicó que dos de ellos tienen solo *cinco* cambios genéticos, no los *veinte* que se anunciaron. Colossal lo *niega*.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"140\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">EDICIONES GENÉTICAS</text><rect x=\"270\" y=\"480\" width=\"230\" height=\"60\" rx=\"8\" fill=\"#E0483B\"/><text x=\"385.0\" y=\"460\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#E0483B\" text-anchor=\"middle\">5</text><text x=\"385.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">SEGÚN EL NYT</text><rect x=\"600\" y=\"302\" width=\"230\" height=\"238\" rx=\"8\" fill=\"#7FA0FF\"/><text x=\"715.0\" y=\"282\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#7FA0FF\" text-anchor=\"middle\">20</text><text x=\"715.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">LO ANUNCIADO</text></svg>",
+      "fuente": "New York Times, 18-dic-2026"
+     },
+     {
+      "tipo": "sellos",
+      "al": "Colossal",
+      "estilo": "no",
+      "items": [
+       "Colossal lo niega"
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "¿Lo más cercano? En dos mil quince, unos científicos lograron embriones de *pollo* con huesos de hocico parecidos a los de un dinosaurio. Nunca *nacieron*.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M540 160C660 160 740 340 740 440C740 540 650 600 540 600C430 600 340 540 340 440C340 340 420 160 540 160Z\" fill=\"#F3E3C3\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M345 400L420 350L480 420L545 350L610 420L670 350L735 400\" fill=\"none\" stroke=\"#0B1A3A\" stroke-width=\"10\"/><circle cx=\"500\" cy=\"490\" r=\"16\" fill=\"#0B1A3A\"/><path d=\"M560 480C640 470 690 490 700 510C680 540 610 540 560 530Z\" fill=\"#5BD68A\" stroke=\"#0B1A3A\" stroke-width=\"7\"/></svg>"
+     },
+     {
+      "tipo": "sellos",
+      "al": "Nunca",
+      "estilo": "no",
+      "items": [
+       "No nacieron"
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "Así que el parque tendrá que esperar. Aunque hay dinosaurios que nunca se fueron: las *aves*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "sellos",
+      "al": "aves",
+      "estilo": "ok",
+      "items": [
+       "Las aves"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pie": "¿Se puede hacer un Parque Jurásico de verdad? Lo que dijo Elon Musk y lo que dice la ciencia.\n\n🦖 Lo que dicen. El 5 de marzo de 2026, Musk compartió en X la idea de una startup al estilo Parque Jurásico: «Espero que alguien haga que esto funcione». Días después, en el Abundance Summit, dijo que iría aunque hubiera cierto riesgo de muerte. Y el 12 de abril la llamó una idea «épica».\n\n🧬 Lo que es cierto. No hay ADN de dinosaurio. En 158 huesos de moa, un ave extinta de Nueva Zelanda, la mitad de un fragmento de ADN se perdía cada 521 años, a unos 13 °C. Incluso a −5 °C, el modelo predice que a los 6,8 millones de años no queda nada. Los dinosaurios no avianos se extinguieron hace 66 millones.\n\n🐺 ¿Y Colossal? La empresa anunció en 2025 tres «lobos terribles» y en diciembre de 2026 presentó dos más. Los especialistas en cánidos de la UICN dicen que no lo son. El 18 de diciembre, The New York Times publicó que dos de los primeros tienen 5 ediciones genéticas, inspiradas en perros, y no las 20 anunciadas. Colossal lo niega: habla de entre 9 y 28 por animal. También trabaja en el mamut, el dodo y el tilacino, pero no en dinosaurios.\n\n🐔 ¿Y si se modifica un ave? En 2015, un equipo de Harvard y Yale alteró embriones de pollo: los huesos del pico recordaban al hocico de sus ancestros. No los dejaron nacer. El paleontólogo Jack Horner lleva años defendiendo un «pollosaurio», pero sería un pollo modificado, no un dinosaurio revivido.\n\n¿Entrarías a un Parque Jurásico de verdad?\n\nFuentes: Allentoft et al., Proc. R. Soc. B (2012); Bhullar et al., Evolution (2015); The New York Times (18-dic-2026); Korea JoongAng Daily (27-dic); People; Not a Tesla App; That Park Place.\n\nFotos (Wikimedia Commons): Evolutionnumber9 (CC BY-SA 4.0); James St. John (CC BY 2.0).\n\n#ParqueJurasico #dinosaurios #ADN #Colossal #elcafedeschrodinger"
+}

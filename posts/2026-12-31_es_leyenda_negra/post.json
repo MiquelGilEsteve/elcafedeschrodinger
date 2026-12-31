@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-31_es_leyenda_negra",
+ "publicar": "2026-12-31T20:45:00+01:00",
+ "audiencia": "ES",
+ "story_auto": false,
+ "diapositivas": [
+  {
+   "texto": "La Inquisición española quemó a *59 personas* por brujería. En Alemania murieron *25.000*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"130\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">EJECUCIONES POR BRUJERÍA</text><rect x=\"250\" y=\"536\" width=\"220\" height=\"4\" rx=\"8\" fill=\"#FFD84D\"/><text x=\"360.0\" y=\"516\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">59</text><text x=\"360.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">INQUISICIÓN</text><rect x=\"620\" y=\"302\" width=\"220\" height=\"238\" rx=\"8\" fill=\"#7FA0FF\"/><text x=\"730.0\" y=\"282\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#7FA0FF\" text-anchor=\"middle\">25.000</text><text x=\"730.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">ALEMANIA</text></svg>",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cuevas_de_Zugarramurdi_(3).jpg?width=2000",
+   "foto_pos": "center",
+   "credito": "Cueva de Zugarramurdi (Navarra) · Alberto-g-rovi · CC BY 3.0"
+  },
+  {
+   "texto": "Pero *inocente no fue*: ejecutó a entre *3.000 y 12.000 personas*, sobre todo a judeoconversos",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"140\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">TOTAL DE EJECUTADOS (ESTIMACIONES)</text><rect x=\"270\" y=\"480\" width=\"220\" height=\"60\" rx=\"8\" fill=\"#7FA0FF\"/><text x=\"380.0\" y=\"460\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#7FA0FF\" text-anchor=\"middle\">3.000</text><text x=\"380.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">KAMEN</text><rect x=\"600\" y=\"299\" width=\"220\" height=\"241\" rx=\"8\" fill=\"#FFD84D\"/><text x=\"710.0\" y=\"279\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">12.100</text><text x=\"710.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">DEL COL</text></svg>",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_rizi-auto_de_fe.jpg?width=2000",
+   "foto_pos": "center",
+   "credito": "Auto de fe de 1680, por Francisco Rizi · Dominio público"
+  },
+  {
+   "texto": "La mejor munición contra España la escribió *un español*. Holanda e Inglaterra la usaron como *propaganda*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M330 170H700a40 40 0 0 1 40 40V580H370a40 40 0 0 1-40-40Z\" fill=\"#8A5A2B\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M330 540a40 40 0 0 1 40-40H740\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><text x=\"540\" y=\"330\" font-family=\"Anton,Impact,sans-serif\" font-size=\"60\" fill=\"#fff\" text-anchor=\"middle\">BREVÍSIMA</text><text x=\"540\" y=\"430\" font-family=\"Anton,Impact,sans-serif\" font-size=\"90\" fill=\"#FFD84D\" text-anchor=\"middle\">1552</text></svg>",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bartolomé_de_las_Casas_(1552)_Brevisima_relación_de_la_destrucción_de_las_Indias.png?width=1400",
+   "foto_pos": "center 30%",
+   "credito": "«Brevísima relación», Las Casas, 1552 · Dominio público"
+  },
+  {
+   "texto": "En plena conquista, España debatió si conquistar *era justo*. Fue en Valladolid, en *1550*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M250 200h250a30 30 0 0 1 30 30v130a30 30 0 0 1-30 30H350l-60 60v-60h-40a30 30 0 0 1-30-30V230a30 30 0 0 1 30-30Z\" fill=\"#FFD84D\"/><path d=\"M590 300h240a30 30 0 0 1 30 30v130a30 30 0 0 1-30 30h-40v60l-60-60H590a30 30 0 0 1-30-30V330a30 30 0 0 1 30-30Z\" fill=\"#7FA0FF\"/><text x=\"375\" y=\"325\" font-family=\"Anton,Impact,sans-serif\" font-size=\"64\" fill=\"#0B1A3A\" text-anchor=\"middle\">¿ES JUSTA?</text><text x=\"710\" y=\"420\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#0B1A3A\" text-anchor=\"middle\">1550-1551</text></svg>"
+  },
+  {
+   "texto": "Ni monstruos ni santos: los *abusos fueron reales*. Lo falso es que fueran *solo cosa de España*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M540 170V560M430 560H650M290 250H790\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"540\" cy=\"170\" r=\"22\" fill=\"#FFD84D\"/><path d=\"M290 250L200 420H380ZM790 250L700 420H880Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M190 420H390A100 70 0 0 1 190 420Z\" fill=\"#E0483B\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M690 420H890A100 70 0 0 1 690 420Z\" fill=\"#7FA0FF\" stroke=\"#fff\" stroke-width=\"7\"/><text x=\"290\" y=\"560\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">ABUSOS</text><text x=\"790\" y=\"560\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">PROPAGANDA</text></svg>",
+   "fuente": "Henningsen, Príncipe de Viana (2020); Kamen; Del Col; García Cárcel"
+  }
+ ],
+ "story": {
+  "texto": "¿Cuántas *brujas* quemó la Inquisición? La *leyenda negra*, con datos",
+  "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"130\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">EJECUCIONES POR BRUJERÍA</text><rect x=\"250\" y=\"536\" width=\"220\" height=\"4\" rx=\"8\" fill=\"#FFD84D\"/><text x=\"360.0\" y=\"516\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">59</text><text x=\"360.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">INQUISICIÓN</text><rect x=\"620\" y=\"302\" width=\"220\" height=\"238\" rx=\"8\" fill=\"#7FA0FF\"/><text x=\"730.0\" y=\"282\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#7FA0FF\" text-anchor=\"middle\">25.000</text><text x=\"730.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">ALEMANIA</text></svg>",
+  "llamada": "NUEVO POST ↓"
+ },
+ "reel_voz": {
+  "pregunta": "¿Qué te contaron a ti en el colegio?",
+  "bloques": [
+   {
+    "texto": "¿Cuántas brujas quemó la Inquisición española? *Cincuenta y nueve*. En Alemania murieron unas *veinticinco mil*. Pero eso no la hace inocente.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "cifra",
+      "al": "Cincuenta",
+      "valor": "59",
+      "texto": "por la Inquisición española",
+      "contar": false,
+      "fuente": "Henningsen, 2020"
+     },
+     {
+      "tipo": "svg",
+      "al": "Alemania",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"130\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">EJECUCIONES POR BRUJERÍA</text><rect x=\"250\" y=\"536\" width=\"220\" height=\"4\" rx=\"8\" fill=\"#FFD84D\"/><text x=\"360.0\" y=\"516\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">59</text><text x=\"360.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">INQUISICIÓN</text><rect x=\"620\" y=\"302\" width=\"220\" height=\"238\" rx=\"8\" fill=\"#7FA0FF\"/><text x=\"730.0\" y=\"282\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#7FA0FF\" text-anchor=\"middle\">25.000</text><text x=\"730.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">ALEMANIA</text></svg>"
+     },
+     {
+      "tipo": "sellos",
+      "al": "Pero",
+      "estilo": "no",
+      "items": [
+       "No fue inocente"
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "A la imagen de una España cruel y fanática se la llama *leyenda negra*. El término lo popularizó Julián Juderías en *mil novecientos catorce*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 2
+     },
+     {
+      "tipo": "cifra",
+      "al": "Julián",
+      "valor": "1914",
+      "texto": "Juderías publica «La leyenda negra»",
+      "contar": false
+     }
+    ]
+   },
+   {
+    "texto": "Lo curioso es que su mejor munición la escribió un *español*. Bartolomé de las Casas denunció los abusos de la conquista. Holanda e Inglaterra lo tradujeron y lo usaron como *propaganda*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 3
+     },
+     {
+      "tipo": "lista",
+      "al": "Holanda",
+      "titulo": "Un libro convertido en arma",
+      "items": [
+       {
+        "texto": "1552: Sevilla"
+       },
+       {
+        "texto": "1578: en neerlandés"
+       },
+       {
+        "texto": "1583: en inglés",
+        "al": "tradujeron"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "Pero los abusos *existieron*. La Inquisición mató a entre *tres mil* y doce mil personas, según el historiador. Sobre todo, a descendientes de judíos.",
+    "visuales": [
+     {
+      "tipo": "sellos",
+      "estilo": "no",
+      "items": [
+       "Abusos reales"
+      ]
+     },
+     {
+      "tipo": "svg",
+      "al": "tres",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"140\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">TOTAL DE EJECUTADOS (ESTIMACIONES)</text><rect x=\"270\" y=\"480\" width=\"220\" height=\"60\" rx=\"8\" fill=\"#7FA0FF\"/><text x=\"380.0\" y=\"460\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#7FA0FF\" text-anchor=\"middle\">3.000</text><text x=\"380.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">KAMEN</text><rect x=\"600\" y=\"299\" width=\"220\" height=\"241\" rx=\"8\" fill=\"#FFD84D\"/><text x=\"710.0\" y=\"279\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">12.100</text><text x=\"710.0\" y=\"602\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">DEL COL</text></svg>",
+      "fuente": "Kamen; Del Col"
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 2,
+      "al": "Sobre"
+     }
+    ]
+   },
+   {
+    "texto": "También es verdad que, en plena conquista, España *debatió* en Valladolid si conquistar era justo.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M250 200h250a30 30 0 0 1 30 30v130a30 30 0 0 1-30 30H350l-60 60v-60h-40a30 30 0 0 1-30-30V230a30 30 0 0 1 30-30Z\" fill=\"#FFD84D\"/><path d=\"M590 300h240a30 30 0 0 1 30 30v130a30 30 0 0 1-30 30h-40v60l-60-60H590a30 30 0 0 1-30-30V330a30 30 0 0 1 30-30Z\" fill=\"#7FA0FF\"/><text x=\"375\" y=\"325\" font-family=\"Anton,Impact,sans-serif\" font-size=\"64\" fill=\"#0B1A3A\" text-anchor=\"middle\">¿ES JUSTA?</text><text x=\"710\" y=\"420\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#0B1A3A\" text-anchor=\"middle\">1550-1551</text></svg>"
+     }
+    ]
+   },
+   {
+    "texto": "¿Y las brujas? Tras quemar a seis personas en Logroño, un inquisidor investigó y concluyó que *no había* brujas. Eso no salió en la *leyenda*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "cifra",
+      "al": "seis",
+      "valor": "6",
+      "texto": "quemadas en Logroño, 1610",
+      "contar": false
+     },
+     {
+      "tipo": "sellos",
+      "al": "concluyó",
+      "estilo": "ok",
+      "items": [
+       "No había brujas"
+      ]
+     },
+     {
+      "tipo": "svg",
+      "al": "Eso",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M540 170V560M430 560H650M290 250H790\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"540\" cy=\"170\" r=\"22\" fill=\"#FFD84D\"/><path d=\"M290 250L200 420H380ZM790 250L700 420H880Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M190 420H390A100 70 0 0 1 190 420Z\" fill=\"#E0483B\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M690 420H890A100 70 0 0 1 690 420Z\" fill=\"#7FA0FF\" stroke=\"#fff\" stroke-width=\"7\"/><text x=\"290\" y=\"560\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">ABUSOS</text><text x=\"790\" y=\"560\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">PROPAGANDA</text></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ "pie": "La leyenda negra española: cuánto hay de historia y cuánto de propaganda.\n\n🔥 Las brujas. El historiador Gustav Henningsen contó 59 personas quemadas por brujería por la Inquisición española. En los estados alemanes calculó unas 25.000. En toda España pudieron ser unas 300: la mayoría murió por orden de otros jueces, sobre todo en Cataluña.\n\n⚖️ Lo que sí hizo. Persiguió ideas, torturó y ejecutó. Los registros de 1540 a 1700 suman 826 ejecuciones, pero están incompletos y lo peor fue antes, contra los judeoconversos. El total va de unas 3.000 (Kamen) a unas 12.100 (Del Col).\n\n📖 De dónde sale. Bartolomé de las Casas publicó en 1552 su «Brevísima relación» para que la Corona frenara los abusos en América. Se tradujo al neerlandés (1578), al francés (1579) y al inglés (1583), y los rivales de España la usaron como arma. Pardo Bazán ya habló de «leyenda negra» en 1899; Julián Juderías la popularizó en 1914.\n\n🏛️ El otro lado. Las Leyes Nuevas (1542) y la controversia de Valladolid (1550-1551) discutieron cómo tratar a los indígenas y si la conquista era legítima. En 1551 se fundaron las universidades de Lima y México; Santo Domingo reclama 1538. Nada de eso borra la violencia ni el trabajo forzado.\n\n🔎 El debate sigue abierto. Elvira Roca Barea («Imperiofobia», 2016) ve un prejuicio común contra los imperios. José Luis Villacañas («Imperiofilia», 2019) la critica con dureza. García Cárcel rechaza que hubiera una conjura contra España.\n\n¿Qué te contaron a ti en el colegio?\n\nFuentes: G. Henningsen, «La brujería y la Inquisición», Príncipe de Viana 278 (2020); T. Karlikowski, Ereticopedia (cifras de Kamen, Del Col y Henningsen-Contreras); Historia española (nov. 2026).\n\nImágenes (Wikimedia Commons): cueva de Zugarramurdi, Alberto-g-rovi (CC BY 3.0); F. Rizi (1683) y portada de 1552, dominio público.\n\n#leyendanegra #historiadeespaña #inquisicion #elcafedeschrodinger"
+}

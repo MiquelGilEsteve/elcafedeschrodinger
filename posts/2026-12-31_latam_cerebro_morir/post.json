@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-31_latam_cerebro_morir",
+ "publicar": "2026-12-31T20:00:00-06:00",
+ "audiencia": "LATAM",
+ "story_auto": false,
+ "diapositivas": [
+  {
+   "texto": "Grabaron un cerebro humano *mientras moría*. No se apagó de golpe: tuvo un *último pico*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M400 560V470C330 420 310 330 350 260C400 170 560 150 650 220C720 275 730 350 770 420L725 440V500C725 530 700 540 660 535L620 530V560Z\" fill=\"#2A5BD0\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M400 330H470L490 270L520 400L545 300L565 330H660\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/EEG_Recording_Cap.jpg?width=2000",
+   "foto_pos": "center",
+   "credito": "Foto ilustrativa: gorro de EEG · Chris Hope · CC BY 2.0"
+  },
+  {
+   "texto": "Era un hombre de *87 años*. Antes del paro cardíaco subieron sus ondas gamma, ligadas a la *memoria*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M90 380H220C235 380 240 330 255 330S275 430 290 430S310 300 325 300S345 460 360 460S385 230 400 230S425 530 440 530S465 180 480 180S505 560 520 560S545 220 560 220S585 500 600 500S620 310 635 310S655 420 670 420S690 370 705 370S720 380 735 380H990\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"590\" y=\"120\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">EL ÚLTIMO PICO</text></svg>"
+  },
+  {
+   "texto": "En otro estudio, *2 de 4 pacientes* en coma tuvieron una subida parecida al retirarles el respirador",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><g transform=\"translate(210,0)\"><circle cx=\"0\" cy=\"310\" r=\"72\" fill=\"#FFD84D\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M-95 520C-95 400 95 400 95 520Z\" fill=\"#FFD84D\" stroke=\"#fff\" stroke-width=\"7\"/></g><g transform=\"translate(430,0)\"><circle cx=\"0\" cy=\"310\" r=\"72\" fill=\"#FFD84D\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M-95 520C-95 400 95 400 95 520Z\" fill=\"#FFD84D\" stroke=\"#fff\" stroke-width=\"7\"/></g><g transform=\"translate(650,0)\"><circle cx=\"0\" cy=\"310\" r=\"72\" fill=\"#3A4A78\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M-95 520C-95 400 95 400 95 520Z\" fill=\"#3A4A78\" stroke=\"#fff\" stroke-width=\"7\"/></g><g transform=\"translate(870,0)\"><circle cx=\"0\" cy=\"310\" r=\"72\" fill=\"#3A4A78\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M-95 520C-95 400 95 400 95 520Z\" fill=\"#3A4A78\" stroke=\"#fff\" stroke-width=\"7\"/></g><text x=\"320\" y=\"600\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#FFD84D\" text-anchor=\"middle\">SÍ</text><text x=\"760\" y=\"600\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#7FA0FF\" text-anchor=\"middle\">NO</text><text x=\"590\" y=\"150\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">¿HUBO SUBIDA DE ONDAS GAMMA?</text></svg>"
+  },
+  {
+   "texto": "En ratas pasó en *9 de 9*, justo después de que su corazón se detuviera",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M290 470C290 330 420 260 560 260C690 260 800 360 830 460C800 510 700 530 560 530C420 530 300 530 290 470Z\" fill=\"#C9D2EA\" stroke=\"#fff\" stroke-width=\"8\"/><circle cx=\"690\" cy=\"285\" r=\"48\" fill=\"#E8A6B4\" stroke=\"#fff\" stroke-width=\"7\"/><circle cx=\"755\" cy=\"405\" r=\"13\" fill=\"#0B1A3A\"/><path d=\"M295 480C190 490 180 400 110 420\" fill=\"none\" stroke=\"#E8A6B4\" stroke-width=\"14\" stroke-linecap=\"round\"/><text x=\"590\" y=\"170\" font-family=\"Anton,Impact,sans-serif\" font-size=\"90\" fill=\"#FFD84D\" text-anchor=\"middle\">9 DE 9</text><text x=\"540\" y=\"615\" font-family=\"Anton,Impact,sans-serif\" font-size=\"50\" fill=\"#fff\" text-anchor=\"middle\">EN LOS PRIMEROS 30 SEGUNDOS</text></svg>"
+  },
+  {
+   "texto": "¿Vieron pasar *su vida*? No se sabe: *nadie sobrevivió* para contarlo",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"540\" y=\"520\" font-family=\"Anton,Impact,sans-serif\" font-size=\"430\" fill=\"#FFD84D\" text-anchor=\"middle\">?</text></svg>",
+   "fuente": "Vicente et al. (2022); Xu et al. (2023); Borjigin et al. (2013); Greyson et al. (2022)"
+  }
+ ],
+ "story": {
+  "texto": "Qué hace el cerebro *al morir*: el *último pico* de actividad",
+  "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M400 560V470C330 420 310 330 350 260C400 170 560 150 650 220C720 275 730 350 770 420L725 440V500C725 530 700 540 660 535L620 530V560Z\" fill=\"#2A5BD0\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M400 330H470L490 270L520 400L545 300L565 330H660\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "llamada": "NUEVO POST ↓"
+ },
+ "reel_voz": {
+  "pregunta": "¿Conoces a alguien que haya contado una experiencia así?",
+  "bloques": [
+   {
+    "texto": "¿Qué hace el cerebro al *morir*? Los médicos lo grabaron casi por accidente. Y no se apagó de *golpe*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "sellos",
+      "al": "no",
+      "estilo": "no",
+      "items": [
+       "No de golpe"
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "El paciente tenía *ochenta y siete* años. Le medían la actividad cerebral cuando sufrió un paro *cardíaco*.",
+    "visuales": [
+     {
+      "tipo": "cifra",
+      "valor": "87",
+      "texto": "años tenía el paciente",
+      "contar": false,
+      "fuente": "Vicente et al., 2022"
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 1,
+      "al": "medían"
+     }
+    ]
+   },
+   {
+    "texto": "Poco antes, cuando la actividad normal ya se había hundido, subieron sus ondas *gamma*. Son las que usamos, por ejemplo, para *recordar*.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M90 380H220C235 380 240 330 255 330S275 430 290 430S310 300 325 300S345 460 360 460S385 230 400 230S425 530 440 530S465 180 480 180S505 560 520 560S545 220 560 220S585 500 600 500S620 310 635 310S655 420 670 420S690 370 705 370S720 380 735 380H990\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"590\" y=\"120\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">EL ÚLTIMO PICO</text></svg>"
+     }
+    ]
+   },
+   {
+    "texto": "¿Fue casualidad? En dos mil veintitrés, otro equipo analizó a cuatro pacientes en coma, tras retirarles el respirador. En *dos*, las ondas gamma también *subieron*.",
+    "visuales": [
+     {
+      "tipo": "cifra",
+      "valor": "4",
+      "texto": "pacientes en coma",
+      "contar": false,
+      "al": "cuatro"
+     },
+     {
+      "tipo": "svg",
+      "al": "dos",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><g transform=\"translate(210,0)\"><circle cx=\"0\" cy=\"310\" r=\"72\" fill=\"#FFD84D\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M-95 520C-95 400 95 400 95 520Z\" fill=\"#FFD84D\" stroke=\"#fff\" stroke-width=\"7\"/></g><g transform=\"translate(430,0)\"><circle cx=\"0\" cy=\"310\" r=\"72\" fill=\"#FFD84D\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M-95 520C-95 400 95 400 95 520Z\" fill=\"#FFD84D\" stroke=\"#fff\" stroke-width=\"7\"/></g><g transform=\"translate(650,0)\"><circle cx=\"0\" cy=\"310\" r=\"72\" fill=\"#3A4A78\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M-95 520C-95 400 95 400 95 520Z\" fill=\"#3A4A78\" stroke=\"#fff\" stroke-width=\"7\"/></g><g transform=\"translate(870,0)\"><circle cx=\"0\" cy=\"310\" r=\"72\" fill=\"#3A4A78\" stroke=\"#fff\" stroke-width=\"7\"/><path d=\"M-95 520C-95 400 95 400 95 520Z\" fill=\"#3A4A78\" stroke=\"#fff\" stroke-width=\"7\"/></g><text x=\"320\" y=\"600\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#FFD84D\" text-anchor=\"middle\">SÍ</text><text x=\"760\" y=\"600\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#7FA0FF\" text-anchor=\"middle\">NO</text><text x=\"590\" y=\"150\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">¿HUBO SUBIDA DE ONDAS GAMMA?</text></svg>",
+      "fuente": "Xu et al., PNAS, 2023"
+     }
+    ]
+   },
+   {
+    "texto": "Y en ratas ocurrió en *nueve de nueve*.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M290 470C290 330 420 260 560 260C690 260 800 360 830 460C800 510 700 530 560 530C420 530 300 530 290 470Z\" fill=\"#C9D2EA\" stroke=\"#fff\" stroke-width=\"8\"/><circle cx=\"690\" cy=\"285\" r=\"48\" fill=\"#E8A6B4\" stroke=\"#fff\" stroke-width=\"7\"/><circle cx=\"755\" cy=\"405\" r=\"13\" fill=\"#0B1A3A\"/><path d=\"M295 480C190 490 180 400 110 420\" fill=\"none\" stroke=\"#E8A6B4\" stroke-width=\"14\" stroke-linecap=\"round\"/><text x=\"590\" y=\"170\" font-family=\"Anton,Impact,sans-serif\" font-size=\"90\" fill=\"#FFD84D\" text-anchor=\"middle\">9 DE 9</text><text x=\"540\" y=\"615\" font-family=\"Anton,Impact,sans-serif\" font-size=\"50\" fill=\"#fff\" text-anchor=\"middle\">EN LOS PRIMEROS 30 SEGUNDOS</text></svg>"
+     }
+    ]
+   },
+   {
+    "texto": "Hay quien vuelve de un paro cardíaco y cuenta que vio pasar su *vida*. ¿Es esto lo que vio? Es una *hipótesis*. Son muy pocos casos, y parte de la señal podría venir de los *músculos*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "sellos",
+      "al": "hipótesis",
+      "estilo": "no",
+      "items": [
+       "Es una hipótesis"
+      ]
+     },
+     {
+      "tipo": "lista",
+      "al": "Son",
+      "titulo": "Los peros",
+      "items": [
+       {
+        "texto": "Muy pocos casos"
+       },
+       {
+        "texto": "Quizá, señal de los músculos",
+        "al": "músculos"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "Sabemos que el cerebro puede tener un último *pico*. Lo que sintieron, no: *nadie* sobrevivió para contarlo.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M90 380H220C235 380 240 330 255 330S275 430 290 430S310 300 325 300S345 460 360 460S385 230 400 230S425 530 440 530S465 180 480 180S505 560 520 560S545 220 560 220S585 500 600 500S620 310 635 310S655 420 670 420S690 370 705 370S720 380 735 380H990\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"590\" y=\"120\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">EL ÚLTIMO PICO</text></svg>"
+     },
+     {
+      "tipo": "svg",
+      "al": "nadie",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"540\" y=\"520\" font-family=\"Anton,Impact,sans-serif\" font-size=\"430\" fill=\"#FFD84D\" text-anchor=\"middle\">?</text></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ "pie": "Qué hace el cerebro al morir: las ondas gamma, las experiencias cercanas a la muerte y lo que de verdad se sabe.\n\n🧠 La grabación. En 2022 se publicó el caso de un hombre de 87 años con una hemorragia por una caída. Tenía un electroencefalograma puesto cuando sufrió un paro cardíaco. Según sus autores, fue el primer registro continuo de un cerebro humano en la transición a la muerte. Cuando la actividad de ambos hemisferios ya se había suprimido, subieron las ondas gamma. Tras el paro cayeron, aunque pesaban más respecto al resto.\n\n🏥 Cuatro pacientes más. En 2023, la Universidad de Michigan analizó a cuatro personas en coma a las que se retiró el soporte vital. En dos aumentó la actividad gamma; en las otras dos, no.\n\n🐀 En ratas. En 2013, el mismo laboratorio vio un pico en 9 de 9, en los 30 segundos posteriores al paro.\n\n💭 ¿Pasa la vida ante los ojos? Entre el 10 y el 20 % de quienes sobreviven a un paro cardíaco relata una experiencia cercana a la muerte. Las ondas gamma participan en la memoria, y por eso los autores especulan con un último «recuerdo de la vida». Es solo una hipótesis.\n\n🔎 La letra pequeña:\n• Son muy pocos casos, con lesiones graves o antecedentes de convulsiones.\n• Otros investigadores advierten que parte de la señal pudo venir de los músculos de la cabeza.\n• Ningún paciente sobrevivió, así que no se sabe si sintieron algo. El pico podría ser solo un efecto de la falta de oxígeno.\n\nSi estás pasando por un duelo, un abrazo. 🤍\n\n¿Conoces a alguien que haya contado una experiencia así?\n\nFuentes: Vicente et al., Frontiers in Aging Neuroscience (2022); Xu et al., PNAS (2023); Borjigin et al., PNAS (2013); Greyson et al., Frontiers in Aging Neuroscience (2022).\n\nFoto ilustrativa, no es del estudio: Chris Hope (CC BY 2.0, Wikimedia Commons).\n\n#cerebro #neurociencia #experienciascercanasalamuerte #elcafedeschrodinger"
+}
