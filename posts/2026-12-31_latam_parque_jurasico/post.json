@@ -8,7 +8,7 @@
    "texto": "Elon Musk quiere un *Parque Jurásico* de verdad. El problema: *no queda ADN* de dinosaurio",
    "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M300 330a55 55 0 1 1 60-75L700 440a55 55 0 1 1 25 90a55 55 0 1 1-85 15L300 400a55 55 0 1 1 0-70Z\" fill=\"#F3F6FF\" stroke=\"#C9D2EA\" stroke-width=\"8\"/><text x=\"590\" y=\"130\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">ADN: NO QUEDA</text></svg>",
    "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/FMNH_SUE_Trex.jpg?width=2000",
-   "foto_pos": "center",
+   "foto_pos": "left center",
    "credito": "T. rex «SUE», Field Museum · Evolutionnumber9 · CC BY-SA 4.0"
   },
   {
@@ -19,7 +19,7 @@
    "texto": "¿Y los lobos terribles que revivieron? Para los expertos *no lo son*: son *lobos grises editados*",
    "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M340 200L430 310H650L740 200L770 400L620 590H460L310 400Z\" fill=\"#C9D2EA\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M480 520L540 580L600 520Z\" fill=\"#0B1A3A\"/><circle cx=\"450\" cy=\"410\" r=\"18\" fill=\"#FFD84D\"/><circle cx=\"630\" cy=\"410\" r=\"18\" fill=\"#FFD84D\"/></svg>",
    "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canis_dirus_Sternberg_Museum.jpg?width=2000",
-   "foto_pos": "center",
+   "foto_pos": "right center",
    "credito": "Lobo terrible fósil, Sternberg Museum · James St. John · CC BY 2.0"
   },
   {
