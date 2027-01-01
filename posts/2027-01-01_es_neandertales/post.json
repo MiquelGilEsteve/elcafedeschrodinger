@@ -1,0 +1,169 @@
+{
+ "id": "2027-01-01_es_neandertales",
+ "publicar": "2027-01-01T14:00:00+01:00",
+ "audiencia": "ES",
+ "story_auto": false,
+ "diapositivas": [
+  {
+   "texto": "Los neandertales sobrevivían en el *98 %* de las simulaciones. Hasta que *nosotros* fuimos demasiados",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M330 400C320 240 440 170 580 180C720 190 790 290 770 400C762 450 735 465 730 500L720 560H600L590 600H430L420 540C370 530 335 480 330 400Z\" fill=\"#F3E3C3\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M360 375C400 340 480 345 510 372\" stroke=\"#B99B6B\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"435\" cy=\"420\" rx=\"48\" ry=\"42\" fill=\"#0B1A3A\"/><path d=\"M350 500L385 470L400 520Z\" fill=\"#0B1A3A\"/></svg>",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_neanderthalensis_-_reconstruction_-_MUSE.jpg?width=2000",
+   "foto_pos": "center",
+   "credito": "Reconstrucción de neandertal · Matteo De Stefano/MUSE · CC BY-SA 3.0"
+  },
+  {
+   "texto": "Desaparecieron hace unos *40.000 años*. *Gibraltar* pudo ser su último refugio, pero la fecha se discute",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M0 470C200 440 420 480 540 400C600 350 640 300 690 330C760 370 820 470 1080 480V920H0Z\" fill=\"#33466F\"/><path d=\"M590 480C600 400 690 395 705 480Z\" fill=\"#02040C\" stroke=\"#FFD84D\" stroke-width=\"7\"/><path d=\"M0 590C180 560 360 610 540 590S900 560 1080 590V920H0Z\" fill=\"#1C4FA0\"/><text x=\"590\" y=\"170\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">HACE 40.000 AÑOS</text></svg>",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gorham%27s_Cave.jpg?width=2000",
+   "foto_pos": "center",
+   "credito": "Cueva de Gorham, Gibraltar · Gibmetal77 · CC BY 3.0"
+  },
+  {
+   "texto": "La Universidad de Cantabria simuló aquella Europa. El clima, *por sí solo*, casi nunca los extinguía",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"130\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">SIN APENAS HOMO SAPIENS</text><rect x=\"200\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"234\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"268\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"302\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"336\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"370\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"404\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"438\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"472\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"506\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"540\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"574\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"608\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"642\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"676\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"710\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"744\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"778\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"812\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"846\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"200\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"234\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"268\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"302\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"336\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"370\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"404\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"438\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"472\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"506\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"540\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"574\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"608\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"642\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"676\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"710\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"744\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"778\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"812\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"846\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"200\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"234\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"268\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"302\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"336\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"370\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"404\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"438\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"472\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"506\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"540\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"574\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"608\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"642\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"676\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"710\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"744\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"778\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"812\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"846\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"200\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"234\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"268\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"302\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"336\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"370\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"404\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"438\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"472\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"506\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"540\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"574\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"608\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"642\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"676\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"710\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"744\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"778\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"812\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"846\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"200\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"234\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"268\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"302\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"336\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"370\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"404\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"438\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"472\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"506\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"540\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"574\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"608\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"642\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"676\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"710\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"744\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"778\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"812\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#E0483B\"/><rect x=\"846\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#E0483B\"/><text x=\"540\" y=\"600\" font-family=\"Anton,Impact,sans-serif\" font-size=\"48\" fill=\"#fff\" text-anchor=\"middle\">98 DE CADA 100 VECES, SOBREVIVEN</text></svg>"
+  },
+  {
+   "texto": "Lo que los salvaba era *moverse* y tener *otros grupos cerca*. Aislados, tenían las de perder",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"130\" font-family=\"Anton,Impact,sans-serif\" font-size=\"50\" fill=\"#fff\" text-anchor=\"middle\">SE EXTINGUEN, SI CRECEN DESPACIO</text><rect x=\"235.0\" y=\"497\" width=\"230\" height=\"43\" rx=\"8\" fill=\"#5BD68A\"/><text x=\"350.0\" y=\"478.8\" font-family=\"Anton,Impact,sans-serif\" font-size=\"58\" fill=\"#5BD68A\" text-anchor=\"middle\">16 %</text><text x=\"350.0\" y=\"594\" font-family=\"Anton,Impact,sans-serif\" font-size=\"38\" fill=\"#fff\" text-anchor=\"middle\">SE MUEVEN MUCHO</text><rect x=\"615.0\" y=\"275\" width=\"230\" height=\"265\" rx=\"8\" fill=\"#E0483B\"/><text x=\"730.0\" y=\"256.86\" font-family=\"Anton,Impact,sans-serif\" font-size=\"58\" fill=\"#E0483B\" text-anchor=\"middle\">98,2 %</text><text x=\"730.0\" y=\"594\" font-family=\"Anton,Impact,sans-serif\" font-size=\"38\" fill=\"#fff\" text-anchor=\"middle\">SE MUEVEN POCO</text></svg>"
+  },
+  {
+   "texto": "Y no se fueron del todo: si tus raíces están fuera de África, llevas entre un *1 y un 2 %* de *su ADN*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M230 360V360\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"230\" cy=\"360\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"230\" cy=\"360\" r=\"13\" fill=\"#fff\"/><path d=\"M261 428V292\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"261\" cy=\"428\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"261\" cy=\"292\" r=\"13\" fill=\"#fff\"/><path d=\"M292 476V244\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"292\" cy=\"476\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"292\" cy=\"244\" r=\"13\" fill=\"#fff\"/><path d=\"M323 490V230\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"323\" cy=\"490\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"323\" cy=\"230\" r=\"13\" fill=\"#fff\"/><path d=\"M354 465V255\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"354\" cy=\"465\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"354\" cy=\"255\" r=\"13\" fill=\"#fff\"/><path d=\"M385 410V310\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"385\" cy=\"410\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"385\" cy=\"310\" r=\"13\" fill=\"#fff\"/><path d=\"M416 339V381\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"416\" cy=\"339\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"416\" cy=\"381\" r=\"13\" fill=\"#fff\"/><path d=\"M447 275V445\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"447\" cy=\"275\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"447\" cy=\"445\" r=\"13\" fill=\"#fff\"/><path d=\"M478 236V484\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"478\" cy=\"236\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"478\" cy=\"484\" r=\"13\" fill=\"#fff\"/><path d=\"M509 234V486\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"509\" cy=\"234\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"509\" cy=\"486\" r=\"13\" fill=\"#fff\"/><path d=\"M540 268V452\" stroke=\"#FFD84D\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"540\" cy=\"268\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"540\" cy=\"452\" r=\"13\" fill=\"#fff\"/><path d=\"M571 330V390\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"571\" cy=\"330\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"571\" cy=\"390\" r=\"13\" fill=\"#fff\"/><path d=\"M602 401V319\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"602\" cy=\"401\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"602\" cy=\"319\" r=\"13\" fill=\"#fff\"/><path d=\"M633 459V261\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"633\" cy=\"459\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"633\" cy=\"261\" r=\"13\" fill=\"#fff\"/><path d=\"M664 488V232\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"664\" cy=\"488\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"664\" cy=\"232\" r=\"13\" fill=\"#fff\"/><path d=\"M695 480V240\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"695\" cy=\"480\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"695\" cy=\"240\" r=\"13\" fill=\"#fff\"/><path d=\"M726 436V284\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"726\" cy=\"436\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"726\" cy=\"284\" r=\"13\" fill=\"#fff\"/><path d=\"M757 370V350\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"757\" cy=\"370\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"757\" cy=\"350\" r=\"13\" fill=\"#fff\"/><path d=\"M788 301V419\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"788\" cy=\"301\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"788\" cy=\"419\" r=\"13\" fill=\"#fff\"/><path d=\"M819 249V471\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"819\" cy=\"249\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"819\" cy=\"471\" r=\"13\" fill=\"#fff\"/><path d=\"M850 230V490\" stroke=\"#7FA0FF\" stroke-width=\"9\" opacity=\".8\"/><circle cx=\"850\" cy=\"230\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"850\" cy=\"490\" r=\"13\" fill=\"#fff\"/><text x=\"590\" y=\"140\" font-family=\"Anton,Impact,sans-serif\" font-size=\"64\" fill=\"#FFD84D\" text-anchor=\"middle\">1-2 % NEANDERTAL</text></svg>",
+   "fuente": "Vidal-Cordasco et al., Science Advances (2026); Higham et al., Nature (2014); S. Pääbo"
+  }
+ ],
+ "story": {
+  "texto": "¿Por qué desaparecieron los *neandertales*? La pista está en *nosotros*",
+  "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M330 400C320 240 440 170 580 180C720 190 790 290 770 400C762 450 735 465 730 500L720 560H600L590 600H430L420 540C370 530 335 480 330 400Z\" fill=\"#F3E3C3\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M360 375C400 340 480 345 510 372\" stroke=\"#B99B6B\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"435\" cy=\"420\" rx=\"48\" ry=\"42\" fill=\"#0B1A3A\"/><path d=\"M350 500L385 470L400 520Z\" fill=\"#0B1A3A\"/></svg>",
+  "llamada": "NUEVO POST ↓"
+ },
+ "reel_voz": {
+  "pregunta": "¿Crees que los extinguimos nosotros?",
+  "bloques": [
+   {
+    "texto": "En un ordenador, los *neandertales* se salvan noventa y ocho de cada *cien* veces. Hasta que entramos en juego nosotros.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "cifra",
+      "al": "noventa",
+      "valor": "98 %",
+      "texto": "de las simulaciones: sobreviven",
+      "fuente": "Vidal-Cordasco et al., 2026"
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 1,
+      "al": "Hasta"
+     }
+    ]
+   },
+   {
+    "texto": "En la realidad desaparecieron hace unos *cuarenta mil* años. *Gibraltar* pudo ser uno de sus últimos refugios, aunque la fecha se discute.",
+    "visuales": [
+     {
+      "tipo": "cifra",
+      "valor": "40.000",
+      "texto": "años"
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 2,
+      "al": "Gibraltar"
+     }
+    ]
+   },
+   {
+    "texto": "¿Los mató el frío? Un equipo de la Universidad de *Cantabria* simuló aquella Europa miles de veces. Y el clima, por sí solo, casi nunca *bastaba*.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"130\" font-family=\"Anton,Impact,sans-serif\" font-size=\"54\" fill=\"#fff\" text-anchor=\"middle\">SIN APENAS HOMO SAPIENS</text><rect x=\"200\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"234\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"268\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"302\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"336\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"370\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"404\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"438\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"472\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"506\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"540\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"574\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"608\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"642\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"676\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"710\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"744\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"778\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"812\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"846\" y=\"200\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"200\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"234\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"268\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"302\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"336\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"370\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"404\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"438\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"472\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"506\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"540\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"574\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"608\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"642\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"676\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"710\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"744\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"778\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"812\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"846\" y=\"268\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"200\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"234\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"268\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"302\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"336\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"370\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"404\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"438\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"472\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"506\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"540\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"574\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"608\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"642\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"676\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"710\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"744\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"778\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"812\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"846\" y=\"336\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"200\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"234\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"268\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"302\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"336\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"370\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"404\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"438\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"472\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"506\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"540\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"574\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"608\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"642\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"676\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"710\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"744\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"778\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"812\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"846\" y=\"404\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"200\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"234\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"268\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"302\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"336\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"370\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"404\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"438\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"472\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"506\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"540\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"574\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"608\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"642\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"676\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"710\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"744\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"778\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#FFD84D\"/><rect x=\"812\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#E0483B\"/><rect x=\"846\" y=\"472\" width=\"24\" height=\"48\" rx=\"10\" fill=\"#E0483B\"/><text x=\"540\" y=\"600\" font-family=\"Anton,Impact,sans-serif\" font-size=\"48\" fill=\"#fff\" text-anchor=\"middle\">98 DE CADA 100 VECES, SOBREVIVEN</text></svg>"
+     },
+     {
+      "tipo": "sellos",
+      "al": "clima",
+      "estilo": "no",
+      "items": [
+       "El clima, solo"
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "Todo cambiaba cuando crecía la población de *Homo sapiens*. No hacía falta ser más listos: bastaba con ser *más* y ocupar el sitio.",
+    "visuales": [
+     {
+      "tipo": "lista",
+      "titulo": "Con más sapiens",
+      "items": [
+       {
+        "texto": "Más competencia",
+        "al": "crecía"
+       },
+       {
+        "texto": "Menos sitio para volver",
+        "al": "ocupar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "¿Y qué los protegía? *Moverse* y tener otros grupos cerca. Los que se quedaban *aislados* tenían las de perder.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"130\" font-family=\"Anton,Impact,sans-serif\" font-size=\"50\" fill=\"#fff\" text-anchor=\"middle\">SE EXTINGUEN, SI CRECEN DESPACIO</text><rect x=\"235.0\" y=\"497\" width=\"230\" height=\"43\" rx=\"8\" fill=\"#5BD68A\"/><text x=\"350.0\" y=\"478.8\" font-family=\"Anton,Impact,sans-serif\" font-size=\"58\" fill=\"#5BD68A\" text-anchor=\"middle\">16 %</text><text x=\"350.0\" y=\"594\" font-family=\"Anton,Impact,sans-serif\" font-size=\"38\" fill=\"#fff\" text-anchor=\"middle\">SE MUEVEN MUCHO</text><rect x=\"615.0\" y=\"275\" width=\"230\" height=\"265\" rx=\"8\" fill=\"#E0483B\"/><text x=\"730.0\" y=\"256.86\" font-family=\"Anton,Impact,sans-serif\" font-size=\"58\" fill=\"#E0483B\" text-anchor=\"middle\">98,2 %</text><text x=\"730.0\" y=\"594\" font-family=\"Anton,Impact,sans-serif\" font-size=\"38\" fill=\"#fff\" text-anchor=\"middle\">SE MUEVEN POCO</text></svg>"
+     },
+     {
+      "tipo": "contraste",
+      "al": "tener",
+      "items": [
+       {
+        "texto": "Conectados"
+       },
+       {
+        "texto": "Aislados",
+        "al": "aislados"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "Ojo: es un *modelo*, no una prueba definitiva. Seguramente no hubo una sola causa.",
+    "visuales": [
+     {
+      "tipo": "sellos",
+      "estilo": "no",
+      "items": [
+       "Una sola causa"
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "Y tampoco se fueron del todo. Si tus raíces están fuera de África, llevas un uno o un dos por ciento de *ADN neandertal*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "cifra",
+      "al": "uno",
+      "valor": "1-2 %",
+      "contar": false,
+      "texto": "de tu ADN",
+      "fuente": "Svante Pääbo, Nobel de Medicina 2022"
+     }
+    ]
+   }
+  ]
+ },
+ "pie": "Por qué desaparecieron los neandertales: un estudio de la Universidad de Cantabria apunta a nuestra especie.\n\n🧊 La pregunta. Los neandertales se extinguieron hace unos 40.000 años (entre 41.030 y 39.260, según la datación de 40 yacimientos), después de coincidir en Europa con Homo sapiens entre 2.600 y 5.400 años.\n\n💻 El estudio. El equipo combinó clima, animales y alimento disponible en un modelo que simula grupos humanos. Con pocos sapiens en Europa, los neandertales sobrevivían en el 98 % de las simulaciones, aunque desaparecieran de algunas regiones. Con muchos, el riesgo de extinción se disparaba.\n\n🤝 La clave: los contactos. Los grupos que se movían y tenían otros cerca aguantaban más. Cuando la población crecía despacio, se extinguían en el 16 % de los casos si se movían mucho y en el 98,2 % si se movían poco.\n\n🪨 ¿Y Gibraltar? En la cueva de Gorham se propuso que vivieron hasta hace unos 28.000 años (Nature, 2006). Otros investigadores creen que esas fechas mezclan restos posteriores. Sigue en debate.\n\n🧬 No se fueron del todo. Hubo cruces: entre el 1 y el 2 % del genoma de quienes tienen raíces fuera de África viene de ellos, según Svante Pääbo, Nobel de Medicina en 2022.\n\n⚠️ La letra pequeña. Son simulaciones, no una prueba directa, y los autores hablan de varios procesos relacionados, no de una causa única.\n\n¿Crees que los extinguimos nosotros?\n\nFuentes: Vidal-Cordasco et al., Science Advances (18-nov-2026), doi.org/10.1126/sciadv.aej5212; Higham et al., Nature (2014); Finlayson et al., Nature (2006); Zilhão y Pettitt, Before Farming (2006); entrevista a S. Pääbo (PMC11321248).\n\nFotos (Wikimedia Commons): reconstrucción, Matteo De Stefano/MUSE (CC BY-SA 3.0); cueva de Gorham, Gibmetal77 (CC BY 3.0).\n\n#neandertales #prehistoria #evolución #cantabria #elcafedeschrodinger"
+}
