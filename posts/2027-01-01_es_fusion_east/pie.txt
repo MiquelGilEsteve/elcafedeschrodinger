@@ -1,0 +1,22 @@
+Fusión nuclear: el «sol artificial» de China (EAST) supera el límite de Greenwald. Qué significa y qué no.
+
+☀️ Qué pasó. El tokamak EAST, en Hefei, alcanzó entre 1,3 y 1,65 veces el límite de densidad de Greenwald. Lo habitual en esa máquina es entre 0,8 y 1. Se publicó en Science Advances hace justo un año, el 1 de enero de 2026.
+
+⚡ Por qué importa. A la misma temperatura, la potencia de fusión crece con el cuadrado de la densidad: el doble de densidad da unas cuatro veces más potencia.
+
+🔧 Cómo lo hicieron. Arrancaron con más gas y ayudándose de microondas. Así la zona donde el plasma toca la pared queda menos caliente, se desprenden menos impurezas y el límite sube.
+
+⚠️ La letra pequeña:
+• El límite de Greenwald no es una ley física: es una regla empírica de 1988.
+• No es la primera vez que se supera: el propio artículo cita T-10, FTU, DIII-D, MST y ASDEX Upgrade. Lo nuevo es entrar en el «régimen libre de densidad» que predecía una teoría.
+• El límite sube, pero no desaparece en la práctica: con demasiada densidad, el plasma acaba perdiendo la estabilidad.
+• El equipo aún tiene que probarlo en los modos de alto rendimiento.
+• Ningún reactor de fusión produce hoy electricidad para la red. ITER, en Francia, prevé empezar a investigar en 2034 y usar deuterio y tritio en 2039.
+
+¿Veremos electricidad de fusión antes de 2050?
+
+Fuentes: Liu et al., Science Advances 12, eadz3040 (2026); Academia China de Ciencias; EUROfusion; ITER e Instituto Max Planck de Física del Plasma (calendario de 2024).
+
+Foto: interior de EAST, Gao et al., Nuclear Fusion 57, 056021 (2017), CC BY 3.0, Wikimedia Commons. Resto: ilustración propia.
+
+#fusiónnuclear #EAST #energía #física #elcafedeschrodinger
