@@ -32,9 +32,6 @@
   {
    "texto": "¿Y entonces? Es *una hipótesis*. Pero la mina de Moa está parada desde junio, y reabrirla exige un permiso de *EE. UU.*",
    "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><rect x=\"390\" y=\"170\" width=\"300\" height=\"300\" rx=\"28\" fill=\"#7FA0FF\" stroke=\"#fff\" stroke-width=\"10\"/><text x=\"540\" y=\"390\" font-family=\"Anton,Impact,sans-serif\" font-size=\"190\" fill=\"#fff\" text-anchor=\"middle\">Co</text><text x=\"540\" y=\"550\" font-family=\"Anton,Impact,sans-serif\" font-size=\"60\" fill=\"#FFD84D\" text-anchor=\"middle\">COBALTO</text></svg>",
-   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cobalt_(Element_-_27).jpg?width=2000",
-   "foto_pos": "center",
-   "credito": "Cobalto · James St. John · CC BY 2.0",
    "fuente": "USGS (2026); Reuters; El País; BBC News Mundo"
   }
  ],
@@ -74,14 +71,17 @@
       "diapositiva": 2
      },
      {
-      "tipo": "contraste",
+      "tipo": "lista",
       "al": "Dice",
+      "titulo": "Dos versiones",
       "items": [
        {
-        "texto": "Cuba: defensivos"
+        "texto": "EE. UU.: ofensivos",
+        "al": "Dice"
        },
        {
-        "texto": "EE. UU.: ofensivos"
+        "texto": "Cuba: defensivos",
+        "al": "Cuba"
        }
       ]
      }
@@ -169,5 +169,5 @@
    }
   ]
  },
- "pie": "Cobalto en Cuba y el ataque de Estados Unidos a La Habana: qué está probado y qué es una hipótesis. (Datos al 2 de enero de 2027; la situación puede cambiar.)\n\n📌 Qué pasó. El 28 de diciembre, EE. UU. bombardeó instalaciones militares en el puerto de La Habana. Cuba informó de un herido.\n\n🇺🇸 Lo que dice EE. UU.: que destruyó un programa «ofensivo» de drones y misiles. Trump añadió que quiere una Cuba «libre».\n\n🇨🇺 Lo que dice Cuba: que el argumento es «calumnioso y falso». El 1 de enero admitió que allí se fabricaban drones, pero con fines defensivos.\n\n🔋 La hipótesis del cobalto. Según el Servicio Geológico de EE. UU. (USGS), Cuba tiene 500.000 toneladas de reservas, las quintas del mundo; EE. UU., 70.000. Y EE. UU. depende de importaciones netas para el 79 % de su consumo.\n\n⚖️ Lo que la enfría. En 2025 Cuba extrajo unas 2.000 toneladas de 310.000 en todo el mundo. El Congo, 230.000. Además, «reservas» es solo lo que hoy es rentable extraer: EE. UU. tiene cerca de 1 millón de toneladas identificadas en total.\n\n⛏️ Lo que la alimenta. La mina de Moa, mitad de la canadiense Sherritt y mitad del Estado cubano, paró en junio tras las sanciones y la falta de combustible. Necesita una licencia de EE. UU. para reabrir. Una firma de un donante y exfuncionario de Trump negocia el control de Sherritt; no hay acuerdo firmado, y eso tampoco prueba un vínculo con el ataque.\n\n¿Qué dato te sorprendió más?\n\nFuentes: USGS, Mineral Commodity Summaries 2026; BBC News Mundo (28-dic); Reuters vía Mining.com (30-dic); El País/Reuters (1-ene).\n\nFotos (Wikimedia Commons, de archivo): Ceever (CC BY-SA 4.0); kuhnmi y James St. John (CC BY 2.0); Olivier Cleynen (CC BY-SA 3.0).\n\n#Cuba #cobalto #EstadosUnidos #minerales #elcafedeschrodinger"
+ "pie": "Cobalto en Cuba y el ataque de Estados Unidos a La Habana: qué está probado y qué es una hipótesis. (Datos al 2 de enero de 2027; la situación puede cambiar.)\n\n📌 Qué pasó. El 28 de diciembre, EE. UU. bombardeó instalaciones militares en el puerto de La Habana. Cuba informó de un herido.\n\n🇺🇸 Lo que dice EE. UU.: que destruyó un programa «ofensivo» de drones y misiles. Trump añadió que quiere una Cuba «libre».\n\n🇨🇺 Lo que dice Cuba: que el argumento es «calumnioso y falso». El 1 de enero admitió que allí se fabricaban drones, pero con fines defensivos.\n\n🔋 La hipótesis del cobalto. Según el Servicio Geológico de EE. UU. (USGS), Cuba tiene 500.000 toneladas de reservas, las quintas del mundo; EE. UU., 70.000. Y EE. UU. depende de importaciones netas para el 79 % de su consumo.\n\n⚖️ Lo que la enfría. En 2025 Cuba extrajo unas 2.000 toneladas de 310.000 en todo el mundo. El Congo, 230.000. Además, «reservas» es solo lo que hoy es rentable extraer: EE. UU. tiene cerca de 1 millón de toneladas identificadas en total.\n\n⛏️ Lo que la alimenta. La mina de Moa, mitad de la canadiense Sherritt y mitad del Estado cubano, paró en junio tras las sanciones y la falta de combustible. Necesita una licencia de EE. UU. para reabrir. Una firma de un donante y exfuncionario de Trump negocia el control de Sherritt; no hay acuerdo firmado, y eso tampoco prueba un vínculo con el ataque.\n\n¿Qué dato te sorprendió más?\n\nFuentes: USGS, Mineral Commodity Summaries 2026; BBC News Mundo (28-dic); Reuters vía Mining.com (30-dic); El País/Reuters (1-ene).\n\nFotos (Wikimedia Commons, de archivo): Ceever (CC BY-SA 4.0); kuhnmi (CC BY 2.0); Olivier Cleynen (CC BY-SA 3.0).\n\n#Cuba #cobalto #EstadosUnidos #minerales #elcafedeschrodinger"
 }
