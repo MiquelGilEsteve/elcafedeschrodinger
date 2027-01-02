@@ -1,0 +1,21 @@
+¿La IA ha destapado que la ciencia es un fraude? Lo que dicen los vídeos virales y lo que es cierto.
+
+🔎 Qué ha pasado. En diciembre, varias herramientas de IA se pusieron a revisar estudios ya publicados. Blacklight Science rastreó más de un millón y señaló 500 con datos que coinciden con los de un generador de números aleatorios. El contador Science Audit sumaba el 1 de enero 19.417 estudios cuestionados en 30 días; 78 han sido retirados o llevan un aviso de la revista.
+
+⚠️ Señalado no es falso. La mayoría de las alertas son automáticas y nadie las ha confirmado. Algunas son despistes o simulaciones sin explicar. De 1.201 estudios cuyos autores fueron avisados, contestaron los de 423 y en 185 reconocieron un error.
+
+❌ «13.555 estudios falsos». Esa cifra viral contaba estudios señalados, no fraudes probados.
+
+❌ «Harvard tapó las pruebas». Su archivo de datos se apagó el 22 de diciembre. La universidad habla de ciberseguridad y prevé reabrirlo tras las vacaciones. No hay pruebas de otra cosa.
+
+❌ «112.000 muertes al año en España». Se parece al total de muertes por tumores (116.785 en 2025, INE), no a muertes causadas por estudios falsos.
+
+📊 El problema existe. En una muestra al azar de 37.642 estudios con datos abiertos, dos IA coincidieron en algún fallo en el 13,8 %; en el 9,7 % lo valoraron como medio o serio. Y ya en 2016 se hallaron imágenes duplicadas en el 3,8 % de 20.621 artículos. Por eso importa revisar.
+
+¿Te fías más o menos de la ciencia después de esto?
+
+Fuentes: Science Audit (1-ene-2027); Blacklight Science (10-dic-2026); Smithsonian; The Harvard Crimson (28-dic-2026); INE; Bik et al., mBio (2016).
+
+Fotos (Wikimedia Commons): PeaceSeekers (CC BY 4.0); Luciof (CC BY-SA 3.0). Las revistas de la portada no son las señaladas.
+
+#ciencia #inteligenciaartificial #bulos #Harvard #elcafedeschrodinger
