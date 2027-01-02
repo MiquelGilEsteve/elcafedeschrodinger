@@ -261,3 +261,9 @@ Si se quiere más contenido latinoamericano, se pueden probar (no comprobadas a�
 - **PMC** (pmc.ncbi.nlm.nih.gov) y frontiersin.org dan los artículos completos con Firecrawl; WebFetch no llega a casi ningún dominio desde la sesión.
 - **Commons:** las categorías (`Category:…`) y las páginas `File:` con `includeTags: [".fileinfotpl-type-information", ".licensetpl"]` dan autor y licencia sin tanto texto. El buscador de Commons devuelve sobre todo PDF.
 - Render local: hace falta `playwright` de Python con la misma versión que el de Node (1.63.0), instalado en un entorno virtual fuera del repositorio.
+
+## Notas 2027-01-02
+- **scienceaudit.ai** (contador de estudios cuestionados; cambia cada día: citar la fecha), **blacklight.science**, **casrai.org/news**, **thecrimson.com** y **smithsonianmag.com** se leen enteros con Firecrawl. reuters.com falló: **mining.com** reproduce sus notas de minería.
+- **Minerales:** `pubs.usgs.gov/periodicals/mcs2026/mcs2026-<mineral>.pdf` (`parsers: ["pdf"]`) da reservas, producción y dependencia de importaciones. Ojo: «reservas» (rentables hoy) no es lo mismo que «recursos».
+- **API de Commons:** `gsrsearch` con 2-3 palabras y `filew:>2000`; con más palabras devuelve 0 resultados.
+- Actualidad internacional: buscar siempre con `tbs: "qdr:d"` justo antes de escribir; aquí la versión oficial de Cuba había cambiado el día anterior.

@@ -1,0 +1,171 @@
+{
+ "id": "2027-01-02_es_ia_fraude_ciencia",
+ "publicar": "2027-01-02T12:00:00+01:00",
+ "audiencia": "ES",
+ "story_auto": false,
+ "diapositivas": [
+  {
+   "texto": "*19.417* estudios bajo sospecha en un mes, la mayoría señalados por IA. Retirados o con aviso: *solo 78*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><rect x=\"200\" y=\"170\" width=\"58\" height=\"390\" rx=\"6\" fill=\"#C9D2EA\"/><rect x=\"270\" y=\"188\" width=\"58\" height=\"372\" rx=\"6\" fill=\"#7FA0FF\"/><rect x=\"340\" y=\"206\" width=\"58\" height=\"354\" rx=\"6\" fill=\"#C9D2EA\"/><rect x=\"410\" y=\"170\" width=\"58\" height=\"390\" rx=\"6\" fill=\"#7FA0FF\"/><rect x=\"480\" y=\"188\" width=\"58\" height=\"372\" rx=\"6\" fill=\"#C9D2EA\"/><rect x=\"550\" y=\"206\" width=\"58\" height=\"354\" rx=\"6\" fill=\"#7FA0FF\"/><rect x=\"620\" y=\"170\" width=\"58\" height=\"390\" rx=\"6\" fill=\"#FFD84D\"/><rect x=\"690\" y=\"188\" width=\"58\" height=\"372\" rx=\"6\" fill=\"#7FA0FF\"/><rect x=\"760\" y=\"206\" width=\"58\" height=\"354\" rx=\"6\" fill=\"#C9D2EA\"/><rect x=\"830\" y=\"170\" width=\"58\" height=\"390\" rx=\"6\" fill=\"#7FA0FF\"/><rect x=\"180\" y=\"562\" width=\"740\" height=\"16\" fill=\"#fff\"/></svg>",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookshelves_of_red-covered_journals.jpg?width=2000",
+   "foto_pos": "center",
+   "credito": "Revistas científicas · PeaceSeekers · CC BY 4.0 · Wikimedia"
+  },
+  {
+   "texto": "El caso más sonado: tras rastrear *un millón* de artículos, *500* tenían datos que calcan los de un generador aleatorio",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"115\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">EJEMPLO: ¿DATOS MEDIDOS O AL AZAR?</text><rect x=\"160\" y=\"160\" width=\"350\" height=\"430\" rx=\"24\" fill=\"#0A1534\" stroke=\"#FFD84D\" stroke-width=\"6\"/><text x=\"335\" y=\"222\" font-family=\"Anton,Impact,sans-serif\" font-size=\"40\" fill=\"#FFD84D\" text-anchor=\"middle\">DATOS DEL ESTUDIO</text><text x=\"335\" y=\"290\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">0,4967</text><text x=\"335\" y=\"356\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">-0,1383</text><text x=\"335\" y=\"422\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">0,6477</text><text x=\"335\" y=\"488\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">1,5230</text><text x=\"335\" y=\"554\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">-0,2342</text><rect x=\"570\" y=\"160\" width=\"350\" height=\"430\" rx=\"24\" fill=\"#0A1534\" stroke=\"#7FA0FF\" stroke-width=\"6\"/><text x=\"745\" y=\"222\" font-family=\"Anton,Impact,sans-serif\" font-size=\"40\" fill=\"#7FA0FF\" text-anchor=\"middle\">GENERADOR ALEATORIO</text><text x=\"745\" y=\"290\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">0,4967</text><text x=\"745\" y=\"356\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">-0,1383</text><text x=\"745\" y=\"422\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">0,6477</text><text x=\"745\" y=\"488\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">1,5230</text><text x=\"745\" y=\"554\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">-0,2342</text><text x=\"540\" y=\"395\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">=</text></svg>"
+  },
+  {
+   "texto": "Pero *señalado no es falso*. De 423 respuestas de autores, *185* reconocen un error, que no es lo mismo que un fraude",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"130\" font-family=\"Anton,Impact,sans-serif\" font-size=\"50\" fill=\"#fff\" text-anchor=\"middle\">ESTUDIOS CUYOS AUTORES…</text><rect x=\"330\" y=\"200\" width=\"560\" height=\"80\" rx=\"10\" fill=\"#7FA0FF\"/><text x=\"310\" y=\"258\" font-family=\"Anton,Impact,sans-serif\" font-size=\"42\" fill=\"#7FA0FF\" text-anchor=\"end\">AVISADOS</text><text x=\"908\" y=\"260\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#7FA0FF\" text-anchor=\"start\">1.201</text><rect x=\"330\" y=\"320\" width=\"197\" height=\"80\" rx=\"10\" fill=\"#C9D2EA\"/><text x=\"310\" y=\"378\" font-family=\"Anton,Impact,sans-serif\" font-size=\"42\" fill=\"#C9D2EA\" text-anchor=\"end\">CONTESTAN</text><text x=\"545\" y=\"380\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#C9D2EA\" text-anchor=\"start\">423</text><rect x=\"330\" y=\"440\" width=\"86\" height=\"80\" rx=\"10\" fill=\"#FFD84D\"/><text x=\"310\" y=\"498\" font-family=\"Anton,Impact,sans-serif\" font-size=\"42\" fill=\"#FFD84D\" text-anchor=\"end\">ADMITEN ERROR</text><text x=\"434\" y=\"500\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#FFD84D\" text-anchor=\"start\">185</text></svg>"
+  },
+  {
+   "texto": "¿Harvard apagó su archivo para tapar fraudes? *No hay pruebas*. La universidad lo atribuye a la *ciberseguridad*",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><path d=\"M540 130L850 270H230Z\" fill=\"#C9D2EA\"/><rect x=\"270\" y=\"290\" width=\"46\" height=\"230\" fill=\"#C9D2EA\"/><rect x=\"370\" y=\"290\" width=\"46\" height=\"230\" fill=\"#C9D2EA\"/><rect x=\"470\" y=\"290\" width=\"46\" height=\"230\" fill=\"#C9D2EA\"/><rect x=\"570\" y=\"290\" width=\"46\" height=\"230\" fill=\"#C9D2EA\"/><rect x=\"670\" y=\"290\" width=\"46\" height=\"230\" fill=\"#C9D2EA\"/><rect x=\"770\" y=\"290\" width=\"46\" height=\"230\" fill=\"#C9D2EA\"/><rect x=\"220\" y=\"530\" width=\"640\" height=\"36\" fill=\"#fff\"/><rect x=\"460\" y=\"360\" width=\"160\" height=\"130\" rx=\"14\" fill=\"#FFD84D\"/><path d=\"M490 362V320a50 50 0 0 1 100 0v42\" fill=\"none\" stroke=\"#FFD84D\" stroke-width=\"20\"/></svg>",
+   "foto_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HEW_memorial_library.jpg?width=2000",
+   "foto_pos": "center",
+   "credito": "Biblioteca Widener, Harvard · Luciof · CC BY-SA 3.0"
+  },
+  {
+   "texto": "¿Toda la ciencia es un fraude? *No*. En una muestra al azar, la IA no confirmó fallos en el *86 %* de los estudios",
+   "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"105\" font-family=\"Anton,Impact,sans-serif\" font-size=\"50\" fill=\"#fff\" text-anchor=\"middle\">DE CADA 100 ESTUDIOS AL AZAR</text><circle cx=\"225\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"258\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"291\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"324\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"357\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"390\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"423\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"456\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"489\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"522\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"555\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"588\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"621\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"654\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"687\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"720\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"753\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"786\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"819\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"852\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"225\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"258\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"291\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"324\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"357\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"390\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"423\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"456\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"489\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"522\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"555\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"588\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"621\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"654\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"687\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"720\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"753\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"786\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"819\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"852\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"225\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"258\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"291\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"324\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"357\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"390\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"423\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"456\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"489\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"522\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"555\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"588\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"621\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"654\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"687\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"720\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"753\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"786\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"819\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"852\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"225\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"258\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"291\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"324\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"357\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"390\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"423\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"456\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"489\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"522\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"555\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"588\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"621\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"654\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"687\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"720\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"753\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"786\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"819\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"852\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"225\" cy=\"394\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"258\" cy=\"394\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"291\" cy=\"394\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"324\" cy=\"394\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"357\" cy=\"394\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"390\" cy=\"394\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"423\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"456\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"489\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"522\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"555\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"588\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"621\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"654\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"687\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"720\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"753\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"786\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"819\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"852\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><text x=\"340\" y=\"540\" font-family=\"Anton,Impact,sans-serif\" font-size=\"110\" fill=\"#7FA0FF\" text-anchor=\"middle\">86</text><text x=\"340\" y=\"595\" font-family=\"Anton,Impact,sans-serif\" font-size=\"34\" fill=\"#7FA0FF\" text-anchor=\"middle\">SIN FALLOS CONFIRMADOS</text><text x=\"770\" y=\"540\" font-family=\"Anton,Impact,sans-serif\" font-size=\"110\" fill=\"#FFD84D\" text-anchor=\"middle\">14</text><text x=\"770\" y=\"595\" font-family=\"Anton,Impact,sans-serif\" font-size=\"34\" fill=\"#FFD84D\" text-anchor=\"middle\">CON ALGÚN FALLO, LEVE O NO</text></svg>",
+   "fuente": "Science Audit (1-ene-2027); Blacklight Science; The Harvard Crimson"
+  }
+ ],
+ "story": {
+  "texto": "*19.417* estudios bajo sospecha. ¿Es la ciencia un *fraude*?",
+  "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><rect x=\"200\" y=\"170\" width=\"58\" height=\"390\" rx=\"6\" fill=\"#C9D2EA\"/><rect x=\"270\" y=\"188\" width=\"58\" height=\"372\" rx=\"6\" fill=\"#7FA0FF\"/><rect x=\"340\" y=\"206\" width=\"58\" height=\"354\" rx=\"6\" fill=\"#C9D2EA\"/><rect x=\"410\" y=\"170\" width=\"58\" height=\"390\" rx=\"6\" fill=\"#7FA0FF\"/><rect x=\"480\" y=\"188\" width=\"58\" height=\"372\" rx=\"6\" fill=\"#C9D2EA\"/><rect x=\"550\" y=\"206\" width=\"58\" height=\"354\" rx=\"6\" fill=\"#7FA0FF\"/><rect x=\"620\" y=\"170\" width=\"58\" height=\"390\" rx=\"6\" fill=\"#FFD84D\"/><rect x=\"690\" y=\"188\" width=\"58\" height=\"372\" rx=\"6\" fill=\"#7FA0FF\"/><rect x=\"760\" y=\"206\" width=\"58\" height=\"354\" rx=\"6\" fill=\"#C9D2EA\"/><rect x=\"830\" y=\"170\" width=\"58\" height=\"390\" rx=\"6\" fill=\"#7FA0FF\"/><rect x=\"180\" y=\"562\" width=\"740\" height=\"16\" fill=\"#fff\"/></svg>",
+  "llamada": "NUEVO POST ↓"
+ },
+ "reel_voz": {
+  "pregunta": "¿Te fías más o menos de la ciencia después de esto?",
+  "bloques": [
+   {
+    "texto": "Más de *diecinueve mil* estudios científicos están bajo sospecha. La mayoría los ha señalado una *inteligencia artificial*. ¿Es la ciencia un fraude? Espera al último dato.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "cifra",
+      "al": "diecinueve",
+      "valor": "19.417",
+      "contar": false,
+      "texto": "estudios en 30 días",
+      "fuente": "Science Audit, 1-ene-2027"
+     },
+     {
+      "tipo": "imagen",
+      "diapositiva": 1,
+      "al": "fraude"
+     }
+    ]
+   },
+   {
+    "texto": "El caso más sonado es de diciembre. Una empresa rastreó *un millón* de artículos. En *quinientos*, los datos calcaban los números de un *generador aleatorio*.",
+    "visuales": [
+     {
+      "tipo": "cifra",
+      "valor": "1 millón",
+      "contar": false,
+      "texto": "de artículos revisados",
+      "fuente": "Blacklight Science"
+     },
+     {
+      "tipo": "cifra",
+      "al": "quinientos",
+      "valor": "500",
+      "contar": false,
+      "texto": "señalados",
+      "color": "rojo"
+     },
+     {
+      "tipo": "svg",
+      "al": "calcaban",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"115\" font-family=\"Anton,Impact,sans-serif\" font-size=\"46\" fill=\"#fff\" text-anchor=\"middle\">EJEMPLO: ¿DATOS MEDIDOS O AL AZAR?</text><rect x=\"160\" y=\"160\" width=\"350\" height=\"430\" rx=\"24\" fill=\"#0A1534\" stroke=\"#FFD84D\" stroke-width=\"6\"/><text x=\"335\" y=\"222\" font-family=\"Anton,Impact,sans-serif\" font-size=\"40\" fill=\"#FFD84D\" text-anchor=\"middle\">DATOS DEL ESTUDIO</text><text x=\"335\" y=\"290\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">0,4967</text><text x=\"335\" y=\"356\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">-0,1383</text><text x=\"335\" y=\"422\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">0,6477</text><text x=\"335\" y=\"488\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">1,5230</text><text x=\"335\" y=\"554\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">-0,2342</text><rect x=\"570\" y=\"160\" width=\"350\" height=\"430\" rx=\"24\" fill=\"#0A1534\" stroke=\"#7FA0FF\" stroke-width=\"6\"/><text x=\"745\" y=\"222\" font-family=\"Anton,Impact,sans-serif\" font-size=\"40\" fill=\"#7FA0FF\" text-anchor=\"middle\">GENERADOR ALEATORIO</text><text x=\"745\" y=\"290\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">0,4967</text><text x=\"745\" y=\"356\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">-0,1383</text><text x=\"745\" y=\"422\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">0,6477</text><text x=\"745\" y=\"488\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">1,5230</text><text x=\"745\" y=\"554\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#fff\" text-anchor=\"middle\">-0,2342</text><text x=\"540\" y=\"395\" font-family=\"Anton,Impact,sans-serif\" font-size=\"70\" fill=\"#FFD84D\" text-anchor=\"middle\">=</text></svg>"
+     }
+    ]
+   },
+   {
+    "texto": "Ojo: señalado *no es falso*. Hay despistes y datos de relleno que nadie cambió. De cuatrocientas veintitrés respuestas de autores, *ciento ochenta y cinco* reconocen un error.",
+    "visuales": [
+     {
+      "tipo": "sellos",
+      "estilo": "no",
+      "items": [
+       "No es un veredicto"
+      ]
+     },
+     {
+      "tipo": "svg",
+      "al": "cuatrocientas",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"130\" font-family=\"Anton,Impact,sans-serif\" font-size=\"50\" fill=\"#fff\" text-anchor=\"middle\">ESTUDIOS CUYOS AUTORES…</text><rect x=\"330\" y=\"200\" width=\"560\" height=\"80\" rx=\"10\" fill=\"#7FA0FF\"/><text x=\"310\" y=\"258\" font-family=\"Anton,Impact,sans-serif\" font-size=\"42\" fill=\"#7FA0FF\" text-anchor=\"end\">AVISADOS</text><text x=\"908\" y=\"260\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#7FA0FF\" text-anchor=\"start\">1.201</text><rect x=\"330\" y=\"320\" width=\"197\" height=\"80\" rx=\"10\" fill=\"#C9D2EA\"/><text x=\"310\" y=\"378\" font-family=\"Anton,Impact,sans-serif\" font-size=\"42\" fill=\"#C9D2EA\" text-anchor=\"end\">CONTESTAN</text><text x=\"545\" y=\"380\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#C9D2EA\" text-anchor=\"start\">423</text><rect x=\"330\" y=\"440\" width=\"86\" height=\"80\" rx=\"10\" fill=\"#FFD84D\"/><text x=\"310\" y=\"498\" font-family=\"Anton,Impact,sans-serif\" font-size=\"42\" fill=\"#FFD84D\" text-anchor=\"end\">ADMITEN ERROR</text><text x=\"434\" y=\"500\" font-family=\"Anton,Impact,sans-serif\" font-size=\"52\" fill=\"#FFD84D\" text-anchor=\"start\">185</text></svg>",
+      "fuente": "Science Audit"
+     }
+    ]
+   },
+   {
+    "texto": "Y cuidado con los bulos. ¿Harvard apagó su archivo para tapar fraudes? *No hay pruebas*: dice que fue por *ciberseguridad*. ¿Ciento doce mil muertes en España por estudios falsos? Tampoco. Esa cifra se parece al total de muertes por *cáncer* en un año.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 4
+     },
+     {
+      "tipo": "sellos",
+      "al": "pruebas",
+      "estilo": "no",
+      "items": [
+       "Sin pruebas"
+      ]
+     },
+     {
+      "tipo": "cifra",
+      "al": "Ciento",
+      "valor": "112.000",
+      "contar": false,
+      "texto": "cifra del vídeo viral",
+      "color": "rojo"
+     },
+     {
+      "tipo": "sellos",
+      "al": "Tampoco",
+      "estilo": "no",
+      "items": [
+       "Falso"
+      ]
+     }
+    ]
+   },
+   {
+    "texto": "Y el último dato. En una muestra al azar, la IA no confirmó fallos en el *ochenta y seis* por ciento de los estudios.",
+    "visuales": [
+     {
+      "tipo": "svg",
+      "svg": "<svg viewBox=\"0 0 1080 920\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16306B\"/><stop offset=\".65\" stop-color=\"#0A1534\"/><stop offset=\"1\" stop-color=\"#02040C\"/></linearGradient></defs><rect width=\"1080\" height=\"920\" fill=\"url(#bg)\"/><text x=\"590\" y=\"105\" font-family=\"Anton,Impact,sans-serif\" font-size=\"50\" fill=\"#fff\" text-anchor=\"middle\">DE CADA 100 ESTUDIOS AL AZAR</text><circle cx=\"225\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"258\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"291\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"324\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"357\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"390\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"423\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"456\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"489\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"522\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"555\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"588\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"621\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"654\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"687\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"720\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"753\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"786\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"819\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"852\" cy=\"170\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"225\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"258\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"291\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"324\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"357\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"390\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"423\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"456\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"489\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"522\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"555\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"588\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"621\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"654\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"687\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"720\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"753\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"786\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"819\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"852\" cy=\"226\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"225\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"258\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"291\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"324\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"357\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"390\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"423\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"456\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"489\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"522\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"555\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"588\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"621\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"654\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"687\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"720\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"753\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"786\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"819\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"852\" cy=\"282\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"225\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"258\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"291\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"324\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"357\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"390\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"423\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"456\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"489\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"522\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"555\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"588\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"621\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"654\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"687\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"720\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"753\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"786\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"819\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"852\" cy=\"338\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"225\" cy=\"394\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"258\" cy=\"394\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"291\" cy=\"394\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"324\" cy=\"394\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"357\" cy=\"394\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"390\" cy=\"394\" r=\"13\" fill=\"#7FA0FF\"/><circle cx=\"423\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"456\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"489\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"522\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"555\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"588\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"621\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"654\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"687\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"720\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"753\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"786\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"819\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><circle cx=\"852\" cy=\"394\" r=\"13\" fill=\"#FFD84D\"/><text x=\"340\" y=\"540\" font-family=\"Anton,Impact,sans-serif\" font-size=\"110\" fill=\"#7FA0FF\" text-anchor=\"middle\">86</text><text x=\"340\" y=\"595\" font-family=\"Anton,Impact,sans-serif\" font-size=\"34\" fill=\"#7FA0FF\" text-anchor=\"middle\">SIN FALLOS CONFIRMADOS</text><text x=\"770\" y=\"540\" font-family=\"Anton,Impact,sans-serif\" font-size=\"110\" fill=\"#FFD84D\" text-anchor=\"middle\">14</text><text x=\"770\" y=\"595\" font-family=\"Anton,Impact,sans-serif\" font-size=\"34\" fill=\"#FFD84D\" text-anchor=\"middle\">CON ALGÚN FALLO, LEVE O NO</text></svg>",
+      "fuente": "Science Audit: 37.642 estudios"
+     }
+    ]
+   },
+   {
+    "texto": "Así que no: la ciencia *no es un fraude*. Comete errores y también los busca. Eso es *corregirse*.",
+    "visuales": [
+     {
+      "tipo": "imagen",
+      "diapositiva": 1
+     },
+     {
+      "tipo": "sellos",
+      "al": "corregirse",
+      "estilo": "ok",
+      "items": [
+       "Se corrige"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pie": "¿La IA ha destapado que la ciencia es un fraude? Lo que dicen los vídeos virales y lo que es cierto.\n\n🔎 Qué ha pasado. En diciembre, varias herramientas de IA se pusieron a revisar estudios ya publicados. Blacklight Science rastreó más de un millón y señaló 500 con datos que coinciden con los de un generador de números aleatorios. El contador Science Audit sumaba el 1 de enero 19.417 estudios cuestionados en 30 días; 78 han sido retirados o llevan un aviso de la revista.\n\n⚠️ Señalado no es falso. La mayoría de las alertas son automáticas y nadie las ha confirmado. Algunas son despistes o simulaciones sin explicar. De 1.201 estudios cuyos autores fueron avisados, contestaron los de 423 y en 185 reconocieron un error.\n\n❌ «13.555 estudios falsos». Esa cifra viral contaba estudios señalados, no fraudes probados.\n\n❌ «Harvard tapó las pruebas». Su archivo de datos se apagó el 22 de diciembre. La universidad habla de ciberseguridad y prevé reabrirlo tras las vacaciones. No hay pruebas de otra cosa.\n\n❌ «112.000 muertes al año en España». Se parece al total de muertes por tumores (116.785 en 2025, INE), no a muertes causadas por estudios falsos.\n\n📊 El problema existe. En una muestra al azar de 37.642 estudios con datos abiertos, dos IA coincidieron en algún fallo en el 13,8 %; en el 9,7 % lo valoraron como medio o serio. Y ya en 2016 se hallaron imágenes duplicadas en el 3,8 % de 20.621 artículos. Por eso importa revisar.\n\n¿Te fías más o menos de la ciencia después de esto?\n\nFuentes: Science Audit (1-ene-2027); Blacklight Science (10-dic-2026); Smithsonian; The Harvard Crimson (28-dic-2026); INE; Bik et al., mBio (2016).\n\nFotos (Wikimedia Commons): PeaceSeekers (CC BY 4.0); Luciof (CC BY-SA 3.0). Las revistas de la portada no son las señaladas.\n\n#ciencia #inteligenciaartificial #bulos #Harvard #elcafedeschrodinger"
+}
